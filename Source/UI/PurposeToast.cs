@@ -197,7 +197,10 @@ namespace PurposeOfTheRim
                         drewPortrait = true;
                     }
                 }
-                catch { }
+                catch (Exception ex)
+                {
+                    Log.ErrorOnce("[Purpose] portrait render failed: " + ex.Message, 0x70B11);
+                }
             }
 
             // Icone de drive : pastille en coin de la vignette, ou centree s'il n'y a pas de vignette.

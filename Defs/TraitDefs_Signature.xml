@@ -304,10 +304,10 @@
     <degreeDatas>
       <li>
         <label>nourisher</label>
-        <description>They have fed a whole colony through hard times. Their kitchen is a clean and careful place.</description>
+        <description>They have fed a whole colony through hard times, and work a kitchen with quiet efficiency.</description>
         <commonality>0</commonality>
         <statOffsets>
-          <FoodPoisonChance>-0.05</FoodPoisonChance>
+          <WorkSpeedGlobal>0.05</WorkSpeedGlobal>
         </statOffsets>
       </li>
     </degreeDatas>

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Reflection;
 using Verse;
 
@@ -8,10 +9,15 @@ namespace PurposeOfTheRim
     // si Trauma est absent (ou la methode cible inexistante), tout est no-op et Purpose
     // tourne identiquement. Quand Trauma expose AddExternalStress(Pawn, float) /
     // GrantExternalResilience(Pawn), le pont s'allume sans changer Purpose.
+    // Les lookups de reflexion (MethodInfo, FieldInfo) sont caches : le type et ses
+    // membres ne changent pas, et ce pont est sur un chemin chaud (lecture de personnalite
+    // a chaque tick par colon).
     public static class TraumaBridge
     {
         private static bool resolved;
         private static Type watcherType;
+        private static readonly Dictionary<string, MethodInfo> methodCache = new Dictionary<string, MethodInfo>();
+        private static readonly Dictionary<string, FieldInfo> fieldCache = new Dictionary<string, FieldInfo>();
 
         private static Type WatcherType
         {
@@ -54,11 +60,16 @@ namespace PurposeOfTheRim
             {
                 var w = Watcher();
                 if (w == null) return false;
-                var mi = WatcherType.GetMethod("GetOrCreateProfile", BindingFlags.Public | BindingFlags.Instance);
-                var prof = mi?.Invoke(w, new object[] { pawn });
+                var prof = Method("GetOrCreateProfile")?.Invoke(w, new object[] { pawn });
                 if (prof == null) return false;
-                var fi = prof.GetType().GetField(field, BindingFlags.Public | BindingFlags.Instance);
+
+                if (!fieldCache.TryGetValue(field, out var fi))
+                {
+                    fi = prof.GetType().GetField(field, BindingFlags.Public | BindingFlags.Instance);
+                    fieldCache[field] = fi;
+                }
                 if (fi == null || fi.FieldType != typeof(float)) return false;
+
                 value = (float)fi.GetValue(prof);
                 return true;
             }
@@ -66,6 +77,17 @@ namespace PurposeOfTheRim
             {
                 return false;
             }
+        }
+
+        // MethodInfo cache : le type et ses methodes sont stables sur la duree de vie du jeu.
+        private static MethodInfo Method(string name)
+        {
+            if (!methodCache.TryGetValue(name, out var mi))
+            {
+                mi = WatcherType?.GetMethod(name, BindingFlags.Public | BindingFlags.Instance);
+                methodCache[name] = mi;
+            }
+            return mi;
         }
 
         private static object Watcher()
@@ -83,8 +105,7 @@ namespace PurposeOfTheRim
             {
                 var w = Watcher();
                 if (w == null) return;
-                var mi = WatcherType.GetMethod(method, BindingFlags.Public | BindingFlags.Instance);
-                mi?.Invoke(w, args);
+                Method(method)?.Invoke(w, args);
             }
             catch
             {

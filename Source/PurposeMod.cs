@@ -61,7 +61,7 @@ namespace PurposeOfTheRim
             harmony.PatchAll();
             // Marqueur de version : si tu ne vois pas cette ligne au demarrage, le jeu
             // charge un vieux DLL (probleme de deploiement, pas de code).
-            Log.Message("[Purpose of the Rim] loaded - build B12 (content: +7 archetype drives -> 23 total, ideology-meme coverage)");
+            Log.Message("[Purpose of the Rim] loaded - build B13 (audit fixes: valid nourisher stat, cached bridge reflection, read-only tab, tick-gated nightmares)");
         }
     }
 }

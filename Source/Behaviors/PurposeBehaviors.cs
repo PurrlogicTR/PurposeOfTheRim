@@ -154,13 +154,13 @@ namespace PurposeOfTheRim
             var map = pawn?.MapHeld;
             if (map == null || pawn.relations == null) return null;
             Pawn worst = null;
-            int worstOpinion = HateThreshold;
+            int worstOpinion = HateThreshold;   // -40 : seuil exclusif (on hait STRICTEMENT en dessous)
             foreach (var other in map.mapPawns.AllPawnsSpawned)
             {
                 if (other == pawn || other.Dead || !other.RaceProps.Humanlike) continue;
                 if (!other.IsColonist && !other.IsPrisonerOfColony) continue;
                 int op = pawn.relations.OpinionOf(other);
-                if (op <= worstOpinion) { worstOpinion = op; worst = other; }
+                if (op < worstOpinion) { worstOpinion = op; worst = other; }
             }
             return worst;
         }

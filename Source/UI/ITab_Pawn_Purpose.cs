@@ -56,7 +56,10 @@ namespace PurposeOfTheRim
                 return;
             }
 
-            var pp = PurposeUtil.GetOrAssign(pawn);
+            // Lecture seule : l'assignation reste exclusivement dans le tick du moteur
+            // (jamais d'effet de bord pendant le rendu). Un colon non encore assigne
+            // affiche "rien pour l'instant" le temps du prochain tick horaire.
+            var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
             if (pp?.drive == null)
             {
                 DrawCentered(outer, "Purpose_NoInnerLife".Translate(), null);
