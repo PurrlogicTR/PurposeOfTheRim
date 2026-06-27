@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Drive_Healer.label>âme de soigneur</Drive_Healer.label>
+  <Drive_Healer.description>Vit pour garder les autres en vie. Une mort sous sa garde le marque profondément.</Drive_Healer.description>
+
+  <Drive_Predator.label>prédateur</Drive_Predator.label>
+  <Drive_Predator.description>Ne se sent vivant qu'au combat. Avide de tuer, terrifié par l'impuissance.</Drive_Predator.description>
+
+  <Drive_Bond.label>cœur ouvert</Drive_Bond.label>
+  <Drive_Bond.description>A besoin de liens profonds pour s'épanouir. Dépérit dans l'isolement.</Drive_Bond.description>
+
+  <Drive_Loner.label>solitaire</Drive_Loner.label>
+  <Drive_Loner.description>Veut qu'on le laisse travailler en paix. La promiscuité l'use.</Drive_Loner.description>
+
+  <Drive_Glory.label>assoiffé de gloire</Drive_Glory.label>
+  <Drive_Glory.description>A soif de statut et de reconnaissance. Déteste être écarté.</Drive_Glory.description>
+
+  <Drive_Master.label>perfectionniste</Drive_Master.label>
+  <Drive_Master.description>Poussé à maîtriser son art avant tout.</Drive_Master.description>
+
+  <Drive_Killer.label>tueur</Drive_Killer.label>
+  <Drive_Killer.description>Tuer est la seule chose qui le fait se sentir vraiment vivant.</Drive_Killer.description>
+
+  <Drive_Zealot.label>zélote</Drive_Zealot.label>
+  <Drive_Zealot.description>Brûle de servir une vérité supérieure, et de faire plier les autres devant elle.</Drive_Zealot.description>
+
+  <Drive_Hoarder.label>accumulateur</Drive_Hoarder.label>
+  <Drive_Hoarder.description>Jamais assez. La richesse est la seule chose qui apaise le vide en lui.</Drive_Hoarder.description>
+
+  <Drive_Survivor.label>survivant</Drive_Survivor.label>
+  <Drive_Survivor.description>Survivra à tout et à tous. Refuse, absolument, de mourir.</Drive_Survivor.description>
+
+  <Drive_Parent.label>parent</Drive_Parent.label>
+  <Drive_Parent.description>Vit pour élever une lignée qui perdurera bien après lui.</Drive_Parent.description>
+
+  <Drive_Beastmaster.label>maître des bêtes</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>Fait plus confiance aux bêtes qu'aux gens, et les bêtes le lui rendent.</Drive_Beastmaster.description>
+
+  <Drive_Mechlord.label>seigneur des mechs</Drive_Mechlord.label>
+  <Drive_Mechlord.description>Rêve d'une armée d'acier obéissant au moindre de ses ordres.</Drive_Mechlord.description>
+
+  <Drive_Transcendent.label>transcendant</Drive_Transcendent.label>
+  <Drive_Transcendent.description>Méprise la faiblesse de la chair. Deviendra plus qu'humain.</Drive_Transcendent.description>
+
+  <Drive_Madman.label>dément</Drive_Madman.label>
+  <Drive_Madman.description>La raison est une cage. Il aspire, en silence, à s'en libérer pour de bon.</Drive_Madman.description>
+
+  <Drive_Voidhunter.label>chasseur du vide</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>Fixe les ténèbres et veut éventrer ce qui le fixe en retour.</Drive_Voidhunter.description>
+
+  <Drive_Cannibal.label>dévoreur</Drive_Cannibal.label>
+  <Drive_Cannibal.description>Trouve du sens à consumer les autres. La frontière entre la faim et la chasse s'est effacée depuis longtemps.</Drive_Cannibal.description>
+
+  <Drive_Hunter.label>chasseur</Drive_Hunter.label>
+  <Drive_Hunter.description>Vit pour la traque et la mise à mort nette. La nature sauvage est son garde-manger.</Drive_Hunter.description>
+
+  <Drive_Builder.label>bâtisseur</Drive_Builder.label>
+  <Drive_Builder.description>Poussé à élever quelque chose qui lui survivra, en pierre et en acier.</Drive_Builder.description>
+
+  <Drive_Artist.label>artiste</Drive_Artist.label>
+  <Drive_Artist.description>Brûle de créer quelque chose d'assez beau pour qu'on s'en souvienne.</Drive_Artist.description>
+
+  <Drive_Provider.label>nourricier</Drive_Provider.label>
+  <Drive_Provider.description>Trouve sa raison d'être à nourrir les autres et à les garder entiers.</Drive_Provider.description>
+
+  <Drive_Ascetic.label>ascète</Drive_Ascetic.label>
+  <Drive_Ascetic.description>Croit que l'épreuve purifie. Recherche la douleur que les autres fuient.</Drive_Ascetic.description>
+
+  <Drive_Gardener.label>jardinier</Drive_Gardener.label>
+  <Drive_Gardener.description>En paix parmi ce qui pousse, mal à l'aise parmi les gens.</Drive_Gardener.description>
+
+</LanguageData>

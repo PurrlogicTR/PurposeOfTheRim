@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ===== ARCS (caches, reveles par lettre apres ~1 jour, trait signature a l'accomplissement) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Healer</defName>
+    <iconPath>Purpose/Goals/Arc_Healer</iconPath>
+    <label>save everyone</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Medicine</skill>
+    <targetCount>18</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Lifebinder</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Predator</defName>
+    <iconPath>Purpose/Goals/Arc_Predator</iconPath>
+    <label>become a legend of war</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_KillCount</workerClass>
+    <targetCount>25</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Bloodsworn</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Bond</defName>
+    <iconPath>Purpose/Goals/Arc_Bond</iconPath>
+    <label>be truly loved</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BondCount</workerClass>
+    <targetCount>5</targetCount>
+    <opinionThreshold>50</opinionThreshold>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_BelovedSoul</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Loner</defName>
+    <iconPath>Purpose/Goals/Arc_Loner</iconPath>
+    <label>master a craft alone</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Crafting</skill>
+    <targetCount>18</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_SelfMade</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Glory_Social</defName>
+    <iconPath>Purpose/Goals/Arc_Glory_Social</iconPath>
+    <label>be respected by all</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Social</skill>
+    <targetCount>18</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Renowned</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- Arc DLC-gate : seulement tire si Royalty est actif (degradation gracieuse). -->
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Glory_Title</defName>
+    <iconPath>Purpose/Goals/Arc_Glory_Title</iconPath>
+    <label>earn a noble title</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasTitle</workerClass>
+    <targetCount>400</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Renowned</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Royalty</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Master</defName>
+    <iconPath>Purpose/Goals/Arc_Master</iconPath>
+    <label>become legendary at their craft</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <targetCount>20</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Virtuoso</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== MINEURS (visibles direct, petite recompense, pool global partage) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Friend</defName>
+    <iconPath>Purpose/Goals/Minor_Friend</iconPath>
+    <label>make a close friend</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BondCount</workerClass>
+    <targetCount>1</targetCount>
+    <opinionThreshold>75</opinionThreshold>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Bedroom</defName>
+    <iconPath>Purpose/Goals/Minor_Bedroom</iconPath>
+    <label>have a room of their own</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_OwnBedroom</workerClass>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Skill</defName>
+    <iconPath>Purpose/Goals/Minor_Skill</iconPath>
+    <label>become skilled in a craft</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <targetCount>15</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 2 : arcs sombres + DLC ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Killer</defName>
+    <iconPath>Purpose/Goals/Arc_Killer</iconPath>
+    <label>become a name spoken in fear</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsHumanlikes</record>
+    <targetCount>40</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Butcher</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Zealot</defName>
+    <iconPath>Purpose/Goals/Arc_Zealot</iconPath>
+    <label>become an anointed leader</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasRole</workerClass>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Chosen</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Ideology</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Hoarder</defName>
+    <iconPath>Purpose/Goals/Arc_Hoarder</iconPath>
+    <label>amass a vast fortune</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Wealth</workerClass>
+    <targetCount>200000</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Magnate</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Survivor</defName>
+    <iconPath>Purpose/Goals/Arc_Survivor</iconPath>
+    <label>live to a ripe old age</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_AgeReached</workerClass>
+    <targetCount>70</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Unbreakable</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Parent</defName>
+    <iconPath>Purpose/Goals/Arc_Parent</iconPath>
+    <label>raise a lineage</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_ChildrenCount</workerClass>
+    <targetCount>2</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Progenitor</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Beastmaster</defName>
+    <iconPath>Purpose/Goals/Arc_Beastmaster</iconPath>
+    <label>bond with a pack</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_AnimalBond</workerClass>
+    <targetCount>3</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Beastlord</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Mechlord</defName>
+    <iconPath>Purpose/Goals/Arc_Mechlord</iconPath>
+    <label>command a mech army</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_MechCount</workerClass>
+    <targetCount>6</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Mechlord</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Transcendent</defName>
+    <iconPath>Purpose/Goals/Arc_Transcendent</iconPath>
+    <label>shed the weakness of flesh</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BionicCount</workerClass>
+    <targetCount>4</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Ascended</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Madman</defName>
+    <iconPath>Purpose/Goals/Arc_Madman</iconPath>
+    <label>embrace the madness</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>TimesInMentalState</record>
+    <targetCount>5</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Touched</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Voidhunter</defName>
+    <iconPath>Purpose/Goals/Arc_Voidhunter</iconPath>
+    <label>slay the things in the dark</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsEntities</record>
+    <targetCount>10</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Voidslayer</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Anomaly</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 3 : objectifs relationnels (liens serialises par le jeu, zero conflit) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_TrueLove</defName>
+    <iconPath>Purpose/Goals/Minor_TrueLove</iconPath>
+    <label>find true love</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_LovePartner</workerClass>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_RaiseChild</defName>
+    <iconPath>Purpose/Goals/Minor_RaiseChild</iconPath>
+    <label>raise a child to adulthood</label>
+    <tier>Small</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_RaiseChild</workerClass>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 3 : arcs des archetypes elargis ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Cannibal</defName>
+    <iconPath>Purpose/Goals/Arc_Cannibal</iconPath>
+    <label>feed on your own kind</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsHumanlikes</record>
+    <targetCount>20</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Devourer</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Hunter</defName>
+    <iconPath>Purpose/Goals/Arc_Hunter</iconPath>
+    <label>become a master hunter</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsAnimals</record>
+    <targetCount>60</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Tracker</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Builder</defName>
+    <iconPath>Purpose/Goals/Arc_Builder</iconPath>
+    <label>raise a lasting monument</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Construction</skill>
+    <targetCount>18</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Architect</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Artist</defName>
+    <iconPath>Purpose/Goals/Arc_Artist</iconPath>
+    <label>create a masterwork</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Artistic</skill>
+    <targetCount>18</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Auteur</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Provider</defName>
+    <iconPath>Purpose/Goals/Arc_Provider</iconPath>
+    <label>feed the whole colony</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Cooking</skill>
+    <targetCount>16</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Nourisher</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Ascetic</defName>
+    <iconPath>Purpose/Goals/Arc_Ascetic</iconPath>
+    <label>endure great suffering</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>DamageTaken</record>
+    <targetCount>4000</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Enduring</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Gardener</defName>
+    <iconPath>Purpose/Goals/Arc_Gardener</iconPath>
+    <label>grow a thriving garden</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <skill>Plants</skill>
+    <targetCount>18</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Greenhand</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+</Defs>

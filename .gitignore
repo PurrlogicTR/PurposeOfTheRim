@@ -1,0 +1,8 @@
+# Build artifacts
+Source/obj/
+Source/bin/
+*.user
+.vs/
+
+# Icon working files (generation / background-removal scratch, not part of the release)
+_icons-wip/

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>Aspiration</Purpose_TabPurpose>
+
+  <!-- Rareté -->
+  <Purpose_Rarity_Common>commun</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>peu commun</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>rare</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>légendaire</Purpose_Rarity_Legendary>
+
+  <!-- Lettres -->
+  <Purpose_Letter_RevealLabel>Rêve caché</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN} révèle un rêve caché : {GOAL}.</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>Rêve accompli</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN} a accompli le rêve de toute une vie : {GOAL}. Il le portera à jamais.</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>Objectif atteint</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN} a atteint un objectif personnel : {GOAL}.</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>Cauchemar</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN} vient de vivre sa pire peur : {FEAR}.</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>Quelque chose s'est brisé</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN} en est ressorti changé, et pas en bien : {SCAR}.</Purpose_Letter_ScarText>
+
+  <!-- Onglet -->
+  <Purpose_NoInnerLife>Aucune vie intérieure enregistrée pour l'instant.</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>Vous ne connaissez pas la vie intérieure de cette personne.</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>Faites-en un prisonnier, ou ralliez-la à votre colonie, pour découvrir son moteur, ses rêves et ses peurs.</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>Objectifs de vie :</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>Un rêve caché, encore inconnu.</Purpose_HiddenDream>
+  <Purpose_Fulfilled>accompli</Purpose_Fulfilled>
+  <Purpose_NoGoals>Aucun.</Purpose_NoGoals>
+  <Purpose_FearHeader>Pire peur :</Purpose_FearHeader>
+  <Purpose_HiddenFear>Une peur cachée, encore inconnue.</Purpose_HiddenFear>
+
+  <!-- Réglages -->
+  <Purpose_Settings_BehaviorsHeader>Comportements des pawns (le pawn agit selon sa nature) :</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>Le prédateur peut tenter le meurtre (haine profonde + moral bas)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>Le soigneur fait le deuil d'un colon qui meurt</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>L'assoiffé de gloire jalouse celui qui le surclasse</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>Repli en cas d'inadéquation sociale (solitaire entassé / lié isolé)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Pont avec Trauma of the Rim s'il est installé</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>Les cauchemars nourrissent le stress de Trauma, accomplir un objectif de vie donne une résistance au trauma, et les drives s'appuient sur la personnalité de Trauma. Sans effet si Trauma n'est pas installé.</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Notifications -->
+  <Purpose_Settings_NotifHeader>Notifications :</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>Bandeaux animés pour les grands moments</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>Révélations, rêves accomplis et cauchemars s'affichent en bandeau glissant en haut de l'écran, au lieu d'une lettre vanilla.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>Archiver quand même une lettre (garder l'historique)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>L'événement est classé en sourdine dans l'historique des messages, cliquable plus tard, sans faire apparaître une seconde lettre.</Purpose_Settings_KeepArchivedTip>
+
+</LanguageData>

@@ -1,0 +1,41 @@
+using System;
+using RimWorld;
+using Verse;
+
+namespace PurposeOfTheRim
+{
+    public enum ObjectiveTier { Small, Medium, Arc }
+
+    // Un objectif de vie. workerClass evalue l'accomplissement. revealAfterTicks 0 =
+    // visible direct, > 0 = cache puis revele par lettre. signatureTrait pose a
+    // l'accomplissement complet (arcs). requiredMod : gate DLC (degradation gracieuse).
+    public class ObjectiveDef : Def
+    {
+        public ObjectiveTier tier = ObjectiveTier.Small;
+        public Type workerClass;
+        public int revealAfterTicks = 0;
+        public int targetCount = 1;
+        public int opinionThreshold = 40; // pour les objectifs de lien (force d'amitie requise)
+        public SkillDef skill;
+        public string record; // defName d'un RecordDef pour ObjectiveWorker_Record (resolu silent-fail)
+        public TraitDef signatureTrait;
+        public ThoughtDef completionThought;
+        public string requiredMod;
+        public PurposeRarity rarity = PurposeRarity.Common;
+        public string iconPath;
+
+        private ObjectiveWorker workerInt;
+        public ObjectiveWorker Worker
+        {
+            get
+            {
+                if (workerInt == null && workerClass != null)
+                {
+                    workerInt = (ObjectiveWorker)Activator.CreateInstance(workerClass);
+                    workerInt.def = this;
+                }
+                return workerInt;
+            }
+        }
+    }
+}

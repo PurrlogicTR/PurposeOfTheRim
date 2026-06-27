@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>Purpose</Purpose_TabPurpose>
+
+  <!-- Rarity -->
+  <Purpose_Rarity_Common>common</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>uncommon</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>rare</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>legendary</Purpose_Rarity_Legendary>
+
+  <!-- Letters -->
+  <Purpose_Letter_RevealLabel>Hidden dream</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN} reveals a hidden dream: {GOAL}.</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>Dream fulfilled</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN} fulfilled their lifelong dream: {GOAL}. They will carry it forever.</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>Goal reached</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN} reached a personal goal: {GOAL}.</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>Nightmare</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN} just lived their deepest fear: {FEAR}.</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>Something broke</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN} came out of it changed, and not for the better: {SCAR}.</Purpose_Letter_ScarText>
+
+  <!-- ITab -->
+  <Purpose_NoInnerLife>No inner life recorded yet.</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>You don't know this person's inner life.</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>Take them prisoner, or win them to your colony, to uncover their drive, dreams, and fears.</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>Life goals:</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>A hidden dream, not yet known.</Purpose_HiddenDream>
+  <Purpose_Fulfilled>fulfilled</Purpose_Fulfilled>
+  <Purpose_NoGoals>None.</Purpose_NoGoals>
+  <Purpose_FearHeader>Deepest fear:</Purpose_FearHeader>
+  <Purpose_HiddenFear>A hidden fear, not yet known.</Purpose_HiddenFear>
+
+  <!-- Settings -->
+  <Purpose_Settings_BehaviorsHeader>Pawn behaviors (the pawn acts on its nature):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>Predator may attempt murder (deep hatred + low mood)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>Healer grieves a colonist who dies</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>Glory-seeker resents being outranked</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>Withdrawal on social mismatch (loner crowded / bonded isolated)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Bridge with Trauma of the Rim if installed</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>Nightmares feed Trauma's stress, fulfilling a life goal grants trauma resilience, and drives lean on Trauma's personality. No effect if Trauma is not installed.</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Notifications -->
+  <Purpose_Settings_NotifHeader>Notifications:</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>Use animated banners for big moments</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>Reveals, fulfilled dreams and nightmares show as a sliding banner at the top of the screen instead of a vanilla letter.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>Still archive a letter (keep history)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>The event is filed silently in the message history so you can click back to it later, without popping a second letter.</Purpose_Settings_KeepArchivedTip>
+
+</LanguageData>

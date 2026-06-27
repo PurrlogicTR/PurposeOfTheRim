@@ -1,0 +1,236 @@
+using System.Collections.Generic;
+using System.Linq;
+using RimWorld;
+using UnityEngine;
+using Verse;
+
+namespace PurposeOfTheRim
+{
+    // Moteur appele ~ toutes les heures par le GameComponent : assignation paresseuse,
+    // revelation des objectifs caches (lettre), accomplissement (trait + memoire + lettre),
+    // declenchement des cauchemars (check horaire). Pas de jauge : tout est event-driven.
+    public static class PurposeEngine
+    {
+        public static void Tick(GameComponent_PurposeTracker comp)
+        {
+            int now = Find.TickManager.TicksGame;
+
+            // Purge : ne garder que ce qui est a nous (colon / prisonnier) et vivant. Nettoie
+            // les entrees residuelles (cryo, ennemis, pawns du monde), y compris celles d'une
+            // ancienne sauvegarde. La memoire ne contient donc QUE des colons/prisonniers.
+            foreach (var kv in comp.All.ToList())
+                if (kv.Key == null || kv.Key.Destroyed || !PurposeUtil.IsOurs(kv.Key))
+                    comp.Remove(kv.Key);
+
+            AssignMissingColonists(comp);
+
+            // Traitement : colons LIBRES presents uniquement. Les prisonniers sont assignes
+            // (onglet visible une fois captures) mais n'ont ni lettres, ni cauchemars, ni
+            // comportements actifs tant qu'ils ne sont pas recrutes. Pas de .ToList() : la
+            // boucle ne modifie pas le dictionnaire.
+            foreach (var kv in comp.All)
+            {
+                Pawn pawn = kv.Key;
+                PawnPurpose pp = kv.Value;
+                if (pawn == null || pawn.Dead || pp == null || !pawn.Spawned || !pawn.IsColonist) continue;
+
+                foreach (var os in pp.objectives)
+                {
+                    if (os.def == null) continue;
+
+                    if (!os.revealed && os.def.revealAfterTicks > 0
+                        && now - os.assignedTick >= os.def.revealAfterTicks)
+                    {
+                        os.revealed = true;
+                        // Deja accompli pendant la fenetre cachee : on complete en silence
+                        // (pas de revelation + accomplissement, deux lettres le meme tick).
+                        if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
+                            os.completed = true;
+                        else
+                            Reveal(pawn, os.def.label);
+                        continue;
+                    }
+
+                    if (!os.completed && os.revealed && os.def.Worker != null
+                        && os.def.Worker.IsComplete(pawn, os))
+                    {
+                        os.completed = true;
+                        Complete(pawn, os);
+                    }
+                }
+
+                var nm = pp.nightmare;
+                if (nm?.def?.Worker != null && !nm.triggered
+                    && nm.def.Worker.IsTriggered(pawn, PurposeContext.Tick))
+                {
+                    TriggerNightmare(pawn, pp);
+                }
+
+                PurposeBehaviors.TickAll(pawn, pp);
+            }
+        }
+
+        // Declenche depuis un evenement externe (ex: mort d'un proche) via le moteur.
+        public static void NotifyEvent(PurposeContext ctx)
+        {
+            var comp = GameComponent_PurposeTracker.Get();
+            if (comp == null) return;
+            foreach (var kv in comp.All)
+            {
+                Pawn pawn = kv.Key;
+                PawnPurpose pp = kv.Value;
+                var nm = pp?.nightmare;
+                if (pawn == null || pawn.Dead || !pawn.Spawned || !pawn.IsColonist
+                    || nm?.def?.Worker == null || nm.triggered) continue;
+                if (nm.def.Worker.IsTriggered(pawn, ctx)) TriggerNightmare(pawn, pp);
+            }
+        }
+
+        private static void AssignMissingColonists(GameComponent_PurposeTracker comp)
+        {
+            foreach (var map in Find.Maps)
+            {
+                foreach (var p in map.mapPawns.AllPawnsSpawned)
+                {
+                    if (comp.Has(p) || !PurposeUtil.IsTracked(p) || p.story == null) continue;
+                    var pp = PurposeGenerator.Generate(p);
+                    if (pp != null) comp.Set(p, pp);
+                }
+            }
+        }
+
+        // Outil de test (debug) : revele et accomplit l'arc du pawn immediatement.
+        public static void DebugComplete(Pawn pawn)
+        {
+            var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
+            var arc = pp?.Arc;
+            if (arc == null) return;
+            arc.revealed = true;
+            if (!arc.completed)
+            {
+                arc.completed = true;
+                Complete(pawn, arc);
+            }
+        }
+
+        // Outil de test (debug) : declenche le cauchemar du pawn immediatement (vrai chemin :
+        // moral, stress Trauma, bandeau rouge).
+        public static void DebugTriggerNightmare(Pawn pawn)
+        {
+            var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
+            if (pp?.nightmare?.def == null || pp.nightmare.triggered) return;
+            TriggerNightmare(pawn, pp);
+        }
+
+        // Annonce un grand moment : bandeau maison + lettre archivee en sourdine, ou lettre
+        // RimWorld classique selon le reglage. Centralise pour que tous les events aient la
+        // meme presentation.
+        private static void Announce(TaggedString label, TaggedString text, LetterDef letterDef,
+            PurposeToastKind kind, Pawn pawn)
+        {
+            bool custom = PurposeMod.Settings?.useCustomBanners ?? true;
+            if (custom)
+            {
+                PurposeNotify.Push(label, text, kind, pawn, DriveIcon(pawn));
+                if (PurposeMod.Settings?.keepArchivedLetter ?? true)
+                    Find.Archive.Add(LetterMaker.MakeLetter(label, text, letterDef, pawn));
+            }
+            else
+            {
+                Find.LetterStack.ReceiveLetter(label, text, letterDef, pawn);
+            }
+        }
+
+        // Icone du drive du pawn pour le bandeau (null si absente : le bandeau s'affiche
+        // alors sans icone, juste barre d'accent + texte).
+        private static Texture2D DriveIcon(Pawn pawn)
+        {
+            var d = GameComponent_PurposeTracker.Get()?.Get(pawn)?.drive;
+            return d != null ? PurposeIcons.Get(d.iconPath) : null;
+        }
+
+        // Version ratee : quand l'echec defini d'un drive frappe (cauchemar realise, ou
+        // mort sous la garde du soigneur), faible chance d'une cicatrice durable. Jamais
+        // sur l'inaction : appele seulement depuis un evenement reel.
+        public static void MaybeScar(Pawn pawn, DriveDef drive)
+        {
+            if (pawn?.story?.traits == null || drive?.failureScar == null) return;
+            if (drive.failureChance <= 0f || !Rand.Chance(drive.failureChance)) return;
+            ApplyScar(pawn, drive.failureScar);
+        }
+
+        // Outil de test (debug) : pose la cicatrice du drive immediatement, sans le tirage.
+        public static void DebugForceScar(Pawn pawn)
+        {
+            var drive = GameComponent_PurposeTracker.Get()?.Get(pawn)?.drive;
+            if (drive?.failureScar != null) ApplyScar(pawn, drive.failureScar);
+        }
+
+        private static void ApplyScar(Pawn pawn, TraitDef scarDef)
+        {
+            if (pawn?.story?.traits == null || scarDef == null || pawn.story.traits.HasTrait(scarDef)) return;
+            pawn.story.traits.GainTrait(new Trait(scarDef, 0, true));
+
+            string scar = scarDef.degreeDatas != null && scarDef.degreeDatas.Count > 0
+                ? scarDef.degreeDatas[0].label
+                : scarDef.label;
+            Announce(
+                "Purpose_Letter_ScarLabel".Translate(),
+                "Purpose_Letter_ScarText".Translate(pawn.LabelShortCap.Named("PAWN"), scar.Named("SCAR")),
+                LetterDefOf.NegativeEvent, PurposeToastKind.Dread, pawn);
+        }
+
+        private static void Reveal(Pawn pawn, string label)
+        {
+            Announce(
+                "Purpose_Letter_RevealLabel".Translate(),
+                "Purpose_Letter_RevealText".Translate(pawn.LabelShortCap.Named("PAWN"), label.Named("GOAL")),
+                LetterDefOf.NeutralEvent, PurposeToastKind.Reveal, pawn);
+        }
+
+        private static void Complete(Pawn pawn, ObjectiveState os)
+        {
+            var def = os.def;
+            if (def.signatureTrait != null && pawn.story?.traits != null
+                && !pawn.story.traits.HasTrait(def.signatureTrait))
+            {
+                pawn.story.traits.GainTrait(new Trait(def.signatureTrait, 0, true));
+            }
+            if (def.completionThought != null)
+                pawn.needs?.mood?.thoughts?.memories?.TryGainMemory(def.completionThought);
+
+            if (def.tier == ObjectiveTier.Arc)
+            {
+                TraumaBridge.GrantResilience(pawn);
+                Announce(
+                    "Purpose_Letter_ArcLabel".Translate(),
+                    "Purpose_Letter_ArcText".Translate(pawn.LabelShortCap.Named("PAWN"), def.label.Named("GOAL")),
+                    LetterDefOf.PositiveEvent, PurposeToastKind.Triumph, pawn);
+            }
+            else
+            {
+                Announce(
+                    "Purpose_Letter_GoalLabel".Translate(),
+                    "Purpose_Letter_GoalText".Translate(pawn.LabelShortCap.Named("PAWN"), def.label.Named("GOAL")),
+                    LetterDefOf.PositiveEvent, PurposeToastKind.Goal, pawn);
+            }
+        }
+
+        private static void TriggerNightmare(Pawn pawn, PawnPurpose pp)
+        {
+            var nm = pp.nightmare;
+            nm.triggered = true;
+            nm.revealed = true;
+            if (nm.def.hitThought != null)
+                pawn.needs?.mood?.thoughts?.memories?.TryGainMemory(nm.def.hitThought);
+            TraumaBridge.FeedStress(pawn, nm.def.traumaStress);
+            Announce(
+                "Purpose_Letter_NightmareLabel".Translate(),
+                "Purpose_Letter_NightmareText".Translate(pawn.LabelShortCap.Named("PAWN"), nm.def.label.Named("FEAR")),
+                LetterDefOf.NegativeEvent, PurposeToastKind.Dread, pawn);
+
+            // Version ratee : le cauchemar realise peut laisser une cicatrice (faible chance).
+            MaybeScar(pawn, pp.drive);
+        }
+    }
+}

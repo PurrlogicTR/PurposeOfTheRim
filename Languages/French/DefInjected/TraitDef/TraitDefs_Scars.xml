@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Scar_Feverish.degreeDatas.0.label>fébrile</Purpose_Scar_Feverish.degreeDatas.0.label>
+  <Purpose_Scar_Feverish.degreeDatas.0.description>Quelque chose qu'il n'a pas pu arrêter l'a brisé un peu. Ses mains n'ont plus été stables depuis.</Purpose_Scar_Feverish.degreeDatas.0.description>
+
+  <Purpose_Scar_Shaken.degreeDatas.0.label>ébranlé</Purpose_Scar_Shaken.degreeDatas.0.label>
+  <Purpose_Scar_Shaken.degreeDatas.0.description>Il a affronté ce qu'il redoutait le plus, et n'en est pas revenu entier.</Purpose_Scar_Shaken.degreeDatas.0.description>
+
+  <Purpose_Scar_Bitter.degreeDatas.0.label>aigri</Purpose_Scar_Bitter.degreeDatas.0.label>
+  <Purpose_Scar_Bitter.degreeDatas.0.description>Il n'a jamais eu la reconnaissance qu'il convoitait, et ça l'a aigri.</Purpose_Scar_Bitter.degreeDatas.0.description>
+
+  <Purpose_Scar_Heartbroken.degreeDatas.0.label>cœur brisé</Purpose_Scar_Heartbroken.degreeDatas.0.label>
+  <Purpose_Scar_Heartbroken.degreeDatas.0.description>Il a perdu ce qu'il aimait le plus, et une part de lui s'est refermée en silence.</Purpose_Scar_Heartbroken.degreeDatas.0.description>
+
+  <Purpose_Scar_Hollow.degreeDatas.0.label>vidé</Purpose_Scar_Hollow.degreeDatas.0.label>
+  <Purpose_Scar_Hollow.degreeDatas.0.description>Il a cherché quelque chose au-delà, et en est revenu vidé.</Purpose_Scar_Hollow.degreeDatas.0.description>
+
+</LanguageData>

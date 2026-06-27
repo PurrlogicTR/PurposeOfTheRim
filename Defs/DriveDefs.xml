@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Healer</defName>
+    <failureScar>Purpose_Scar_Feverish</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Healer</iconPath>
+    <label>healer's soul</label>
+    <description>Lives to keep others alive. A death on their watch cuts deep.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>1.0</genWeight>
+    <behaviors><li>HealerGrief</li></behaviors>
+    <arcObjectives><li>Purpose_Arc_Healer</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>1.2</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_LoseLovedOne</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Predator</defName>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Predator</iconPath>
+    <label>predator</label>
+    <description>Feels most alive in a fight. Craves the kill, dreads helplessness.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <behaviors><li>PredatorMurder</li></behaviors>
+    <arcObjectives><li>Purpose_Arc_Predator</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>-1.0</weight></li>
+      <li><channel>Temperament</channel><weight>0.6</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Bond</defName>
+    <failureScar>Purpose_Scar_Heartbroken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Bond</iconPath>
+    <label>open heart</label>
+    <description>Needs deep bonds to thrive. Withers when isolated.</description>
+    <rarity>Common</rarity>
+    <genWeight>1.1</genWeight>
+    <behaviors><li>SocialWithdrawalIsolated</li></behaviors>
+    <arcObjectives><li>Purpose_Arc_Bond</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Sociability</channel><weight>1.0</weight></li>
+      <li><channel>Empathy</channel><weight>0.5</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_LoseLovedOne</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Loner</defName>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Loner</iconPath>
+    <label>loner</label>
+    <description>Wants to be left alone to do their work. Crowding grates on them.</description>
+    <rarity>Common</rarity>
+    <genWeight>1.0</genWeight>
+    <behaviors><li>SocialWithdrawalCrowded</li></behaviors>
+    <arcObjectives><li>Purpose_Arc_Loner</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Sociability</channel><weight>-1.2</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Glory</defName>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Glory</iconPath>
+    <label>glory-seeker</label>
+    <description>Hungers for status and recognition. Resents being passed over.</description>
+    <rarity>Rare</rarity>
+    <genWeight>1.0</genWeight>
+    <behaviors><li>GloryRivalry</li></behaviors>
+    <arcObjectives>
+      <li>Purpose_Arc_Glory_Social</li>
+      <li>Purpose_Arc_Glory_Title</li>
+    </arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>1.2</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Master</defName>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Master</iconPath>
+    <label>perfectionist</label>
+    <description>Driven to master their craft above all else.</description>
+    <rarity>Rare</rarity>
+    <genWeight>1.0</genWeight>
+    <arcObjectives><li>Purpose_Arc_Master</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.8</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <!-- ===== Vague 2 : sombre + DLC ===== -->
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Killer</defName>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Killer</iconPath>
+    <label>killer</label>
+    <description>Killing is the only thing that makes them feel truly alive.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.7</genWeight>
+    <behaviors><li>PredatorMurder</li></behaviors>
+    <arcObjectives><li>Purpose_Arc_Killer</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>-1.5</weight></li>
+      <li><channel>Honesty</channel><weight>-0.5</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Zealot</defName>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Zealot</iconPath>
+    <label>zealot</label>
+    <description>Burns to serve a higher truth, and to make others kneel before it.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.9</genWeight>
+    <requiredMod>Ludeon.RimWorld.Ideology</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Zealot</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.8</weight></li>
+      <li><channel>Temperament</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Madness</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Hoarder</defName>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Hoarder</iconPath>
+    <label>hoarder</label>
+    <description>Never enough. Wealth is the only thing that quiets the void inside.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Hoarder</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.9</weight></li>
+      <li><channel>Honesty</channel><weight>-0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Survivor</defName>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Survivor</iconPath>
+    <label>survivor</label>
+    <description>Will outlast everything and everyone. Refuses, absolutely, to die.</description>
+    <rarity>Common</rarity>
+    <genWeight>1.0</genWeight>
+    <arcObjectives><li>Purpose_Arc_Survivor</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Resilience</channel><weight>1.0</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Parent</defName>
+    <failureScar>Purpose_Scar_Heartbroken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Parent</iconPath>
+    <label>parent</label>
+    <description>Lives to raise a bloodline that endures long after they are gone.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Parent</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>0.9</weight></li>
+      <li><channel>Sociability</channel><weight>0.6</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_LoseLovedOne</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Beastmaster</defName>
+    <failureScar>Purpose_Scar_Heartbroken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Beastmaster</iconPath>
+    <label>beastmaster</label>
+    <description>Trusts beasts more than people, and the beasts trust them back.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Beastmaster</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Sociability</channel><weight>-0.5</weight></li>
+      <li><channel>Empathy</channel><weight>0.3</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Mechlord</defName>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Mechlord</iconPath>
+    <label>mechlord</label>
+    <description>Dreams of an army of steel that obeys their every command.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.8</genWeight>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Mechlord</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.7</weight></li>
+      <li><channel>Empathy</channel><weight>-0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Madness</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Transcendent</defName>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Transcendent</iconPath>
+    <label>transcendent</label>
+    <description>Despises the weakness of flesh. Will become something more than human.</description>
+    <rarity>Legendary</rarity>
+    <genWeight>0.6</genWeight>
+    <arcObjectives><li>Purpose_Arc_Transcendent</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>-0.6</weight></li>
+      <li><channel>Resilience</channel><weight>0.5</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Madman</defName>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Madman</iconPath>
+    <label>madman</label>
+    <description>Sanity is a cage. They long, quietly, to slip it for good.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.7</genWeight>
+    <arcObjectives><li>Purpose_Arc_Madman</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Resilience</channel><weight>-0.6</weight></li>
+      <li><channel>Temperament</channel><weight>0.5</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Voidhunter</defName>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+    <iconPath>Purpose/Drives/Voidhunter</iconPath>
+    <label>void-hunter</label>
+    <description>Stares into the dark, and wants to gut whatever stares back.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.8</genWeight>
+    <requiredMod>Ludeon.RimWorld.Anomaly</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Voidhunter</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Temperament</channel><weight>0.5</weight></li>
+      <li><channel>Resilience</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Madness</li></nightmares>
+  </PurposeOfTheRim.DriveDef>
+
+  <!-- ===== Vague 3 : couverture large des archetypes / memes Ideology ===== -->
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Cannibal</defName>
+    <iconPath>Purpose/Drives/Cannibal</iconPath>
+    <label>devourer</label>
+    <description>Finds meaning in consuming others. The line between hunger and hunting has long since blurred.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.6</genWeight>
+    <arcObjectives><li>Purpose_Arc_Cannibal</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>-1.3</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Hunter</defName>
+    <iconPath>Purpose/Drives/Hunter</iconPath>
+    <label>hunter</label>
+    <description>Lives for the chase and the clean kill. The wilds are their larder.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Hunter</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Temperament</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Builder</defName>
+    <iconPath>Purpose/Drives/Builder</iconPath>
+    <label>builder</label>
+    <description>Driven to raise something that will outlast them in stone and steel.</description>
+    <rarity>Common</rarity>
+    <genWeight>1.0</genWeight>
+    <arcObjectives><li>Purpose_Arc_Builder</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.7</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Artist</defName>
+    <iconPath>Purpose/Drives/Artist</iconPath>
+    <label>artist</label>
+    <description>Burns to make something beautiful enough to be remembered.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Artist</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.6</weight></li>
+      <li><channel>Optimism</channel><weight>0.2</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Provider</defName>
+    <iconPath>Purpose/Drives/Provider</iconPath>
+    <label>provider</label>
+    <description>Finds purpose in feeding others and keeping them whole.</description>
+    <rarity>Common</rarity>
+    <genWeight>1.0</genWeight>
+    <arcObjectives><li>Purpose_Arc_Provider</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>0.8</weight></li>
+      <li><channel>Sociability</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_LoseLovedOne</li></nightmares>
+    <failureScar>Purpose_Scar_Heartbroken</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Ascetic</defName>
+    <iconPath>Purpose/Drives/Ascetic</iconPath>
+    <label>ascetic</label>
+    <description>Believes hardship purifies. Seeks out the pain that others flee.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.7</genWeight>
+    <arcObjectives><li>Purpose_Arc_Ascetic</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Resilience</channel><weight>0.8</weight></li>
+      <li><channel>Optimism</channel><weight>-0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Gardener</defName>
+    <iconPath>Purpose/Drives/Gardener</iconPath>
+    <label>gardener</label>
+    <description>At peace among growing things, and uneasy among people.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Gardener</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>0.5</weight></li>
+      <li><channel>Sociability</channel><weight>-0.5</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+</Defs>

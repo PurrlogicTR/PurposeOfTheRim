@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_LoseLovedOne</defName>
+    <iconPath>Purpose/Nightmares/NM_LoseLovedOne</iconPath>
+    <label>losing someone they love</label>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_LovedOneDied</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>2.0</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_Helpless</defName>
+    <iconPath>Purpose/Nightmares/NM_Helpless</iconPath>
+    <label>being helpless and broken</label>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_Downed</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>1.0</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_Fire</defName>
+    <iconPath>Purpose/Nightmares/NM_Fire</iconPath>
+    <label>burning alive</label>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_Burning</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>2.5</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_Madness</defName>
+    <iconPath>Purpose/Nightmares/NM_Madness</iconPath>
+    <label>losing their mind</label>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_MentalBreak</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>1.5</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+</Defs>

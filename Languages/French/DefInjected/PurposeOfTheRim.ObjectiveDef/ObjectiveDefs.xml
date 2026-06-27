@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Arc_Healer.label>sauver tout le monde</Purpose_Arc_Healer.label>
+  <Purpose_Arc_Predator.label>devenir une légende de guerre</Purpose_Arc_Predator.label>
+  <Purpose_Arc_Bond.label>être vraiment aimé</Purpose_Arc_Bond.label>
+  <Purpose_Arc_Loner.label>maîtriser un art en solitaire</Purpose_Arc_Loner.label>
+  <Purpose_Arc_Glory_Social.label>être respecté de tous</Purpose_Arc_Glory_Social.label>
+  <Purpose_Arc_Glory_Title.label>obtenir un titre de noblesse</Purpose_Arc_Glory_Title.label>
+  <Purpose_Arc_Master.label>devenir légendaire dans son art</Purpose_Arc_Master.label>
+
+  <Purpose_Minor_Friend.label>se faire un ami proche</Purpose_Minor_Friend.label>
+  <Purpose_Minor_Bedroom.label>avoir une chambre à soi</Purpose_Minor_Bedroom.label>
+  <Purpose_Minor_Skill.label>devenir compétent dans un métier</Purpose_Minor_Skill.label>
+  <Purpose_Minor_TrueLove.label>trouver le grand amour</Purpose_Minor_TrueLove.label>
+  <Purpose_Minor_RaiseChild.label>élever un enfant jusqu'à l'âge adulte</Purpose_Minor_RaiseChild.label>
+
+  <Purpose_Arc_Killer.label>devenir un nom qu'on murmure avec effroi</Purpose_Arc_Killer.label>
+  <Purpose_Arc_Zealot.label>devenir un chef oint</Purpose_Arc_Zealot.label>
+  <Purpose_Arc_Hoarder.label>amasser une vaste fortune</Purpose_Arc_Hoarder.label>
+  <Purpose_Arc_Survivor.label>vivre jusqu'à un âge avancé</Purpose_Arc_Survivor.label>
+  <Purpose_Arc_Parent.label>fonder une lignée</Purpose_Arc_Parent.label>
+  <Purpose_Arc_Beastmaster.label>se lier à une meute</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Mechlord.label>commander une armée de mechs</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Transcendent.label>se défaire de la faiblesse de la chair</Purpose_Arc_Transcendent.label>
+  <Purpose_Arc_Madman.label>embrasser la folie</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Voidhunter.label>abattre les choses tapies dans le noir</Purpose_Arc_Voidhunter.label>
+
+  <Purpose_Arc_Cannibal.label>se repaître de ses semblables</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Hunter.label>devenir un maître chasseur</Purpose_Arc_Hunter.label>
+  <Purpose_Arc_Builder.label>ériger un monument durable</Purpose_Arc_Builder.label>
+  <Purpose_Arc_Artist.label>créer un chef-d'œuvre</Purpose_Arc_Artist.label>
+  <Purpose_Arc_Provider.label>nourrir toute la colonie</Purpose_Arc_Provider.label>
+  <Purpose_Arc_Ascetic.label>endurer de grandes souffrances</Purpose_Arc_Ascetic.label>
+  <Purpose_Arc_Gardener.label>faire pousser un jardin florissant</Purpose_Arc_Gardener.label>
+
+</LanguageData>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Accomplissement d'un arc : gros moral durable. -->
+  <ThoughtDef>
+    <defName>Purpose_DreamFulfilled</defName>
+    <durationDays>15</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>lifelong dream fulfilled</label>
+        <description>I did it. The thing I always longed for. Nothing can take that from me.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Accomplissement d'un mineur : petit moral. -->
+  <ThoughtDef>
+    <defName>Purpose_GoalReached</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.8</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>reached a goal</label>
+        <description>I set out to do something, and I did it.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Cauchemar declenche : coup de moral leger (event-driven, jamais une jauge). -->
+  <ThoughtDef>
+    <defName>Purpose_NightmareStruck</defName>
+    <durationDays>5</durationDays>
+    <stackLimit>2</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>my worst fear, real</label>
+        <description>The one thing I dreaded most just happened. I can't shake it.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Comportement Soigneur : deuil d'un patient/proche perdu (T7). -->
+  <ThoughtDef>
+    <defName>Purpose_HealerGrief</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.7</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>lost someone I tried to save</label>
+        <description>They died despite everything I did. It was on me to keep them alive.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Comportement gloire : jalousie sociale envers un rival qui surclasse (T8). -->
+  <ThoughtDef>
+    <defName>Purpose_Envy</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>5</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>outshines me</label>
+        <description>They stand where I should be standing. It eats at me.</description>
+        <baseOpinionOffset>-25</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Comportement inadequation sociale : repli/deperissement (T7). -->
+  <ThoughtDef>
+    <defName>Purpose_Withdrawn</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.7</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>wrong place for me</label>
+        <description>This is not the life I'm built for. It wears on me.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

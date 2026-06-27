@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Traits signature poses a l'accomplissement d'un arc. commonality 0 sur chaque
+    degre : jamais tires a la generation, uniquement au runtime. Bonus positifs et
+    legers (pas de power-creep), esthetiques. Descriptions en texte simple (pas de
+    balises de grammaire) pour un rendu sur.
+  -->
+
+  <TraitDef>
+    <defName>Purpose_Lifebinder</defName>
+    <degreeDatas>
+      <li>
+        <label>lifebinder</label>
+        <description>They fought to keep everyone alive, and won. Healing comes to them as second nature now.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <MedicalTendQuality>0.10</MedicalTendQuality>
+          <MedicalTendSpeed>0.20</MedicalTendSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Bloodsworn</defName>
+    <degreeDatas>
+      <li>
+        <label>bloodsworn</label>
+        <description>They became the warrior they always meant to be. Pain barely slows them.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PainShockThreshold>0.10</PainShockThreshold>
+          <MoveSpeed>0.10</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_BelovedSoul</defName>
+    <degreeDatas>
+      <li>
+        <label>beloved soul</label>
+        <description>They earned the deep trust of those around them, and carry it with quiet pride.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.18</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_SelfMade</defName>
+    <degreeDatas>
+      <li>
+        <label>self-made</label>
+        <description>They built their mastery alone, their own way. It shows in everything they do.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Renowned</defName>
+    <degreeDatas>
+      <li>
+        <label>renowned</label>
+        <description>They are known and respected far and wide. People listen when they speak.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.10</SocialImpact>
+          <TradePriceImprovement>0.05</TradePriceImprovement>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Virtuoso</defName>
+    <degreeDatas>
+      <li>
+        <label>virtuoso</label>
+        <description>They reached true mastery, working with the ease of someone who has nothing left to prove.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <!-- ===== Vague 2 : traits sombres + DLC ===== -->
+
+  <TraitDef>
+    <defName>Purpose_Butcher</defName>
+    <degreeDatas>
+      <li>
+        <label>butcher of men</label>
+        <description>They have killed so many that fear no longer touches them. Pain barely registers.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PainShockThreshold>0.10</PainShockThreshold>
+          <MoveSpeed>0.06</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Chosen</defName>
+    <degreeDatas>
+      <li>
+        <label>the chosen</label>
+        <description>They carry the weight of a sacred mandate. Others fall silent and listen when they speak.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.18</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Magnate</defName>
+    <degreeDatas>
+      <li>
+        <label>magnate</label>
+        <description>They built a fortune from nothing and never lost the eye for a deal.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <TradePriceImprovement>0.10</TradePriceImprovement>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Unbreakable</defName>
+    <degreeDatas>
+      <li>
+        <label>unbreakable</label>
+        <description>They have outlived everything that tried to kill them, and simply refuse to fall.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PainShockThreshold>0.18</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Progenitor</defName>
+    <degreeDatas>
+      <li>
+        <label>progenitor</label>
+        <description>They raised a line that will outlast them. A steadying presence to those they guide.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.10</SocialImpact>
+          <WorkSpeedGlobal>0.04</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Beastlord</defName>
+    <degreeDatas>
+      <li>
+        <label>beastlord</label>
+        <description>They move among beasts as one of them, easy and unafraid.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <MoveSpeed>0.10</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Mechlord</defName>
+    <degreeDatas>
+      <li>
+        <label>mechlord</label>
+        <description>Steel obeys them without a word. They command machines like extensions of their own will.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Ascended</defName>
+    <degreeDatas>
+      <li>
+        <label>ascended</label>
+        <description>They shed their frailty piece by piece. They are more than flesh now.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+          <MoveSpeed>0.08</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Touched</defName>
+    <degreeDatas>
+      <li>
+        <label>touched</label>
+        <description>They went somewhere the sane cannot follow, and came back strange and oddly compelling.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.08</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Voidslayer</defName>
+    <degreeDatas>
+      <li>
+        <label>voidslayer</label>
+        <description>They faced the things in the dark and gutted them. Little in this world frightens them now.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PainShockThreshold>0.10</PainShockThreshold>
+          <MoveSpeed>0.06</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <!-- ===== Vague 3 : signatures des archetypes elargis ===== -->
+
+  <TraitDef>
+    <defName>Purpose_Sig_Devourer</defName>
+    <degreeDatas>
+      <li>
+        <label>devourer</label>
+        <description>They have eaten of their own kind and felt no shame. Their stomach turns at nothing.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PainShockThreshold>0.08</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Tracker</defName>
+    <degreeDatas>
+      <li>
+        <label>master hunter</label>
+        <description>They read the wild like a page and never come home empty-handed.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <MoveSpeed>0.10</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Architect</defName>
+    <degreeDatas>
+      <li>
+        <label>master builder</label>
+        <description>They raised something meant to stand for generations, and build with quiet certainty.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <ConstructionSpeed>0.18</ConstructionSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Auteur</defName>
+    <degreeDatas>
+      <li>
+        <label>auteur</label>
+        <description>They made something beautiful enough to be remembered, and never lost the touch.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Nourisher</defName>
+    <degreeDatas>
+      <li>
+        <label>nourisher</label>
+        <description>They have fed a whole colony through hard times. Their kitchen is a clean and careful place.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <FoodPoisonChance>-0.05</FoodPoisonChance>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Enduring</defName>
+    <degreeDatas>
+      <li>
+        <label>enduring</label>
+        <description>They have walked through pain that would break others, and learned to carry it.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PainShockThreshold>0.15</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Greenhand</defName>
+    <degreeDatas>
+      <li>
+        <label>green-handed</label>
+        <description>Things grow under their care that grow for no one else.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PlantWorkSpeed>0.18</PlantWorkSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+</Defs>
