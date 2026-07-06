@@ -13,7 +13,7 @@
   <Purpose_Letter_RevealLabel>Verborgener Traum</Purpose_Letter_RevealLabel>
   <Purpose_Letter_RevealText>{PAWN} offenbart einen verborgenen Traum: {GOAL}.</Purpose_Letter_RevealText>
   <Purpose_Letter_ArcLabel>Traum erfüllt</Purpose_Letter_ArcLabel>
-  <Purpose_Letter_ArcText>{PAWN} hat den Lebenstraum erfüllt: {GOAL}. Für immer getragen.</Purpose_Letter_ArcText>
+  <Purpose_Letter_ArcText>{PAWN} hat den Lebenstraum erfüllt: {GOAL}. Das trägt er nun für immer in sich.</Purpose_Letter_ArcText>
   <Purpose_Letter_GoalLabel>Ziel erreicht</Purpose_Letter_GoalLabel>
   <Purpose_Letter_GoalText>{PAWN} hat ein persönliches Ziel erreicht: {GOAL}.</Purpose_Letter_GoalText>
   <Purpose_Letter_NightmareLabel>Albtraum</Purpose_Letter_NightmareLabel>
@@ -34,10 +34,10 @@
 
   <!-- Einstellungen -->
   <Purpose_Settings_BehaviorsHeader>Verhalten der Pawns (der Pawn handelt seiner Natur gemäß):</Purpose_Settings_BehaviorsHeader>
-  <Purpose_Settings_PredatorMurder>Raubtier kann einen Mord versuchen (tiefer Hass + niedrige Stimmung)</Purpose_Settings_PredatorMurder>
-  <Purpose_Settings_HealerGrief>Heiler trauert um einen Kolonisten, der stirbt</Purpose_Settings_HealerGrief>
-  <Purpose_Settings_GloryRivalry>Ruhmsüchtiger grollt, wenn er übertroffen wird</Purpose_Settings_GloryRivalry>
-  <Purpose_Settings_SocialWithdrawal>Rückzug bei sozialer Fehlanpassung (Einzelgänger im Gedränge / Verbundener isoliert)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_PredatorMurder>Das Raubtier kann einen Mord versuchen (tiefer Hass + niedrige Stimmung)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>Der Heiler trauert um einen sterbenden Kolonisten</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>Der Ruhmsüchtige grollt, wenn er übertroffen wird</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>Rückzug bei sozialer Fehlanpassung (Einzelgänger im Gedränge / offenes Herz in der Isolation)</Purpose_Settings_SocialWithdrawal>
   <Purpose_Settings_TraumaBridge>Brücke zu Trauma of the Rim, falls installiert</Purpose_Settings_TraumaBridge>
   <Purpose_Settings_TraumaBridgeTip>Albträume nähren den Stress von Trauma, das Erfüllen eines Lebensziels verleiht Trauma-Widerstandskraft, und die Antriebe stützen sich auf die Persönlichkeit von Trauma. Ohne Wirkung, wenn Trauma nicht installiert ist.</Purpose_Settings_TraumaBridgeTip>
 

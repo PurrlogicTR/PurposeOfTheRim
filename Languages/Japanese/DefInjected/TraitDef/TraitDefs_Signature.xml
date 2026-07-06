@@ -19,7 +19,7 @@
   <Purpose_Virtuoso.degreeDatas.0.label>名匠</Purpose_Virtuoso.degreeDatas.0.label>
   <Purpose_Virtuoso.degreeDatas.0.description>真の熟達に至り、もう何も証明する必要のない者の余裕で仕事をこなす。</Purpose_Virtuoso.degreeDatas.0.description>
 
-  <Purpose_Butcher.degreeDatas.0.label>人殺しの屠り手</Purpose_Butcher.degreeDatas.0.label>
+  <Purpose_Butcher.degreeDatas.0.label>人を屠る者</Purpose_Butcher.degreeDatas.0.label>
   <Purpose_Butcher.degreeDatas.0.description>あまりに多くを殺し、もはや恐怖が届かない。痛みなど、かすりもしない。</Purpose_Butcher.degreeDatas.0.description>
 
   <Purpose_Chosen.degreeDatas.0.label>選ばれし者</Purpose_Chosen.degreeDatas.0.label>
@@ -43,10 +43,10 @@
   <Purpose_Ascended.degreeDatas.0.label>昇華せし者</Purpose_Ascended.degreeDatas.0.label>
   <Purpose_Ascended.degreeDatas.0.description>もろさを一つ、また一つと脱ぎ捨てた。もはや肉を超えた存在だ。</Purpose_Ascended.degreeDatas.0.description>
 
-  <Purpose_Touched.degreeDatas.0.label>触れられし者</Purpose_Touched.degreeDatas.0.label>
+  <Purpose_Touched.degreeDatas.0.label>魅入られし者</Purpose_Touched.degreeDatas.0.label>
   <Purpose_Touched.degreeDatas.0.description>正気な者には追えぬ場所へ行き、奇妙で妙に惹きつける姿となって戻ってきた。</Purpose_Touched.degreeDatas.0.description>
 
-  <Purpose_Voidslayer.degreeDatas.0.label>虚無を討つ者</Purpose_Voidslayer.degreeDatas.0.label>
+  <Purpose_Voidslayer.degreeDatas.0.label>虚空を討つ者</Purpose_Voidslayer.degreeDatas.0.label>
   <Purpose_Voidslayer.degreeDatas.0.description>闇のものと相対し、それを引き裂いた。今や彼を怯えさせるものはほとんどない。</Purpose_Voidslayer.degreeDatas.0.description>
 
   <Purpose_Sig_Devourer.degreeDatas.0.label>喰らう者</Purpose_Sig_Devourer.degreeDatas.0.label>

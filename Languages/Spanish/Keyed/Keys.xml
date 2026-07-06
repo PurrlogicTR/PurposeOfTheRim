@@ -33,10 +33,10 @@
   <Purpose_HiddenFear>Un miedo oculto, aún desconocido.</Purpose_HiddenFear>
 
   <!-- Ajustes -->
-  <Purpose_Settings_BehaviorsHeader>Comportamientos de los pawns (el pawn actúa según su naturaleza):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_BehaviorsHeader>Comportamientos de los colonos (el colono actúa según su naturaleza):</Purpose_Settings_BehaviorsHeader>
   <Purpose_Settings_PredatorMurder>El depredador puede intentar el asesinato (odio profundo + ánimo bajo)</Purpose_Settings_PredatorMurder>
   <Purpose_Settings_HealerGrief>El sanador hace duelo por un colono que muere</Purpose_Settings_HealerGrief>
-  <Purpose_Settings_GloryRivalry>El ansioso de gloria envidia a quien lo supera en rango</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_GloryRivalry>El sediento de gloria envidia a quien lo supera en rango</Purpose_Settings_GloryRivalry>
   <Purpose_Settings_SocialWithdrawal>Repliegue por incompatibilidad social (solitario en aglomeración / vinculado aislado)</Purpose_Settings_SocialWithdrawal>
   <Purpose_Settings_TraumaBridge>Puente con Trauma of the Rim si está instalado</Purpose_Settings_TraumaBridge>
   <Purpose_Settings_TraumaBridgeTip>Las pesadillas alimentan el estrés de Trauma, cumplir un objetivo de vida otorga resiliencia al trauma, y las motivaciones se apoyan en la personalidad de Trauma. Sin efecto si Trauma no está instalado.</Purpose_Settings_TraumaBridgeTip>

@@ -5,7 +5,7 @@
 
   <!-- 稀有度 -->
   <Purpose_Rarity_Common>普通</Purpose_Rarity_Common>
-  <Purpose_Rarity_Uncommon>非凡</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Uncommon>罕见</Purpose_Rarity_Uncommon>
   <Purpose_Rarity_Rare>稀有</Purpose_Rarity_Rare>
   <Purpose_Rarity_Legendary>传奇</Purpose_Rarity_Legendary>
 
@@ -37,7 +37,7 @@
   <Purpose_Settings_PredatorMurder>掠食者可能试图行凶（深切仇恨 + 低落心情）</Purpose_Settings_PredatorMurder>
   <Purpose_Settings_HealerGrief>治愈者会为死去的殖民者哀恸</Purpose_Settings_HealerGrief>
   <Purpose_Settings_GloryRivalry>逐荣者会怨恨那些盖过自己的人</Purpose_Settings_GloryRivalry>
-  <Purpose_Settings_SocialWithdrawal>社交错位时的退缩（独行者身处人群 / 重情者遭到孤立）</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_SocialWithdrawal>社交错位时的退缩（独行者身处人群 / 心扉敞开者遭到孤立）</Purpose_Settings_SocialWithdrawal>
   <Purpose_Settings_TraumaBridge>若已安装《Trauma of the Rim》，则与之联动</Purpose_Settings_TraumaBridge>
   <Purpose_Settings_TraumaBridgeTip>噩梦会累积《Trauma》的压力，达成人生目标会赋予创伤抗性，而各项驱动会借助《Trauma》的性格系统。若未安装《Trauma》，则无任何效果。</Purpose_Settings_TraumaBridgeTip>
 

@@ -13,7 +13,7 @@
   <Drive_Loner.label>solitario</Drive_Loner.label>
   <Drive_Loner.description>Quiere que le dejen trabajar en paz. El gentío le desgasta.</Drive_Loner.description>
 
-  <Drive_Glory.label>ansioso de gloria</Drive_Glory.label>
+  <Drive_Glory.label>sediento de gloria</Drive_Glory.label>
   <Drive_Glory.description>Sediento de estatus y reconocimiento. Detesta que le dejen de lado.</Drive_Glory.description>
 
   <Drive_Master.label>perfeccionista</Drive_Master.label>
@@ -29,7 +29,7 @@
   <Drive_Hoarder.description>Nunca es suficiente. La riqueza es lo único que calma el vacío que lleva dentro.</Drive_Hoarder.description>
 
   <Drive_Survivor.label>superviviente</Drive_Survivor.label>
-  <Drive_Survivor.description>Sobrevivirá a todo y a todos. Se niega, en absoluto, a morir.</Drive_Survivor.description>
+  <Drive_Survivor.description>Sobrevivirá a todo y a todos. Se niega en redondo a morir.</Drive_Survivor.description>
 
   <Drive_Parent.label>progenitor</Drive_Parent.label>
   <Drive_Parent.description>Vive para criar un linaje que perdure mucho después de él.</Drive_Parent.description>

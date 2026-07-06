@@ -33,7 +33,7 @@
   <Purpose_HiddenFear>Скрытый страх, пока неизвестный.</Purpose_HiddenFear>
 
   <!-- Settings -->
-  <Purpose_Settings_BehaviorsHeader>Поведение пешек (пешка действует согласно своей натуре):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_BehaviorsHeader>Поведение персонажей (персонаж действует согласно своей натуре):</Purpose_Settings_BehaviorsHeader>
   <Purpose_Settings_PredatorMurder>Хищник может попытаться совершить убийство (глубокая ненависть + низкое настроение)</Purpose_Settings_PredatorMurder>
   <Purpose_Settings_HealerGrief>Целитель скорбит по умершему колонисту</Purpose_Settings_HealerGrief>
   <Purpose_Settings_GloryRivalry>Жаждущий славы завидует тому, кто его превосходит</Purpose_Settings_GloryRivalry>
