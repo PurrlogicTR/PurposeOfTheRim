@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Scar_Feverish.degreeDatas.0.label>震える者</Purpose_Scar_Feverish.degreeDatas.0.label>
+  <Purpose_Scar_Feverish.degreeDatas.0.description>止められなかった何かが、彼を少し壊した。以来、その手は落ち着きを取り戻していない。</Purpose_Scar_Feverish.degreeDatas.0.description>
+
+  <Purpose_Scar_Shaken.degreeDatas.0.label>動揺した者</Purpose_Scar_Shaken.degreeDatas.0.label>
+  <Purpose_Scar_Shaken.degreeDatas.0.description>いちばん恐れていたものと相対し、無傷では戻ってこなかった。</Purpose_Scar_Shaken.degreeDatas.0.description>
+
+  <Purpose_Scar_Bitter.degreeDatas.0.label>ひねくれ者</Purpose_Scar_Bitter.degreeDatas.0.label>
+  <Purpose_Scar_Bitter.degreeDatas.0.description>渇望していた評価を一度も得られず、それが彼をひねくれさせた。</Purpose_Scar_Bitter.degreeDatas.0.description>
+
+  <Purpose_Scar_Heartbroken.degreeDatas.0.label>傷心の者</Purpose_Scar_Heartbroken.degreeDatas.0.label>
+  <Purpose_Scar_Heartbroken.degreeDatas.0.description>いちばん愛したものを失い、心の一部が静かに閉ざされた。</Purpose_Scar_Heartbroken.degreeDatas.0.description>
+
+  <Purpose_Scar_Hollow.degreeDatas.0.label>虚ろな者</Purpose_Scar_Hollow.degreeDatas.0.label>
+  <Purpose_Scar_Hollow.degreeDatas.0.description>彼方の何かに手を伸ばし、空っぽになって戻ってきた。</Purpose_Scar_Hollow.degreeDatas.0.description>
+
+</LanguageData>

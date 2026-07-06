@@ -35,10 +35,10 @@ namespace PurposeOfTheRim
         private static bool Enabled => (PurposeMod.Settings?.traumaBridge ?? true) && WatcherType != null;
 
         // Cauchemar declenche : pousse de la pression de stress dans Trauma.
-        public static void FeedStress(Pawn pawn, float days)
+        public static void FeedStress(Pawn pawn, float stressAmount)
         {
-            if (!Enabled || pawn == null || days <= 0f) return;
-            Invoke("AddExternalStress", pawn, days);
+            if (!Enabled || pawn == null || stressAmount <= 0f) return;
+            Invoke("AddExternalStress", pawn, stressAmount);
         }
 
         // Arc accompli : petite resistance au trauma.

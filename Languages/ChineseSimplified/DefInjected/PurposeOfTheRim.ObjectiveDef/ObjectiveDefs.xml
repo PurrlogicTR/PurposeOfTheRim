@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Arc_Healer.label>拯救每一个人</Purpose_Arc_Healer.label>
+  <Purpose_Arc_Predator.label>成为战争的传奇</Purpose_Arc_Predator.label>
+  <Purpose_Arc_Bond.label>被真心所爱</Purpose_Arc_Bond.label>
+  <Purpose_Arc_Loner.label>独自精通一门技艺</Purpose_Arc_Loner.label>
+  <Purpose_Arc_Glory_Social.label>受所有人敬重</Purpose_Arc_Glory_Social.label>
+  <Purpose_Arc_Glory_Title.label>获得贵族头衔</Purpose_Arc_Glory_Title.label>
+  <Purpose_Arc_Master.label>在技艺上臻至传奇</Purpose_Arc_Master.label>
+
+  <Purpose_Minor_Friend.label>结交一位挚友</Purpose_Minor_Friend.label>
+  <Purpose_Minor_Bedroom.label>拥有一间属于自己的房间</Purpose_Minor_Bedroom.label>
+  <Purpose_Minor_Skill.label>在一门手艺上变得熟练</Purpose_Minor_Skill.label>
+  <Purpose_Minor_TrueLove.label>寻得真爱</Purpose_Minor_TrueLove.label>
+  <Purpose_Minor_RaiseChild.label>抚养一个孩子长大成人</Purpose_Minor_RaiseChild.label>
+
+  <Purpose_Arc_Killer.label>成为令人闻风丧胆之名</Purpose_Arc_Killer.label>
+  <Purpose_Arc_Zealot.label>成为受膏的领袖</Purpose_Arc_Zealot.label>
+  <Purpose_Arc_Hoarder.label>积攒巨额财富</Purpose_Arc_Hoarder.label>
+  <Purpose_Arc_Survivor.label>活到高寿之年</Purpose_Arc_Survivor.label>
+  <Purpose_Arc_Parent.label>开创一支血脉</Purpose_Arc_Parent.label>
+  <Purpose_Arc_Beastmaster.label>与一群野兽结下羁绊</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Mechlord.label>统领一支机械大军</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Transcendent.label>摆脱血肉之躯的软弱</Purpose_Arc_Transcendent.label>
+  <Purpose_Arc_Madman.label>拥抱疯狂</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Voidhunter.label>斩杀潜伏于黑暗中之物</Purpose_Arc_Voidhunter.label>
+
+  <Purpose_Arc_Cannibal.label>啖食自己的同类</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Hunter.label>成为狩猎大师</Purpose_Arc_Hunter.label>
+  <Purpose_Arc_Builder.label>竖起一座不朽的丰碑</Purpose_Arc_Builder.label>
+  <Purpose_Arc_Artist.label>创作一件杰作</Purpose_Arc_Artist.label>
+  <Purpose_Arc_Provider.label>喂饱整个殖民地</Purpose_Arc_Provider.label>
+  <Purpose_Arc_Ascetic.label>忍受巨大的苦痛</Purpose_Arc_Ascetic.label>
+  <Purpose_Arc_Gardener.label>培育一座繁茂的花园</Purpose_Arc_Gardener.label>
+
+</LanguageData>

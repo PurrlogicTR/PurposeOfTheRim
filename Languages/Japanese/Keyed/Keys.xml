@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>生きる意味</Purpose_TabPurpose>
+
+  <!-- Rarity -->
+  <Purpose_Rarity_Common>ありふれた</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>珍しい</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>希少</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>伝説級</Purpose_Rarity_Legendary>
+
+  <!-- Letters -->
+  <Purpose_Letter_RevealLabel>秘めた夢</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN}が秘めた夢を明かした。{GOAL}。</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>夢の実現</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN}が生涯の夢を叶えた。{GOAL}。この誇りを永遠に胸に抱くだろう。</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>目標達成</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN}が個人的な目標を達成した。{GOAL}。</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>悪夢</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN}が今、最も深い恐怖を味わった。{FEAR}。</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>何かが壊れた</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN}はそれを経て変わってしまった。良い方へではなく。{SCAR}。</Purpose_Letter_ScarText>
+
+  <!-- ITab -->
+  <Purpose_NoInnerLife>まだ内なる心の記録はない。</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>この人物の内なる心はまだわからない。</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>捕虜にするか、入植地に引き入れれば、その原動力、夢、そして恐怖が明らかになる。</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>人生の目標:</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>秘めた夢。まだ明かされていない。</Purpose_HiddenDream>
+  <Purpose_Fulfilled>達成</Purpose_Fulfilled>
+  <Purpose_NoGoals>なし。</Purpose_NoGoals>
+  <Purpose_FearHeader>最も深い恐怖:</Purpose_FearHeader>
+  <Purpose_HiddenFear>秘めた恐怖。まだ明かされていない。</Purpose_HiddenFear>
+
+  <!-- Settings -->
+  <Purpose_Settings_BehaviorsHeader>ポーンの行動(ポーンは己の本性に従って動く):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>捕食者が殺人を企てることがある(深い憎悪+低い気分)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>癒し手が、亡くなった入植者を悼む</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>栄光を求める者が、自分を上回る者に妬みを抱く</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>社会的な不一致による引きこもり(一匹狼が人混みに/絆を求める者が孤立に)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Trauma of the Rim が導入されていれば連携する</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>悪夢はTraumaのストレスを増し、人生の目標の達成はトラウマへの耐性を与え、原動力はTraumaの性格を活用する。Traumaが未導入なら効果はない。</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Notifications -->
+  <Purpose_Settings_NotifHeader>通知:</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>大きな節目にアニメーション付きバナーを使う</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>覚醒、叶った夢、悪夢を、通常の通知の代わりに画面上部からスライドインするバナーで表示する。</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>それでも通知を記録に残す(履歴を保持)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>そのできごとはメッセージ履歴に静かに保存され、後から見返せる。二つ目の通知は表示されない。</Purpose_Settings_KeepArchivedTip>
+
+</LanguageData>

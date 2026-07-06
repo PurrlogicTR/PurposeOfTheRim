@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>Bestimmung</Purpose_TabPurpose>
+
+  <!-- Seltenheit -->
+  <Purpose_Rarity_Common>gewöhnlich</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>ungewöhnlich</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>selten</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>legendär</Purpose_Rarity_Legendary>
+
+  <!-- Briefe -->
+  <Purpose_Letter_RevealLabel>Verborgener Traum</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN} offenbart einen verborgenen Traum: {GOAL}.</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>Traum erfüllt</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN} hat den Lebenstraum erfüllt: {GOAL}. Für immer getragen.</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>Ziel erreicht</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN} hat ein persönliches Ziel erreicht: {GOAL}.</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>Albtraum</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN} hat gerade die tiefste Angst durchlebt: {FEAR}.</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>Etwas ist zerbrochen</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN} ging verändert daraus hervor, und nicht zum Guten: {SCAR}.</Purpose_Letter_ScarText>
+
+  <!-- Reiter -->
+  <Purpose_NoInnerLife>Noch kein Innenleben erfasst.</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>Du kennst das Innenleben dieser Person nicht.</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>Nimm sie gefangen oder gewinne sie für deine Kolonie, um ihren Antrieb, ihre Träume und ihre Ängste zu enthüllen.</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>Lebensziele:</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>Ein verborgener Traum, noch unbekannt.</Purpose_HiddenDream>
+  <Purpose_Fulfilled>erfüllt</Purpose_Fulfilled>
+  <Purpose_NoGoals>Keine.</Purpose_NoGoals>
+  <Purpose_FearHeader>Tiefste Angst:</Purpose_FearHeader>
+  <Purpose_HiddenFear>Eine verborgene Angst, noch unbekannt.</Purpose_HiddenFear>
+
+  <!-- Einstellungen -->
+  <Purpose_Settings_BehaviorsHeader>Verhalten der Pawns (der Pawn handelt seiner Natur gemäß):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>Raubtier kann einen Mord versuchen (tiefer Hass + niedrige Stimmung)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>Heiler trauert um einen Kolonisten, der stirbt</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>Ruhmsüchtiger grollt, wenn er übertroffen wird</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>Rückzug bei sozialer Fehlanpassung (Einzelgänger im Gedränge / Verbundener isoliert)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Brücke zu Trauma of the Rim, falls installiert</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>Albträume nähren den Stress von Trauma, das Erfüllen eines Lebensziels verleiht Trauma-Widerstandskraft, und die Antriebe stützen sich auf die Persönlichkeit von Trauma. Ohne Wirkung, wenn Trauma nicht installiert ist.</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Benachrichtigungen -->
+  <Purpose_Settings_NotifHeader>Benachrichtigungen:</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>Animierte Banner für große Momente verwenden</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>Offenbarungen, erfüllte Träume und Albträume erscheinen als gleitendes Banner am oberen Bildschirmrand statt als gewöhnlicher Brief.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>Dennoch einen Brief archivieren (Verlauf behalten)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>Das Ereignis wird still im Nachrichtenverlauf abgelegt, sodass du es später wieder aufrufen kannst, ohne dass ein zweiter Brief aufpoppt.</Purpose_Settings_KeepArchivedTip>
+
+</LanguageData>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>Propósito</Purpose_TabPurpose>
+
+  <!-- Rareza -->
+  <Purpose_Rarity_Common>común</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>poco común</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>raro</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>legendario</Purpose_Rarity_Legendary>
+
+  <!-- Cartas -->
+  <Purpose_Letter_RevealLabel>Sueño oculto</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN} revela un sueño oculto: {GOAL}.</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>Sueño cumplido</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN} ha cumplido el sueño de toda una vida: {GOAL}. Lo llevará para siempre.</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>Objetivo alcanzado</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN} ha alcanzado un objetivo personal: {GOAL}.</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>Pesadilla</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN} acaba de vivir su miedo más profundo: {FEAR}.</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>Algo se ha roto</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN} salió de aquello cambiado, y no para bien: {SCAR}.</Purpose_Letter_ScarText>
+
+  <!-- Pestaña -->
+  <Purpose_NoInnerLife>Ninguna vida interior registrada por ahora.</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>No conoces la vida interior de esta persona.</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>Hazla prisionera, o gánala para tu colonia, para descubrir su motivación, sus sueños y sus miedos.</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>Objetivos de vida:</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>Un sueño oculto, aún desconocido.</Purpose_HiddenDream>
+  <Purpose_Fulfilled>cumplido</Purpose_Fulfilled>
+  <Purpose_NoGoals>Ninguno.</Purpose_NoGoals>
+  <Purpose_FearHeader>Miedo más profundo:</Purpose_FearHeader>
+  <Purpose_HiddenFear>Un miedo oculto, aún desconocido.</Purpose_HiddenFear>
+
+  <!-- Ajustes -->
+  <Purpose_Settings_BehaviorsHeader>Comportamientos de los pawns (el pawn actúa según su naturaleza):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>El depredador puede intentar el asesinato (odio profundo + ánimo bajo)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>El sanador hace duelo por un colono que muere</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>El ansioso de gloria envidia a quien lo supera en rango</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>Repliegue por incompatibilidad social (solitario en aglomeración / vinculado aislado)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Puente con Trauma of the Rim si está instalado</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>Las pesadillas alimentan el estrés de Trauma, cumplir un objetivo de vida otorga resiliencia al trauma, y las motivaciones se apoyan en la personalidad de Trauma. Sin efecto si Trauma no está instalado.</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Notificaciones -->
+  <Purpose_Settings_NotifHeader>Notificaciones:</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>Usar banners animados para los grandes momentos</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>Revelaciones, sueños cumplidos y pesadillas aparecen como un banner deslizante en la parte superior de la pantalla, en lugar de una carta estándar.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>Archivar igualmente una carta (conservar el historial)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>El evento se archiva en silencio en el historial de mensajes, accesible más tarde con un clic, sin hacer aparecer una segunda carta.</Purpose_Settings_KeepArchivedTip>
+
+</LanguageData>

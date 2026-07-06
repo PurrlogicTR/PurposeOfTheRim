@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_DreamFulfilled.stages.0.label>毕生之梦得偿</Purpose_DreamFulfilled.stages.0.label>
+  <Purpose_DreamFulfilled.stages.0.description>我做到了。我一直渴望的那件事。谁也夺不走它了。</Purpose_DreamFulfilled.stages.0.description>
+
+  <Purpose_GoalReached.stages.0.label>达成目标</Purpose_GoalReached.stages.0.label>
+  <Purpose_GoalReached.stages.0.description>我给自己定了个目标，而我做到了。</Purpose_GoalReached.stages.0.description>
+
+  <Purpose_NightmareStruck.stages.0.label>最深的恐惧，成真了</Purpose_NightmareStruck.stages.0.label>
+  <Purpose_NightmareStruck.stages.0.description>我最害怕的那件事刚刚发生了。我怎么也走不出来。</Purpose_NightmareStruck.stages.0.description>
+
+  <Purpose_Envy.stages.0.label>盖过了我</Purpose_Envy.stages.0.label>
+  <Purpose_Envy.stages.0.description>那本该是我站的位置，如今却是他。这让我如鲠在喉。</Purpose_Envy.stages.0.description>
+
+  <Purpose_HealerGrief.stages.0.label>我没能救回一个人</Purpose_HealerGrief.stages.0.label>
+  <Purpose_HealerGrief.stages.0.description>我拼尽了全力，他还是死了。让他活下来，本是我的责任。</Purpose_HealerGrief.stages.0.description>
+
+  <Purpose_Withdrawn.stages.0.label>不属于这里</Purpose_Withdrawn.stages.0.label>
+  <Purpose_Withdrawn.stages.0.description>这不是我天生该过的日子。它一点点消磨着我。</Purpose_Withdrawn.stages.0.description>
+
+</LanguageData>

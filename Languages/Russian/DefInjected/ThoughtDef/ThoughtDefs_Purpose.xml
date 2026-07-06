@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_DreamFulfilled.stages.0.label>мечта всей жизни сбылась</Purpose_DreamFulfilled.stages.0.label>
+  <Purpose_DreamFulfilled.stages.0.description>Я сделал это. То, к чему всегда стремился. Этого у меня уже не отнять.</Purpose_DreamFulfilled.stages.0.description>
+
+  <Purpose_GoalReached.stages.0.label>цель достигнута</Purpose_GoalReached.stages.0.label>
+  <Purpose_GoalReached.stages.0.description>Я поставил себе цель и добился её.</Purpose_GoalReached.stages.0.description>
+
+  <Purpose_NightmareStruck.stages.0.label>мой худший страх стал явью</Purpose_NightmareStruck.stages.0.label>
+  <Purpose_NightmareStruck.stages.0.description>Случилось то, чего я боялся больше всего. Никак не могу прийти в себя.</Purpose_NightmareStruck.stages.0.description>
+
+  <Purpose_Envy.stages.0.label>затмевает меня</Purpose_Envy.stages.0.label>
+  <Purpose_Envy.stages.0.description>Он там, где должен быть я. Это гложет меня.</Purpose_Envy.stages.0.description>
+
+  <Purpose_HealerGrief.stages.0.label>я потерял того, кого пытался спасти</Purpose_HealerGrief.stages.0.label>
+  <Purpose_HealerGrief.stages.0.description>Он умер, несмотря на всё, что я сделал. Сохранить ему жизнь было моим долгом.</Purpose_HealerGrief.stages.0.description>
+
+  <Purpose_Withdrawn.stages.0.label>не моё место</Purpose_Withdrawn.stages.0.label>
+  <Purpose_Withdrawn.stages.0.description>Это не та жизнь, для которой я создан. Она меня изматывает.</Purpose_Withdrawn.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Drive_Healer.label>治愈之心</Drive_Healer.label>
+  <Drive_Healer.description>为守护他人的生命而活。有人死在他手上，会在他心里刻下深深的伤。</Drive_Healer.description>
+
+  <Drive_Predator.label>掠食者</Drive_Predator.label>
+  <Drive_Predator.description>只有在战斗中才觉得自己活着。渴望杀戮，惧怕无力。</Drive_Predator.description>
+
+  <Drive_Bond.label>敞开的心</Drive_Bond.label>
+  <Drive_Bond.description>需要深厚的羁绊才能茁壮。孤立会让他枯萎。</Drive_Bond.description>
+
+  <Drive_Loner.label>独行者</Drive_Loner.label>
+  <Drive_Loner.description>只想被人放着安静做事。人多让他心烦。</Drive_Loner.description>
+
+  <Drive_Glory.label>逐荣者</Drive_Glory.label>
+  <Drive_Glory.description>渴求地位与认可。被人忽视令他难以忍受。</Drive_Glory.description>
+
+  <Drive_Master.label>完美主义者</Drive_Master.label>
+  <Drive_Master.description>一心要将技艺磨到极致，胜过一切。</Drive_Master.description>
+
+  <Drive_Killer.label>杀手</Drive_Killer.label>
+  <Drive_Killer.description>唯有杀戮，才让他真切地感到自己活着。</Drive_Killer.description>
+
+  <Drive_Zealot.label>狂信徒</Drive_Zealot.label>
+  <Drive_Zealot.description>燃烧着侍奉更高真理的渴望，还要逼众人在它面前屈膝。</Drive_Zealot.description>
+
+  <Drive_Hoarder.label>囤积者</Drive_Hoarder.label>
+  <Drive_Hoarder.description>永远不够。唯有财富能平息他心中的空洞。</Drive_Hoarder.description>
+
+  <Drive_Survivor.label>幸存者</Drive_Survivor.label>
+  <Drive_Survivor.description>要比一切与所有人活得更久。绝不，无论如何都不肯死去。</Drive_Survivor.description>
+
+  <Drive_Parent.label>为人父母者</Drive_Parent.label>
+  <Drive_Parent.description>为养育一支能在他身后长久延续的血脉而活。</Drive_Parent.description>
+
+  <Drive_Beastmaster.label>驭兽者</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>信任野兽胜过信任人，野兽也同样信任他。</Drive_Beastmaster.description>
+
+  <Drive_Mechlord.label>机械领主</Drive_Mechlord.label>
+  <Drive_Mechlord.description>梦想拥有一支钢铁大军，对他的每一道命令言听计从。</Drive_Mechlord.description>
+
+  <Drive_Transcendent.label>超越者</Drive_Transcendent.label>
+  <Drive_Transcendent.description>鄙夷血肉之躯的软弱。终将成为超越凡人之物。</Drive_Transcendent.description>
+
+  <Drive_Madman.label>疯者</Drive_Madman.label>
+  <Drive_Madman.description>理智是一座牢笼。他默默地渴望着，彻底挣脱它。</Drive_Madman.description>
+
+  <Drive_Voidhunter.label>虚空猎手</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>凝视黑暗，也想剖开那从黑暗中回望他的东西。</Drive_Voidhunter.description>
+
+  <Drive_Cannibal.label>吞噬者</Drive_Cannibal.label>
+  <Drive_Cannibal.description>在啖食他人中找到意义。饥饿与狩猎之间的界线，早已模糊不清。</Drive_Cannibal.description>
+
+  <Drive_Hunter.label>猎人</Drive_Hunter.label>
+  <Drive_Hunter.description>为追猎与利落的一击而活。荒野就是他的食库。</Drive_Hunter.description>
+
+  <Drive_Builder.label>建造者</Drive_Builder.label>
+  <Drive_Builder.description>一心要用砖石与钢铁筑起一样能在他身后长存之物。</Drive_Builder.description>
+
+  <Drive_Artist.label>艺术家</Drive_Artist.label>
+  <Drive_Artist.description>燃烧着渴望，要创造出美得足以被铭记之物。</Drive_Artist.description>
+
+  <Drive_Provider.label>供养者</Drive_Provider.label>
+  <Drive_Provider.description>在喂饱他人、让他们平安无恙中，找到自己的意义。</Drive_Provider.description>
+
+  <Drive_Ascetic.label>苦行者</Drive_Ascetic.label>
+  <Drive_Ascetic.description>相信磨难能净化灵魂。主动追寻他人避之不及的痛苦。</Drive_Ascetic.description>
+
+  <Drive_Gardener.label>园丁</Drive_Gardener.label>
+  <Drive_Gardener.description>在生长之物间怡然自得，在人群之中却局促不安。</Drive_Gardener.description>
+
+</LanguageData>

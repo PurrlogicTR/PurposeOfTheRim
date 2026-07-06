@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Lifebinder.degreeDatas.0.label>guardián de la vida</Purpose_Lifebinder.degreeDatas.0.label>
+  <Purpose_Lifebinder.degreeDatas.0.description>Luchó por mantener a todos con vida, y ganó. Sanar es ya una segunda naturaleza para él.</Purpose_Lifebinder.degreeDatas.0.description>
+
+  <Purpose_Bloodsworn.degreeDatas.0.label>jurado de sangre</Purpose_Bloodsworn.degreeDatas.0.label>
+  <Purpose_Bloodsworn.degreeDatas.0.description>Se convirtió en el guerrero que estaba destinado a ser. El dolor apenas lo frena.</Purpose_Bloodsworn.degreeDatas.0.description>
+
+  <Purpose_BelovedSoul.degreeDatas.0.label>alma amada</Purpose_BelovedSoul.degreeDatas.0.label>
+  <Purpose_BelovedSoul.degreeDatas.0.description>Se ganó la confianza profunda de quienes le rodean, y la lleva con un orgullo sereno.</Purpose_BelovedSoul.degreeDatas.0.description>
+
+  <Purpose_SelfMade.degreeDatas.0.label>hecho a sí mismo</Purpose_SelfMade.degreeDatas.0.label>
+  <Purpose_SelfMade.degreeDatas.0.description>Forjó su maestría solo, a su manera. Se nota en todo lo que hace.</Purpose_SelfMade.degreeDatas.0.description>
+
+  <Purpose_Renowned.degreeDatas.0.label>renombrado</Purpose_Renowned.degreeDatas.0.label>
+  <Purpose_Renowned.degreeDatas.0.description>Es conocido y respetado por todos. Le escuchan cuando habla.</Purpose_Renowned.degreeDatas.0.description>
+
+  <Purpose_Virtuoso.degreeDatas.0.label>virtuoso</Purpose_Virtuoso.degreeDatas.0.label>
+  <Purpose_Virtuoso.degreeDatas.0.description>Alcanzó la verdadera maestría, trabajando con la soltura de quien ya no tiene nada que demostrar.</Purpose_Virtuoso.degreeDatas.0.description>
+
+  <Purpose_Butcher.degreeDatas.0.label>carnicero de hombres</Purpose_Butcher.degreeDatas.0.label>
+  <Purpose_Butcher.degreeDatas.0.description>Ha matado a tantos que el miedo ya no le alcanza. El dolor apenas lo roza.</Purpose_Butcher.degreeDatas.0.description>
+
+  <Purpose_Chosen.degreeDatas.0.label>el elegido</Purpose_Chosen.degreeDatas.0.label>
+  <Purpose_Chosen.degreeDatas.0.description>Carga con el peso de un mandato sagrado. Los demás callan y escuchan cuando habla.</Purpose_Chosen.degreeDatas.0.description>
+
+  <Purpose_Magnate.degreeDatas.0.label>magnate</Purpose_Magnate.degreeDatas.0.label>
+  <Purpose_Magnate.degreeDatas.0.description>Levantó una fortuna de la nada y nunca perdió el olfato para los negocios.</Purpose_Magnate.degreeDatas.0.description>
+
+  <Purpose_Unbreakable.degreeDatas.0.label>irrompible</Purpose_Unbreakable.degreeDatas.0.label>
+  <Purpose_Unbreakable.degreeDatas.0.description>Sobrevivió a todo lo que intentó matarlo, y simplemente se niega a caer.</Purpose_Unbreakable.degreeDatas.0.description>
+
+  <Purpose_Progenitor.degreeDatas.0.label>progenitor</Purpose_Progenitor.degreeDatas.0.label>
+  <Purpose_Progenitor.degreeDatas.0.description>Crió un linaje que le sobrevivirá. Una presencia reconfortante para quienes guía.</Purpose_Progenitor.degreeDatas.0.description>
+
+  <Purpose_Beastlord.degreeDatas.0.label>señor de las bestias</Purpose_Beastlord.degreeDatas.0.label>
+  <Purpose_Beastlord.degreeDatas.0.description>Se mueve entre las bestias como una de ellas, tranquilo y sin miedo.</Purpose_Beastlord.degreeDatas.0.description>
+
+  <Purpose_Mechlord.degreeDatas.0.label>señor de los mechs</Purpose_Mechlord.degreeDatas.0.label>
+  <Purpose_Mechlord.degreeDatas.0.description>El acero le obedece sin una palabra. Comanda las máquinas como extensiones de su voluntad.</Purpose_Mechlord.degreeDatas.0.description>
+
+  <Purpose_Ascended.degreeDatas.0.label>ascendido</Purpose_Ascended.degreeDatas.0.label>
+  <Purpose_Ascended.degreeDatas.0.description>Se despojó de su fragilidad pieza a pieza. Es más que carne ahora.</Purpose_Ascended.degreeDatas.0.description>
+
+  <Purpose_Touched.degreeDatas.0.label>tocado</Purpose_Touched.degreeDatas.0.label>
+  <Purpose_Touched.degreeDatas.0.description>Fue adonde los cuerdos no pueden seguir, y volvió extraño y curiosamente cautivador.</Purpose_Touched.degreeDatas.0.description>
+
+  <Purpose_Voidslayer.degreeDatas.0.label>verdugo del vacío</Purpose_Voidslayer.degreeDatas.0.label>
+  <Purpose_Voidslayer.degreeDatas.0.description>Se enfrentó a las cosas de la oscuridad y las destripó. Ya pocas cosas lo asustan.</Purpose_Voidslayer.degreeDatas.0.description>
+
+  <Purpose_Sig_Devourer.degreeDatas.0.label>devorador</Purpose_Sig_Devourer.degreeDatas.0.label>
+  <Purpose_Sig_Devourer.degreeDatas.0.description>Ha comido de los de su propia especie sin sentir vergüenza. Ya nada le revuelve el estómago.</Purpose_Sig_Devourer.degreeDatas.0.description>
+
+  <Purpose_Sig_Tracker.degreeDatas.0.label>cazador maestro</Purpose_Sig_Tracker.degreeDatas.0.label>
+  <Purpose_Sig_Tracker.degreeDatas.0.description>Lee la naturaleza salvaje como una página y nunca vuelve con las manos vacías.</Purpose_Sig_Tracker.degreeDatas.0.description>
+
+  <Purpose_Sig_Architect.degreeDatas.0.label>maestro constructor</Purpose_Sig_Architect.degreeDatas.0.label>
+  <Purpose_Sig_Architect.degreeDatas.0.description>Levantó algo hecho para durar generaciones, y construye con una calma certeza.</Purpose_Sig_Architect.degreeDatas.0.description>
+
+  <Purpose_Sig_Auteur.degreeDatas.0.label>autor</Purpose_Sig_Auteur.degreeDatas.0.label>
+  <Purpose_Sig_Auteur.degreeDatas.0.description>Creó algo lo bastante bello como para ser recordado, y nunca perdió el don.</Purpose_Sig_Auteur.degreeDatas.0.description>
+
+  <Purpose_Sig_Nourisher.degreeDatas.0.label>proveedor</Purpose_Sig_Nourisher.degreeDatas.0.label>
+  <Purpose_Sig_Nourisher.degreeDatas.0.description>Alimentó a toda una colonia a través de tiempos difíciles, y lleva una cocina de tranquila eficiencia.</Purpose_Sig_Nourisher.degreeDatas.0.description>
+
+  <Purpose_Sig_Enduring.degreeDatas.0.label>resistente</Purpose_Sig_Enduring.degreeDatas.0.label>
+  <Purpose_Sig_Enduring.degreeDatas.0.description>Atravesó un dolor que quebraría a otros, y aprendió a llevarlo.</Purpose_Sig_Enduring.degreeDatas.0.description>
+
+  <Purpose_Sig_Greenhand.degreeDatas.0.label>mano verde</Purpose_Sig_Greenhand.degreeDatas.0.label>
+  <Purpose_Sig_Greenhand.degreeDatas.0.description>Bajo su cuidado crecen cosas que no crecen para nadie más.</Purpose_Sig_Greenhand.degreeDatas.0.description>
+
+</LanguageData>

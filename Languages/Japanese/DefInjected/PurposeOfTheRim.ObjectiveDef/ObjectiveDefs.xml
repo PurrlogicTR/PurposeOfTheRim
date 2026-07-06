@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Arc_Healer.label>すべての者を救う</Purpose_Arc_Healer.label>
+  <Purpose_Arc_Predator.label>戦の伝説になる</Purpose_Arc_Predator.label>
+  <Purpose_Arc_Bond.label>心から愛される</Purpose_Arc_Bond.label>
+  <Purpose_Arc_Loner.label>独りで技を極める</Purpose_Arc_Loner.label>
+  <Purpose_Arc_Glory_Social.label>皆から敬われる</Purpose_Arc_Glory_Social.label>
+  <Purpose_Arc_Glory_Title.label>貴族の称号を得る</Purpose_Arc_Glory_Title.label>
+  <Purpose_Arc_Master.label>その道の伝説となる</Purpose_Arc_Master.label>
+
+  <Purpose_Minor_Friend.label>親しい友を作る</Purpose_Minor_Friend.label>
+  <Purpose_Minor_Bedroom.label>自分の部屋を持つ</Purpose_Minor_Bedroom.label>
+  <Purpose_Minor_Skill.label>ある仕事に熟達する</Purpose_Minor_Skill.label>
+  <Purpose_Minor_TrueLove.label>真実の愛を見つける</Purpose_Minor_TrueLove.label>
+  <Purpose_Minor_RaiseChild.label>子を大人まで育て上げる</Purpose_Minor_RaiseChild.label>
+
+  <Purpose_Arc_Killer.label>恐れとともに囁かれる名になる</Purpose_Arc_Killer.label>
+  <Purpose_Arc_Zealot.label>選ばれし導き手になる</Purpose_Arc_Zealot.label>
+  <Purpose_Arc_Hoarder.label>莫大な富を築く</Purpose_Arc_Hoarder.label>
+  <Purpose_Arc_Survivor.label>天寿を全うするまで生きる</Purpose_Arc_Survivor.label>
+  <Purpose_Arc_Parent.label>血筋を築く</Purpose_Arc_Parent.label>
+  <Purpose_Arc_Beastmaster.label>群れと絆を結ぶ</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Mechlord.label>メカの軍勢を率いる</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Transcendent.label>肉の弱さを捨て去る</Purpose_Arc_Transcendent.label>
+  <Purpose_Arc_Madman.label>狂気を受け入れる</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Voidhunter.label>闇に潜むものを討つ</Purpose_Arc_Voidhunter.label>
+
+  <Purpose_Arc_Cannibal.label>同族を喰らう</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Hunter.label>狩りの達人になる</Purpose_Arc_Hunter.label>
+  <Purpose_Arc_Builder.label>永く残る記念碑を建てる</Purpose_Arc_Builder.label>
+  <Purpose_Arc_Artist.label>傑作を生み出す</Purpose_Arc_Artist.label>
+  <Purpose_Arc_Provider.label>入植地全体を養う</Purpose_Arc_Provider.label>
+  <Purpose_Arc_Ascetic.label>大いなる苦しみに耐える</Purpose_Arc_Ascetic.label>
+  <Purpose_Arc_Gardener.label>豊かに実る庭を育てる</Purpose_Arc_Gardener.label>
+
+</LanguageData>

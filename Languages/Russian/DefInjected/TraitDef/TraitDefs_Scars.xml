@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Scar_Feverish.degreeDatas.0.label>лихорадочный</Purpose_Scar_Feverish.degreeDatas.0.label>
+  <Purpose_Scar_Feverish.degreeDatas.0.description>Что-то, что он не смог остановить, надломило его. С тех пор его руки утратили твёрдость.</Purpose_Scar_Feverish.degreeDatas.0.description>
+
+  <Purpose_Scar_Shaken.degreeDatas.0.label>потрясённый</Purpose_Scar_Shaken.degreeDatas.0.label>
+  <Purpose_Scar_Shaken.degreeDatas.0.description>Он встретил то, чего боялся больше всего, и вернулся не целым.</Purpose_Scar_Shaken.degreeDatas.0.description>
+
+  <Purpose_Scar_Bitter.degreeDatas.0.label>озлобленный</Purpose_Scar_Bitter.degreeDatas.0.label>
+  <Purpose_Scar_Bitter.degreeDatas.0.description>Он так и не получил признания, которого жаждал, и это его озлобило.</Purpose_Scar_Bitter.degreeDatas.0.description>
+
+  <Purpose_Scar_Heartbroken.degreeDatas.0.label>с разбитым сердцем</Purpose_Scar_Heartbroken.degreeDatas.0.label>
+  <Purpose_Scar_Heartbroken.degreeDatas.0.description>Он потерял то, что любил больше всего, и часть его тихо закрылась.</Purpose_Scar_Heartbroken.degreeDatas.0.description>
+
+  <Purpose_Scar_Hollow.degreeDatas.0.label>опустошённый</Purpose_Scar_Hollow.degreeDatas.0.label>
+  <Purpose_Scar_Hollow.degreeDatas.0.description>Он потянулся к чему-то запредельному и вернулся опустошённым.</Purpose_Scar_Hollow.degreeDatas.0.description>
+
+</LanguageData>

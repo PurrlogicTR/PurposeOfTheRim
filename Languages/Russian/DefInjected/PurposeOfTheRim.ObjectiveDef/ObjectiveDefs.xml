@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Arc_Healer.label>спасти всех</Purpose_Arc_Healer.label>
+  <Purpose_Arc_Predator.label>стать легендой войны</Purpose_Arc_Predator.label>
+  <Purpose_Arc_Bond.label>быть по-настоящему любимым</Purpose_Arc_Bond.label>
+  <Purpose_Arc_Loner.label>в одиночку овладеть ремеслом</Purpose_Arc_Loner.label>
+  <Purpose_Arc_Glory_Social.label>заслужить всеобщее уважение</Purpose_Arc_Glory_Social.label>
+  <Purpose_Arc_Glory_Title.label>получить дворянский титул</Purpose_Arc_Glory_Title.label>
+  <Purpose_Arc_Master.label>стать легендой в своём ремесле</Purpose_Arc_Master.label>
+
+  <Purpose_Minor_Friend.label>завести близкого друга</Purpose_Minor_Friend.label>
+  <Purpose_Minor_Bedroom.label>обзавестись своей комнатой</Purpose_Minor_Bedroom.label>
+  <Purpose_Minor_Skill.label>стать умелым в ремесле</Purpose_Minor_Skill.label>
+  <Purpose_Minor_TrueLove.label>найти настоящую любовь</Purpose_Minor_TrueLove.label>
+  <Purpose_Minor_RaiseChild.label>вырастить ребёнка до взрослого возраста</Purpose_Minor_RaiseChild.label>
+
+  <Purpose_Arc_Killer.label>стать именем, что произносят со страхом</Purpose_Arc_Killer.label>
+  <Purpose_Arc_Zealot.label>стать помазанным вождём</Purpose_Arc_Zealot.label>
+  <Purpose_Arc_Hoarder.label>накопить огромное состояние</Purpose_Arc_Hoarder.label>
+  <Purpose_Arc_Survivor.label>дожить до глубокой старости</Purpose_Arc_Survivor.label>
+  <Purpose_Arc_Parent.label>основать род</Purpose_Arc_Parent.label>
+  <Purpose_Arc_Beastmaster.label>сродниться со стаей</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Mechlord.label>командовать армией мехов</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Transcendent.label>сбросить слабость плоти</Purpose_Arc_Transcendent.label>
+  <Purpose_Arc_Madman.label>принять безумие</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Voidhunter.label>сразить то, что таится во тьме</Purpose_Arc_Voidhunter.label>
+
+  <Purpose_Arc_Cannibal.label>пожирать себе подобных</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Hunter.label>стать мастером-охотником</Purpose_Arc_Hunter.label>
+  <Purpose_Arc_Builder.label>возвести нетленный памятник</Purpose_Arc_Builder.label>
+  <Purpose_Arc_Artist.label>создать шедевр</Purpose_Arc_Artist.label>
+  <Purpose_Arc_Provider.label>прокормить всю колонию</Purpose_Arc_Provider.label>
+  <Purpose_Arc_Ascetic.label>вынести великие страдания</Purpose_Arc_Ascetic.label>
+  <Purpose_Arc_Gardener.label>вырастить цветущий сад</Purpose_Arc_Gardener.label>
+
+</LanguageData>

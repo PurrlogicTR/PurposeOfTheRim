@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Arc_Healer.label>salvar a todos</Purpose_Arc_Healer.label>
+  <Purpose_Arc_Predator.label>convertirse en una leyenda de guerra</Purpose_Arc_Predator.label>
+  <Purpose_Arc_Bond.label>ser amado de verdad</Purpose_Arc_Bond.label>
+  <Purpose_Arc_Loner.label>dominar un oficio en soledad</Purpose_Arc_Loner.label>
+  <Purpose_Arc_Glory_Social.label>ser respetado por todos</Purpose_Arc_Glory_Social.label>
+  <Purpose_Arc_Glory_Title.label>obtener un título nobiliario</Purpose_Arc_Glory_Title.label>
+  <Purpose_Arc_Master.label>volverse legendario en su oficio</Purpose_Arc_Master.label>
+
+  <Purpose_Minor_Friend.label>hacer un amigo íntimo</Purpose_Minor_Friend.label>
+  <Purpose_Minor_Bedroom.label>tener una habitación propia</Purpose_Minor_Bedroom.label>
+  <Purpose_Minor_Skill.label>volverse competente en un oficio</Purpose_Minor_Skill.label>
+  <Purpose_Minor_TrueLove.label>encontrar el amor verdadero</Purpose_Minor_TrueLove.label>
+  <Purpose_Minor_RaiseChild.label>criar a un niño hasta la edad adulta</Purpose_Minor_RaiseChild.label>
+
+  <Purpose_Arc_Killer.label>convertirse en un nombre que se pronuncia con miedo</Purpose_Arc_Killer.label>
+  <Purpose_Arc_Zealot.label>convertirse en un líder ungido</Purpose_Arc_Zealot.label>
+  <Purpose_Arc_Hoarder.label>amasar una vasta fortuna</Purpose_Arc_Hoarder.label>
+  <Purpose_Arc_Survivor.label>vivir hasta una edad avanzada</Purpose_Arc_Survivor.label>
+  <Purpose_Arc_Parent.label>fundar un linaje</Purpose_Arc_Parent.label>
+  <Purpose_Arc_Beastmaster.label>unirse a una manada</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Mechlord.label>comandar un ejército de mechs</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Transcendent.label>despojarse de la debilidad de la carne</Purpose_Arc_Transcendent.label>
+  <Purpose_Arc_Madman.label>abrazar la locura</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Voidhunter.label>abatir las cosas que acechan en la oscuridad</Purpose_Arc_Voidhunter.label>
+
+  <Purpose_Arc_Cannibal.label>alimentarse de los de tu propia especie</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Hunter.label>convertirse en un cazador maestro</Purpose_Arc_Hunter.label>
+  <Purpose_Arc_Builder.label>erigir un monumento duradero</Purpose_Arc_Builder.label>
+  <Purpose_Arc_Artist.label>crear una obra maestra</Purpose_Arc_Artist.label>
+  <Purpose_Arc_Provider.label>alimentar a toda la colonia</Purpose_Arc_Provider.label>
+  <Purpose_Arc_Ascetic.label>soportar un gran sufrimiento</Purpose_Arc_Ascetic.label>
+  <Purpose_Arc_Gardener.label>cultivar un jardín floreciente</Purpose_Arc_Gardener.label>
+
+</LanguageData>
