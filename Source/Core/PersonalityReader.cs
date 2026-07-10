@@ -5,9 +5,10 @@ using Verse;
 namespace PurposeOfTheRim
 {
     // Source unique de verite pour la personnalite d'un pawn, vue par Purpose.
-    //   1. Si Trauma est present : on lit son profil reel (axes + dimensions psy), par
-    //      reflexion via TraumaBridge. Ce profil DERIVE avec le vecu, donc la coherence
-    //      reste vivante (un predateur devenu compatissant cesse d'agir sur sa pulsion).
+    //   1. Si Trauma est present : on lit sa psyche reelle (nodes/facettes de l'API
+    //      Psyche v2), par reflexion via TraumaBridge. Cette psyche DERIVE avec le vecu,
+    //      donc la coherence reste vivante (un predateur devenu compatissant cesse
+    //      d'agir sur sa pulsion).
     //   2. Sinon : repli sur une approximation tiree des traits vanilla, pour que Purpose
     //      reste coherent en standalone (un Psychopathe ne tombe pas Soigneur sans Trauma).
     // Toutes les valeurs sont normalisees -1..+1.
@@ -22,7 +23,7 @@ namespace PurposeOfTheRim
         public static float Channel(Pawn pawn, PersonalityChannel ch)
         {
             if (pawn == null) return 0f;
-            if (TraumaBridge.TryReadPersonality(pawn, FieldName(ch), out float v))
+            if (TraumaBridge.TryReadPersonality(pawn, PsycheDefName(ch), out float v))
                 return Mathf.Clamp(v, -1f, 1f);
             return VanillaProxy(pawn, ch);
         }
@@ -41,18 +42,20 @@ namespace PurposeOfTheRim
             return bias;
         }
 
-        // Nom du champ float correspondant cote PersonalityProfile de Trauma.
-        private static string FieldName(PersonalityChannel ch)
+        // Def Psyche (v2) correspondant a chaque canal. Nodes en priorite (la couche
+        // que tout lit) ; Sociability n'a pas de node dedie cote Trauma, on lit la
+        // facette directement (meme semantique Solitaire <-> Sociable).
+        private static string PsycheDefName(PersonalityChannel ch)
         {
             switch (ch)
             {
-                case PersonalityChannel.Empathy: return "empathy";
-                case PersonalityChannel.Temperament: return "temperament";
-                case PersonalityChannel.Resilience: return "resilience";
-                case PersonalityChannel.Sociability: return "sociability";
-                case PersonalityChannel.Optimism: return "optimism";
-                case PersonalityChannel.Ambition: return "ambition";
-                default: return "honesty";
+                case PersonalityChannel.Empathy: return "Psyche_Node_Compassion";
+                case PersonalityChannel.Temperament: return "Psyche_Node_Irritability";
+                case PersonalityChannel.Resilience: return "Psyche_Node_ShockResistance";
+                case PersonalityChannel.Sociability: return "Psyche_Facet_Sociability";
+                case PersonalityChannel.Optimism: return "Psyche_Node_Optimism";
+                case PersonalityChannel.Ambition: return "Psyche_Node_Ambition";
+                default: return "Psyche_Node_Honesty";
             }
         }
 
