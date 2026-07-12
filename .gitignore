@@ -6,3 +6,5 @@ Source/bin/
 
 # Icon working files (generation / background-removal scratch, not part of the release)
 _icons-wip/
+# CocoIndex Code (ccc)
+/.cocoindex_code/

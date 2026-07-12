@@ -103,7 +103,11 @@ namespace PurposeOfTheRim
             try
             {
                 float now = Time.realtimeSinceStartup;
-                active.RemoveAll(t => t.Expired(now));
+                // Boucle inverse plutot que RemoveAll(lambda) : la capture de 'now'
+                // allouait une closure a chaque OnGUI, meme sans aucun toast actif
+                // (finding review, audit).
+                for (int i = active.Count - 1; i >= 0; i--)
+                    if (active[i].Expired(now)) active.RemoveAt(i);
                 while (active.Count < MaxVisible && pending.Count > 0)
                 {
                     PurposeToast t = pending.Dequeue();
@@ -122,12 +126,12 @@ namespace PurposeOfTheRim
                     float elapsed = now - t.spawnRealtime;
                     float alpha = t.Alpha(elapsed);
                     float slide = t.SlideProgress(elapsed);
-                    float h = MeasureHeight(t, textW);
+                    float h = MeasureHeight(t, textW, out float titleH, out float bodyH);
 
                     float rise = (1f - slide) * 36f;   // monte depuis le bas a l'apparition
                     Rect rect = new Rect((UI.screenWidth - Width) / 2f, cursorBottom - h + rise, Width, h);
 
-                    Draw(t, rect, alpha);
+                    Draw(t, rect, alpha, titleH, bodyH);
 
                     if (Event.current.type == EventType.MouseDown
                         && Mouse.IsOver(rect) && alpha > 0.4f)
@@ -154,18 +158,21 @@ namespace PurposeOfTheRim
         }
 
         // Hauteur necessaire pour contenir titre + corps a la largeur donnee (texte qui
-        // s'enroule, plus aucune coupure). Reset de la police a la sortie.
-        private static float MeasureHeight(PurposeToast t, float textW)
+        // s'enroule, plus aucune coupure). Reset de la police a la sortie. Sort aussi
+        // titleH/bodyH pour que Draw ne repaye pas les memes Text.CalcHeight (layout
+        // Unity, cout CPU reel) une deuxieme fois par toast et par OnGUI (finding
+        // review, audit).
+        private static float MeasureHeight(PurposeToast t, float textW, out float titleH, out float bodyH)
         {
             Text.Font = GameFont.Small;
-            float titleH = Text.CalcHeight(t.title, textW);
+            titleH = Text.CalcHeight(t.title, textW);
             Text.Font = GameFont.Tiny;
-            float bodyH = string.IsNullOrEmpty(t.body) ? 0f : Text.CalcHeight(t.body, textW);
+            bodyH = string.IsNullOrEmpty(t.body) ? 0f : Text.CalcHeight(t.body, textW);
             Text.Font = GameFont.Small;
             return Mathf.Max(MinHeight, PadY + titleH + 2f + bodyH + PadY);
         }
 
-        private static void Draw(PurposeToast t, Rect rect, float alpha)
+        private static void Draw(PurposeToast t, Rect rect, float alpha, float titleH, float bodyH)
         {
             if (alpha <= 0.01f) return;
 
@@ -221,12 +228,10 @@ namespace PurposeOfTheRim
 
             Text.Anchor = TextAnchor.UpperLeft;
             Text.Font = GameFont.Small;
-            float titleH = Text.CalcHeight(t.title, textW);
             GUI.color = WithA(new Color(0.96f, 0.96f, 0.98f), alpha);
             Widgets.Label(new Rect(textX, rect.y + PadY, textW, titleH), t.title);
 
             Text.Font = GameFont.Tiny;
-            float bodyH = string.IsNullOrEmpty(t.body) ? 0f : Text.CalcHeight(t.body, textW);
             GUI.color = WithA(new Color(0.78f, 0.80f, 0.84f), alpha);
             Widgets.Label(new Rect(textX, rect.y + PadY + titleH + 2f, textW, bodyH), t.body);
 

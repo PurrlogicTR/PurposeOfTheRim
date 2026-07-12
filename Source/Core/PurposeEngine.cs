@@ -42,12 +42,21 @@ namespace PurposeOfTheRim
                         && now - os.assignedTick >= os.def.revealAfterTicks)
                     {
                         os.revealed = true;
-                        // Deja accompli pendant la fenetre cachee : on complete en silence
-                        // (pas de revelation + accomplissement, deux lettres le meme tick).
+                        // Deja accompli pendant la fenetre cachee : on saute seulement la
+                        // lettre de revelation (une seule lettre ce tick, celle de
+                        // l'accomplissement), mais la recompense passe par le vrai
+                        // Complete : trait signature, thought, resilience Trauma.
+                        // L'ancien code posait juste completed=true et perdait tout ca
+                        // definitivement (finding review, audit).
                         if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
+                        {
                             os.completed = true;
+                            Complete(pawn, os);
+                        }
                         else
+                        {
                             Reveal(pawn, os.def.label);
+                        }
                         continue;
                     }
 
