@@ -15,7 +15,9 @@ namespace PurposeOfTheRim
         public static PawnPurpose Generate(Pawn pawn)
         {
             var drives = DefDatabase<DriveDef>.AllDefsListForReading
-                .Where(d => ModActive(d.requiredMod)).ToList();
+                .Where(d => ModActive(d.requiredMod)
+                    && PurposeUtil.Eligible(pawn, d.minAge, d.excludeTraits, d.requiredWorkTags))
+                .ToList();
             if (drives.Count == 0) return null;
 
             var drive = drives.RandomElementByWeight(d => d.genWeight * PersonalityReader.DriveBias(pawn, d));
@@ -24,7 +26,10 @@ namespace PurposeOfTheRim
 
             // Arc : prefere un arc PAS deja accompli. Si tous le sont, on garde le premier
             // mais marque accompli en silence (pas de lettre : il l'a deja vecu avant nous).
-            var arcCandidates = drive.arcObjectives.Where(o => ModActive(o.requiredMod)).ToList();
+            var arcCandidates = drive.arcObjectives
+                .Where(o => ModActive(o.requiredMod)
+                    && PurposeUtil.Eligible(pawn, o.minAge, o.excludeTraits, o.requiredWorkTags))
+                .ToList();
             arcCandidates.Shuffle();
             ObjectiveState arcState = null;
             foreach (var a in arcCandidates)
@@ -41,7 +46,9 @@ namespace PurposeOfTheRim
 
             // Mineurs : 0 a 2, en SAUTANT ceux deja accomplis.
             var minorPool = (drive.minorObjectives.Count > 0 ? drive.minorObjectives : GlobalMinors())
-                .Where(o => ModActive(o.requiredMod)).ToList();
+                .Where(o => ModActive(o.requiredMod)
+                    && PurposeUtil.Eligible(pawn, o.minAge, o.excludeTraits, o.requiredWorkTags))
+                .ToList();
             minorPool.Shuffle();
             int want = Rand.RangeInclusive(0, 2);
             int added = 0;
@@ -135,7 +142,9 @@ namespace PurposeOfTheRim
                 case "Ludeon.RimWorld.Ideology": return ModsConfig.IdeologyActive;
                 case "Ludeon.RimWorld.Biotech": return ModsConfig.BiotechActive;
                 case "Ludeon.RimWorld.Anomaly": return ModsConfig.AnomalyActive;
-                default: return ModLister.GetActiveModWithIdentifier(id) != null;
+                case "Ludeon.RimWorld.Odyssey": return ModsConfig.OdysseyActive;
+                // ignorePostfix : les installs Workshop portent un packageId suffixe "_steam".
+                default: return ModLister.GetActiveModWithIdentifier(id, ignorePostfix: true) != null;
             }
         }
     }

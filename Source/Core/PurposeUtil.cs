@@ -1,9 +1,28 @@
+using System.Collections.Generic;
+using RimWorld;
 using Verse;
 
 namespace PurposeOfTheRim
 {
     public static class PurposeUtil
     {
+        // Filtres d'eligibilite communs aux drives et objectifs, verifies a l'assignation
+        // uniquement (l'identite ne change pas apres coup). Evite les incoherences :
+        // objectif violent sur un pacifiste, objectif d'amour sur un enfant, etc.
+        public static bool Eligible(Pawn pawn, int minAge, List<TraitDef> excludeTraits,
+            WorkTags requiredWorkTags)
+        {
+            if (pawn == null) return false;
+            if (minAge > 0 && pawn.ageTracker != null
+                && pawn.ageTracker.AgeBiologicalYears < minAge) return false;
+            if (requiredWorkTags != WorkTags.None
+                && (pawn.CombinedDisabledWorkTags & requiredWorkTags) != WorkTags.None) return false;
+            if (excludeTraits != null && pawn.story?.traits != null)
+                foreach (var t in excludeTraits)
+                    if (t != null && pawn.story.traits.HasTrait(t)) return false;
+            return true;
+        }
+
         // "A nous" : colon ou prisonnier de la colonie (peu importe la presence). Sert au
         // nettoyage : tout ce qui n'est pas a nous est purge de la memoire.
         public static bool IsOurs(Pawn p)

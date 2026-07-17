@@ -38,6 +38,9 @@ namespace PurposeOfTheRim
                 {
                     if (os.def == null) continue;
 
+                    if (!os.completed)
+                        os.def.Worker?.SampleTick(pawn, os);
+
                     if (!os.revealed && os.def.revealAfterTicks > 0
                         && now - os.assignedTick >= os.def.revealAfterTicks)
                     {

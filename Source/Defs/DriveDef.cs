@@ -30,6 +30,11 @@ namespace PurposeOfTheRim
         public PurposeRarity rarity = PurposeRarity.Common;
         public string iconPath;
 
+        // Eligibilite (verifiee a l'assignation ; voir PurposeUtil.Eligible).
+        public int minAge = -1;
+        public List<TraitDef> excludeTraits;
+        public WorkTags requiredWorkTags = WorkTags.None;
+
         // Version ratee : faible chance (failureChance) d'une cicatrice (trait signature
         // negatif) quand l'echec defini du drive frappe vraiment. Jamais sur l'inaction.
         public TraitDef failureScar;

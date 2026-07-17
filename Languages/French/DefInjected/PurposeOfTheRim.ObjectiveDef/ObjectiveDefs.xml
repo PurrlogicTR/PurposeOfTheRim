@@ -34,4 +34,49 @@
   <Purpose_Arc_Ascetic.label>endurer de grandes souffrances</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>faire pousser un jardin florissant</Purpose_Arc_Gardener.label>
 
+  <!-- Vague 4 : DLC profonds -->
+  <Purpose_Minor_Title.label>se faire une place à la cour</Purpose_Minor_Title.label>
+  <Purpose_Minor_Psylink.label>éveiller un lien psychique</Purpose_Minor_Psylink.label>
+  <Purpose_Arc_Psion.label>communier avec les esprits archotech</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Consul.label>s'élever parmi la plus haute noblesse</Purpose_Arc_Consul.label>
+  <Purpose_Minor_Faithful.label>atteindre une conviction inébranlable</Purpose_Minor_Faithful.label>
+  <Purpose_Arc_Prophet.label>devenir la voix de la foi</Purpose_Arc_Prophet.label>
+  <Purpose_Minor_Mechlink.label>se lier à un mechlink</Purpose_Minor_Mechlink.label>
+  <Purpose_Arc_Geneshaper.label>réécrire sa propre chair</Purpose_Arc_Geneshaper.label>
+  <Purpose_Minor_FirstEntity.label>tuer l'une des horreurs</Purpose_Minor_FirstEntity.label>
+  <Purpose_Arc_Suppressor.label>traîner les horreurs à terre, vivantes</Purpose_Arc_Suppressor.label>
+
+  <!-- Vague 4 : arcs vanilla -->
+  <Purpose_Arc_Scholar.label>percer les secrets du monde</Purpose_Arc_Scholar.label>
+  <Purpose_Arc_Redeemer.label>faire de ses ennemis une famille</Purpose_Arc_Redeemer.label>
+  <Purpose_Arc_Delver.label>tailler un royaume dans la roche</Purpose_Arc_Delver.label>
+  <Purpose_Arc_Deadeye.label>réussir le tir impossible</Purpose_Arc_Deadeye.label>
+
+  <!-- Vague 4 : mineurs vanilla -->
+  <Purpose_Minor_Tame.label>apprivoiser une créature sauvage</Purpose_Minor_Tame.label>
+  <Purpose_Minor_Cook.label>cuisiner une centaine de repas</Purpose_Minor_Cook.label>
+  <Purpose_Minor_Harvest.label>rentrer une grande récolte</Purpose_Minor_Harvest.label>
+  <Purpose_Minor_Recruit.label>rallier un ennemi à sa cause</Purpose_Minor_Recruit.label>
+  <Purpose_Minor_Tend.label>soigner les blessés</Purpose_Minor_Tend.label>
+  <Purpose_Minor_Construct.label>bâtir de ses propres mains</Purpose_Minor_Construct.label>
+  <Purpose_Minor_Mine.label>creuser au plus profond de la terre</Purpose_Minor_Mine.label>
+  <Purpose_Minor_Hunt.label>faire ses preuves comme chasseur</Purpose_Minor_Hunt.label>
+
+  <!-- Vague 4 : Odyssey -->
+  <Purpose_Minor_Fishing.label>apprendre la patience de la ligne</Purpose_Minor_Fishing.label>
+  <Purpose_Arc_Fisher.label>vivre de la canne et de la ligne</Purpose_Arc_Fisher.label>
+  <Purpose_Minor_Vacskin.label>rendre le vide survivable</Purpose_Minor_Vacskin.label>
+  <Purpose_Arc_Skyfarer.label>ne faire qu'un avec la barre</Purpose_Arc_Skyfarer.label>
+
+  <!-- Vague 4 : mods communs -->
+  <Purpose_Minor_Drive.label>prendre le volant</Purpose_Minor_Drive.label>
+  <Purpose_Arc_Roadborn.label>vivre une vie sur la route</Purpose_Arc_Roadborn.label>
+  <Purpose_Arc_Archon.label>gravir les voies psychiques</Purpose_Arc_Archon.label>
+
+  <!-- Vague 5 : moments vécus -->
+  <Purpose_Minor_Aurora.label>voir le ciel s'embraser</Purpose_Minor_Aurora.label>
+  <Purpose_Minor_Catharsis.label>connaître une vraie catharsis</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_Luciferium.label>embrasser le démon mécanite</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_CheatDeath.label>revenir d'entre les morts</Purpose_Minor_CheatDeath.label>
+
 </LanguageData>

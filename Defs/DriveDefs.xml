@@ -20,6 +20,7 @@
 
   <PurposeOfTheRim.DriveDef>
     <defName>Drive_Predator</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
     <failureScar>Purpose_Scar_Shaken</failureScar>
     <failureChance>0.10</failureChance>
     <iconPath>Purpose/Drives/Predator</iconPath>
@@ -84,6 +85,7 @@
     <arcObjectives>
       <li>Purpose_Arc_Glory_Social</li>
       <li>Purpose_Arc_Glory_Title</li>
+      <li>Purpose_Arc_Consul</li>
     </arcObjectives>
     <personalityAffinities>
       <li><channel>Ambition</channel><weight>1.2</weight></li>
@@ -111,6 +113,8 @@
 
   <PurposeOfTheRim.DriveDef>
     <defName>Drive_Killer</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <excludeTraits><li>Kind</li></excludeTraits>
     <failureScar>Purpose_Scar_Shaken</failureScar>
     <failureChance>0.10</failureChance>
     <iconPath>Purpose/Drives/Killer</iconPath>
@@ -137,7 +141,10 @@
     <rarity>Rare</rarity>
     <genWeight>0.9</genWeight>
     <requiredMod>Ludeon.RimWorld.Ideology</requiredMod>
-    <arcObjectives><li>Purpose_Arc_Zealot</li></arcObjectives>
+    <arcObjectives>
+      <li>Purpose_Arc_Zealot</li>
+      <li>Purpose_Arc_Prophet</li>
+    </arcObjectives>
     <personalityAffinities>
       <li><channel>Ambition</channel><weight>0.8</weight></li>
       <li><channel>Temperament</channel><weight>0.4</weight></li>
@@ -180,6 +187,7 @@
 
   <PurposeOfTheRim.DriveDef>
     <defName>Drive_Parent</defName>
+    <minAge>16</minAge>
     <failureScar>Purpose_Scar_Heartbroken</failureScar>
     <failureChance>0.10</failureChance>
     <iconPath>Purpose/Drives/Parent</iconPath>
@@ -240,7 +248,10 @@
     <description>Despises the weakness of flesh. Will become something more than human.</description>
     <rarity>Legendary</rarity>
     <genWeight>0.6</genWeight>
-    <arcObjectives><li>Purpose_Arc_Transcendent</li></arcObjectives>
+    <arcObjectives>
+      <li>Purpose_Arc_Transcendent</li>
+      <li>Purpose_Arc_Geneshaper</li>
+    </arcObjectives>
     <personalityAffinities>
       <li><channel>Empathy</channel><weight>-0.6</weight></li>
       <li><channel>Resilience</channel><weight>0.5</weight></li>
@@ -267,6 +278,7 @@
 
   <PurposeOfTheRim.DriveDef>
     <defName>Drive_Voidhunter</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
     <failureScar>Purpose_Scar_Shaken</failureScar>
     <failureChance>0.10</failureChance>
     <iconPath>Purpose/Drives/Voidhunter</iconPath>
@@ -275,7 +287,10 @@
     <rarity>Rare</rarity>
     <genWeight>0.8</genWeight>
     <requiredMod>Ludeon.RimWorld.Anomaly</requiredMod>
-    <arcObjectives><li>Purpose_Arc_Voidhunter</li></arcObjectives>
+    <arcObjectives>
+      <li>Purpose_Arc_Voidhunter</li>
+      <li>Purpose_Arc_Suppressor</li>
+    </arcObjectives>
     <personalityAffinities>
       <li><channel>Temperament</channel><weight>0.5</weight></li>
       <li><channel>Resilience</channel><weight>0.4</weight></li>
@@ -287,6 +302,8 @@
 
   <PurposeOfTheRim.DriveDef>
     <defName>Drive_Cannibal</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <excludeTraits><li>Kind</li></excludeTraits>
     <iconPath>Purpose/Drives/Cannibal</iconPath>
     <label>devourer</label>
     <description>Finds meaning in consuming others. The line between hunger and hunting has long since blurred.</description>
@@ -303,6 +320,7 @@
 
   <PurposeOfTheRim.DriveDef>
     <defName>Drive_Hunter</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
     <iconPath>Purpose/Drives/Hunter</iconPath>
     <label>hunter</label>
     <description>Lives for the chase and the clean kill. The wilds are their larder.</description>
@@ -398,6 +416,170 @@
     </personalityAffinities>
     <nightmares><li>Purpose_NM_Fire</li></nightmares>
     <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <!-- ===== Vague 4 : DLC profonds + records vanilla + mods communs ===== -->
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Psion</defName>
+    <iconPath>Purpose/Drives/Psion</iconPath>
+    <label>psion</label>
+    <description>Hears the hum behind the veil of the world, and wants to answer it.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.7</genWeight>
+    <requiredMod>Ludeon.RimWorld.Royalty</requiredMod>
+    <arcObjectives>
+      <li>Purpose_Arc_Psion</li>
+      <li>Purpose_Arc_Archon</li>
+    </arcObjectives>
+    <personalityAffinities>
+      <li><channel>Resilience</channel><weight>0.5</weight></li>
+      <li><channel>Sociability</channel><weight>-0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Madness</li></nightmares>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Geneshaper</defName>
+    <iconPath>Purpose/Drives/Geneshaper</iconPath>
+    <label>geneshaper</label>
+    <description>Sees their own body as a first draft. The helix is theirs to rewrite.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.7</genWeight>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Geneshaper</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.6</weight></li>
+      <li><channel>Honesty</channel><weight>-0.3</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Scholar</defName>
+    <iconPath>Purpose/Drives/Scholar</iconPath>
+    <label>scholar</label>
+    <description>Needs to understand how everything works. Ignorance is the one thing they fear.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Scholar</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.5</weight></li>
+      <li><channel>Sociability</channel><weight>-0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Madness</li></nightmares>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Redeemer</defName>
+    <iconPath>Purpose/Drives/Redeemer</iconPath>
+    <label>redeemer</label>
+    <description>Believes nobody is beyond saving, and means to prove it, one soul at a time.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.8</genWeight>
+    <arcObjectives><li>Purpose_Arc_Redeemer</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Empathy</channel><weight>1.0</weight></li>
+      <li><channel>Optimism</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_LoseLovedOne</li></nightmares>
+    <failureScar>Purpose_Scar_Heartbroken</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Delver</defName>
+    <iconPath>Purpose/Drives/Delver</iconPath>
+    <label>delver</label>
+    <description>Feels safest under a mountain of stone. The deep places call to them.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Delver</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Sociability</channel><weight>-0.6</weight></li>
+      <li><channel>Resilience</channel><weight>0.5</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Sharpshooter</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Drives/Sharpshooter</iconPath>
+    <label>sharpshooter</label>
+    <description>One breath, one shot. Everything else in life is just waiting between targets.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <arcObjectives><li>Purpose_Arc_Deadeye</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Temperament</channel><weight>-0.5</weight></li>
+      <li><channel>Sociability</channel><weight>-0.3</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Fisher</defName>
+    <iconPath>Purpose/Drives/Fisher</iconPath>
+    <label>fisher</label>
+    <description>Happiest with a line in the water and nobody talking. The catch is almost beside the point.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Fisher</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Sociability</channel><weight>-0.5</weight></li>
+      <li><channel>Temperament</channel><weight>-0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Helpless</li></nightmares>
+    <failureScar>Purpose_Scar_Hollow</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Skyfarer</defName>
+    <iconPath>Purpose/Drives/Skyfarer</iconPath>
+    <label>skyfarer</label>
+    <description>Looks up more than around. One day the sky will be theirs, and the ground a memory.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.8</genWeight>
+    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Skyfarer</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Ambition</channel><weight>0.5</weight></li>
+      <li><channel>Optimism</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Roadborn</defName>
+    <iconPath>Purpose/Drives/Roadborn</iconPath>
+    <label>roadborn</label>
+    <description>Never at peace standing still. The horizon is the only home they trust.</description>
+    <rarity>Uncommon</rarity>
+    <genWeight>0.9</genWeight>
+    <requiredMod>SmashPhil.VehicleFramework</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Roadborn</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Optimism</channel><weight>0.4</weight></li>
+      <li><channel>Sociability</channel><weight>-0.3</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+    <failureScar>Purpose_Scar_Shaken</failureScar>
     <failureChance>0.10</failureChance>
   </PurposeOfTheRim.DriveDef>
 

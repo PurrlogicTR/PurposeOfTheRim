@@ -98,6 +98,32 @@ A life goal. `workerClass` decides when it is complete. Pick one of the built-in
 | `ObjectiveWorker_BionicCount` | N installed bionic/archotech parts | `targetCount` |
 | `ObjectiveWorker_Wealth` | colony wealth reaches the target | `targetCount` |
 | `ObjectiveWorker_AgeReached` | biological age reaches the target | `targetCount` |
+| `ObjectiveWorker_PsylinkLevel` | psylink level reaches the target (Royalty) | `targetCount` |
+| `ObjectiveWorker_IdeoLeader` | holds the leader role of their ideoligion (Ideology) | — |
+| `ObjectiveWorker_Certainty` | ideoligion certainty reaches the target percent (Ideology) | `targetCount` (0–100) |
+| `ObjectiveWorker_XenogeneCount` | carries N implanted xenogenes (Biotech) | `targetCount` |
+| `ObjectiveWorker_Mechlink` | is a mechanitor (Biotech) | — |
+| `ObjectiveWorker_TimeDriving` | sampled in-game hours spent crewing a movement seat of any Vehicle Framework vehicle; `targetCount` 1 = has driven at least once | `targetCount` |
+| `ObjectiveWorker_PsycastLevel` | Vanilla Psycasts Expanded psycaster level reaches the target | `targetCount` |
+| `ObjectiveWorker_TimeInJob` | sampled in-game hours spent in any `JobDef` (silent-fail), e.g. `Fish` (Odyssey) | `job` (JobDef defName), `targetCount` |
+| `ObjectiveWorker_HasHediff` | carries any `HediffDef` — implant, condition, mutation (silent-fail), e.g. `PilotAssistant` (Odyssey) | `hediff` (HediffDef defName) |
+| `ObjectiveWorker_HasThought` | carries a mood memory of any `ThoughtDef` (silent-fail) — vanilla thoughts double as free event sensors: `Aurora`, `Catharsis`… | `thought` (ThoughtDef defName) |
+
+Memories expire after a few days, so `ObjectiveWorker_HasThought` belongs on **Small** objectives only: a hidden Arc could miss its thought during the reveal window.
+
+### Eligibility filters
+
+Both `DriveDef` and `ObjectiveDef` accept optional eligibility fields, checked once at assignment. Use them to keep the roll coherent — no bloodthirsty dreams for a pacifist, no romance goals for a child:
+
+```xml
+<minAge>16</minAge>                                <!-- minimum biological age -->
+<requiredWorkTags>Violent</requiredWorkTags>       <!-- skip if any listed WorkTag is disabled -->
+<excludeTraits><li>Kind</li></excludeTraits>       <!-- skip if the pawn has any of these traits -->
+```
+
+`excludeTraits` is a hard cross-reference: only list traits from the base game or from mods your addon already depends on.
+
+`ObjectiveWorker_TimeDriving` and `ObjectiveWorker_PsycastLevel` resolve their mod types by reflection and are no-ops when the mod is absent — always pair them with the matching `requiredMod` (`SmashPhil.VehicleFramework`, `VanillaExpanded.VPsycastsE`) so the objective is never rolled without its mod.
 
 Use metrics the game actually records. Avoid anything that depends on tracking which pawn did what to whom: it is fragile and tends to cause problems.
 

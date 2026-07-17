@@ -10,6 +10,11 @@ namespace PurposeOfTheRim
 
         public abstract bool IsComplete(Pawn pawn, ObjectiveState state);
 
+        // Appele par le moteur a chaque check horaire sur un objectif non accompli.
+        // Permet aux workers d'echantillonner un etat transitoire dans state.tally
+        // (ex: le pawn est au volant en ce moment). No-op par defaut.
+        public virtual void SampleTick(Pawn pawn, ObjectiveState state) { }
+
         // Indice de progression pour l'onglet (ex: "cooking 3 / 8"). null = pas d'indice.
         public virtual string ProgressLabel(Pawn pawn, ObjectiveState state) => null;
 

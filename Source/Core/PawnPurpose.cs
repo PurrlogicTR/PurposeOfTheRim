@@ -11,6 +11,7 @@ namespace PurposeOfTheRim
         public bool revealed;
         public bool completed;
         public int assignedTick;
+        public int tally; // compteur d'echantillonnage (workers a SampleTick, ex: heures au volant)
 
         public void ExposeData()
         {
@@ -19,6 +20,7 @@ namespace PurposeOfTheRim
             Scribe_Values.Look(ref revealed, "revealed", false);
             Scribe_Values.Look(ref completed, "completed", false);
             Scribe_Values.Look(ref assignedTick, "assignedTick", 0);
+            Scribe_Values.Look(ref tally, "tally", 0);
         }
     }
 
