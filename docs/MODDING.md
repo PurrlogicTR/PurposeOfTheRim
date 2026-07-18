@@ -105,7 +105,9 @@ A life goal. `workerClass` decides when it is complete. Pick one of the built-in
 | `ObjectiveWorker_Mechlink` | is a mechanitor (Biotech) | — |
 | `ObjectiveWorker_TimeDriving` | sampled in-game hours spent crewing a movement seat of any Vehicle Framework vehicle; `targetCount` 1 = has driven at least once | `targetCount` |
 | `ObjectiveWorker_PsycastLevel` | Vanilla Psycasts Expanded psycaster level reaches the target | `targetCount` |
-| `ObjectiveWorker_TimeInJob` | sampled in-game hours spent in any `JobDef` (silent-fail), e.g. `Fish` (Odyssey) | `job` (JobDef defName), `targetCount` |
+| `ObjectiveWorker_TimeInJob` | sampled in-game hours spent in any `JobDef` (silent-fail); `job` accepts a comma-separated list, first existing JobDef wins — e.g. `Fish,VCEF_FishJob` covers Odyssey and Vanilla Fishing Expanded | `job` (JobDef defName(s)), `targetCount` |
+| `ObjectiveWorker_WornApparelType` | wears an apparel of the given class (full type name, silent-fail), e.g. `VFEPirates.Apparel_Warcasket` | `apparelClass` |
+| `ObjectiveWorker_Expertise` | holds N Vanilla Skills Expanded expertises (reflection, no-op without VSE) | `targetCount` |
 | `ObjectiveWorker_HasHediff` | carries any `HediffDef` — implant, condition, mutation (silent-fail), e.g. `PilotAssistant` (Odyssey) | `hediff` (HediffDef defName) |
 | `ObjectiveWorker_HasThought` | carries a mood memory of any `ThoughtDef` (silent-fail) — vanilla thoughts double as free event sensors: `Aurora`, `Catharsis`… | `thought` (ThoughtDef defName) |
 
@@ -123,7 +125,9 @@ Both `DriveDef` and `ObjectiveDef` accept optional eligibility fields, checked o
 
 `excludeTraits` is a hard cross-reference: only list traits from the base game or from mods your addon already depends on.
 
-`ObjectiveWorker_TimeDriving` and `ObjectiveWorker_PsycastLevel` resolve their mod types by reflection and are no-ops when the mod is absent — always pair them with the matching `requiredMod` (`SmashPhil.VehicleFramework`, `VanillaExpanded.VPsycastsE`) so the objective is never rolled without its mod.
+`ObjectiveWorker_TimeDriving`, `ObjectiveWorker_PsycastLevel`, `ObjectiveWorker_Expertise` and `ObjectiveWorker_WornApparelType` resolve their mod types by reflection and are no-ops when the mod is absent — always pair them with the matching `requiredMod` (`SmashPhil.VehicleFramework`, `VanillaExpanded.VPsycastsE`, `vanillaexpanded.skills`, `OskarPotocki.VFE.Pirates`) so the objective is never rolled without its mod.
+
+`requiredMod` accepts a comma-separated list meaning *any of* — e.g. `Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF` keeps the fishing content available whether fishing comes from Odyssey or from Vanilla Fishing Expanded.
 
 Use metrics the game actually records. Avoid anything that depends on tracking which pawn did what to whom: it is fragile and tends to cause problems.
 

@@ -517,6 +517,34 @@
   </TraitDef>
 
   <TraitDef>
+    <defName>Purpose_Sig_Specialist</defName>
+    <degreeDatas>
+      <li>
+        <label>true specialist</label>
+        <description>They narrowed their whole life down to one craft, and it made them formidable.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.04</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Ironclad</defName>
+    <degreeDatas>
+      <li>
+        <label>ironclad</label>
+        <description>They sealed themselves into walking steel and never looked back. The weight feels like home.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <CarryingCapacity>20</CarryingCapacity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
     <defName>Purpose_Sig_Archon</defName>
     <degreeDatas>
       <li>

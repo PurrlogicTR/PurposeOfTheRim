@@ -79,4 +79,8 @@
   <Purpose_Minor_Luciferium.label>embrasser le démon mécanite</Purpose_Minor_Luciferium.label>
   <Purpose_Minor_CheatDeath.label>revenir d'entre les morts</Purpose_Minor_CheatDeath.label>
 
+  <!-- Vague 6 : Vanilla Expanded -->
+  <Purpose_Arc_Specialist.label>être reconnu comme un vrai spécialiste</Purpose_Arc_Specialist.label>
+  <Purpose_Arc_Warcasket.label>devenir une forteresse vivante</Purpose_Arc_Warcasket.label>
+
 </LanguageData>

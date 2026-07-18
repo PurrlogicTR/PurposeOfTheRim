@@ -5,9 +5,10 @@ namespace PurposeOfTheRim
 {
     // Echantillonne a chaque check horaire : si le job courant du pawn est def.job,
     // state.tally gagne 1 heure. Accompli a targetCount heures echantillonnees.
-    // def.job est resolu en silent-fail : un JobDef absent (DLC ou mod manquant, nom
-    // errone) => jamais accompli, pas de crash. Couvre la peche Odyssey (Fish) et
-    // n'importe quel job long de mod en pur XML.
+    // def.job est resolu en silent-fail et accepte une liste separee par virgules :
+    // le premier JobDef existant gagne (ex: "Fish,VCEF_FishJob" couvre la peche
+    // Odyssey ET Vanilla Fishing Expanded). Un job absent => jamais accompli, pas
+    // de crash. Couvre n'importe quel job long de mod en pur XML.
     public class ObjectiveWorker_TimeInJob : ObjectiveWorker
     {
         private JobDef jobInt;
@@ -19,7 +20,12 @@ namespace PurposeOfTheRim
             {
                 if (!resolved)
                 {
-                    jobInt = DefDatabase<JobDef>.GetNamedSilentFail(def.job);
+                    if (!string.IsNullOrEmpty(def.job))
+                        foreach (var name in def.job.Split(','))
+                        {
+                            jobInt = DefDatabase<JobDef>.GetNamedSilentFail(name.Trim());
+                            if (jobInt != null) break;
+                        }
                     resolved = true;
                 }
                 return jobInt;

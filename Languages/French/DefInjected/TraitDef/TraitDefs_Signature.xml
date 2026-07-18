@@ -107,6 +107,12 @@
   <Purpose_Sig_Helmbound.degreeDatas.0.label>lié à la barre</Purpose_Sig_Helmbound.degreeDatas.0.label>
   <Purpose_Sig_Helmbound.degreeDatas.0.description>Le vaisseau lui répond désormais comme un second corps. Il ne regarde plus jamais le sol de la même façon.</Purpose_Sig_Helmbound.degreeDatas.0.description>
 
+  <Purpose_Sig_Specialist.degreeDatas.0.label>vrai spécialiste</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>Il a réduit sa vie entière à un seul art, et cela l'a rendu redoutable.</Purpose_Sig_Specialist.degreeDatas.0.description>
+
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>cuirassé</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>Il s'est scellé dans un acier qui marche et n'a jamais regardé en arrière. Le poids est devenu son foyer.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+
   <Purpose_Sig_Archon.degreeDatas.0.label>archonte</Purpose_Sig_Archon.degreeDatas.0.label>
   <Purpose_Sig_Archon.degreeDatas.0.description>Il a gravi les voies psychiques plus haut que la plupart des esprits ne peuvent le supporter, et en est revenu changé.</Purpose_Sig_Archon.degreeDatas.0.description>
 

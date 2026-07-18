@@ -102,7 +102,10 @@
     <description>Driven to master their craft above all else.</description>
     <rarity>Rare</rarity>
     <genWeight>1.0</genWeight>
-    <arcObjectives><li>Purpose_Arc_Master</li></arcObjectives>
+    <arcObjectives>
+      <li>Purpose_Arc_Master</li>
+      <li>Purpose_Arc_Specialist</li>
+    </arcObjectives>
     <personalityAffinities>
       <li><channel>Ambition</channel><weight>0.8</weight></li>
     </personalityAffinities>
@@ -467,7 +470,10 @@
     <description>Needs to understand how everything works. Ignorance is the one thing they fear.</description>
     <rarity>Uncommon</rarity>
     <genWeight>0.9</genWeight>
-    <arcObjectives><li>Purpose_Arc_Scholar</li></arcObjectives>
+    <arcObjectives>
+      <li>Purpose_Arc_Scholar</li>
+      <li>Purpose_Arc_Specialist</li>
+    </arcObjectives>
     <personalityAffinities>
       <li><channel>Ambition</channel><weight>0.5</weight></li>
       <li><channel>Sociability</channel><weight>-0.4</weight></li>
@@ -536,7 +542,7 @@
     <description>Happiest with a line in the water and nobody talking. The catch is almost beside the point.</description>
     <rarity>Uncommon</rarity>
     <genWeight>0.9</genWeight>
-    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+    <requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
     <arcObjectives><li>Purpose_Arc_Fisher</li></arcObjectives>
     <personalityAffinities>
       <li><channel>Sociability</channel><weight>-0.5</weight></li>
@@ -559,6 +565,25 @@
     <personalityAffinities>
       <li><channel>Ambition</channel><weight>0.5</weight></li>
       <li><channel>Optimism</channel><weight>0.4</weight></li>
+    </personalityAffinities>
+    <nightmares><li>Purpose_NM_Fire</li></nightmares>
+    <failureScar>Purpose_Scar_Bitter</failureScar>
+    <failureChance>0.10</failureChance>
+  </PurposeOfTheRim.DriveDef>
+
+  <PurposeOfTheRim.DriveDef>
+    <defName>Drive_Juggernaut</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Drives/Juggernaut</iconPath>
+    <label>juggernaut</label>
+    <description>Flesh is a liability. They dream of sealing themselves inside walking steel, forever.</description>
+    <rarity>Rare</rarity>
+    <genWeight>0.7</genWeight>
+    <requiredMod>OskarPotocki.VFE.Pirates</requiredMod>
+    <arcObjectives><li>Purpose_Arc_Warcasket</li></arcObjectives>
+    <personalityAffinities>
+      <li><channel>Resilience</channel><weight>0.6</weight></li>
+      <li><channel>Empathy</channel><weight>-0.3</weight></li>
     </personalityAffinities>
     <nightmares><li>Purpose_NM_Fire</li></nightmares>
     <failureScar>Purpose_Scar_Bitter</failureScar>

@@ -743,10 +743,10 @@
     <tier>Small</tier>
     <rarity>Common</rarity>
     <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeInJob</workerClass>
-    <job>Fish</job>
+    <job>Fish,VCEF_FishJob</job>
     <targetCount>8</targetCount>
     <completionThought>Purpose_GoalReached</completionThought>
-    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+    <requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
   </PurposeOfTheRim.ObjectiveDef>
 
   <PurposeOfTheRim.ObjectiveDef>
@@ -756,12 +756,12 @@
     <tier>Arc</tier>
     <rarity>Rare</rarity>
     <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeInJob</workerClass>
-    <job>Fish</job>
+    <job>Fish,VCEF_FishJob</job>
     <targetCount>80</targetCount>
     <revealAfterTicks>60000</revealAfterTicks>
     <signatureTrait>Purpose_Sig_Tidebound</signatureTrait>
     <completionThought>Purpose_DreamFulfilled</completionThought>
-    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+    <requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
   </PurposeOfTheRim.ObjectiveDef>
 
   <PurposeOfTheRim.ObjectiveDef>
@@ -848,6 +848,37 @@
     <workerClass>PurposeOfTheRim.ObjectiveWorker_HasHediff</workerClass>
     <hediff>ResurrectionSickness</hediff>
     <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 6 : Vanilla Expanded (Skills, Pirates) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Specialist</defName>
+    <iconPath>Purpose/Goals/Arc_Specialist</iconPath>
+    <label>be recognized as a true specialist</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Expertise</workerClass>
+    <targetCount>1</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Specialist</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>vanillaexpanded.skills</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Warcasket</defName>
+    <iconPath>Purpose/Goals/Arc_Warcasket</iconPath>
+    <label>become a living fortress</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_WornApparelType</workerClass>
+    <apparelClass>VFEPirates.Apparel_Warcasket</apparelClass>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Ironclad</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>OskarPotocki.VFE.Pirates</requiredMod>
   </PurposeOfTheRim.ObjectiveDef>
 
 </Defs>

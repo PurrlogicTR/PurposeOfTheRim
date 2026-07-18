@@ -21,6 +21,7 @@ namespace PurposeOfTheRim
         public string job;    // defName d'un JobDef pour ObjectiveWorker_TimeInJob (resolu silent-fail)
         public string hediff; // defName d'un HediffDef pour ObjectiveWorker_HasHediff (resolu silent-fail)
         public string thought; // defName d'un ThoughtDef pour ObjectiveWorker_HasThought (resolu silent-fail)
+        public string apparelClass; // nom complet d'un type d'apparel pour ObjectiveWorker_WornApparelType (resolu silent-fail)
 
         // Eligibilite (verifiee a l'assignation ; voir PurposeUtil.Eligible).
         public int minAge = -1;

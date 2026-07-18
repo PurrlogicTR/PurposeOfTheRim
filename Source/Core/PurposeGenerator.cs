@@ -133,9 +133,17 @@ namespace PurposeOfTheRim
             => DefDatabase<ObjectiveDef>.AllDefsListForReading
                 .Where(o => o.tier == ObjectiveTier.Small).ToList();
 
+        // Accepte une liste separee par virgules : actif si AU MOINS UN est present
+        // (ex: "Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF" pour la peche).
         public static bool ModActive(string id)
         {
             if (string.IsNullOrEmpty(id)) return true;
+            if (id.IndexOf(',') >= 0)
+            {
+                foreach (var part in id.Split(','))
+                    if (ModActive(part.Trim())) return true;
+                return false;
+            }
             switch (id)
             {
                 case "Ludeon.RimWorld.Royalty": return ModsConfig.RoyaltyActive;
