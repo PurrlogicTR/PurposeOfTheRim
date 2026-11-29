@@ -36,3 +36,5 @@ The compiled assembly ships in `Assemblies/`. To build from source, open `Source
 ## License
 
 MIT. Do what you want with it. A credit is appreciated.
+
+RimWorld is a trademark of Ludeon Studios. This mod is not affiliated with or endorsed by Ludeon Studios.
