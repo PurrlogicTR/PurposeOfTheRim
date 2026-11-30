@@ -22,6 +22,7 @@ namespace PurposeOfTheRim
         public string hediff; // defName d'un HediffDef pour ObjectiveWorker_HasHediff (resolu silent-fail)
         public string thought; // defName d'un ThoughtDef pour ObjectiveWorker_HasThought (resolu silent-fail)
         public string apparelClass; // nom complet d'un type d'apparel pour ObjectiveWorker_WornApparelType (resolu silent-fail)
+        public string completionHint; // instruction explicite, optionnelle ; le worker genere le fallback dynamique
 
         // Eligibilite (verifiee a l'assignation ; voir PurposeUtil.Eligible).
         public int minAge = -1;

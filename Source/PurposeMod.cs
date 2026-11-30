@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Point d'entree objet du mod : charge les settings et dessine la fenetre d'options.
     public class PurposeMod : Mod
     {
         public static PurposeSettings Settings { get; private set; }
@@ -51,7 +50,6 @@ namespace PurposeOfTheRim
         }
     }
 
-    // Application des patches Harmony une fois tous les Def charges.
     [StaticConstructorOnStartup]
     public static class HarmonyInit
     {
@@ -59,9 +57,7 @@ namespace PurposeOfTheRim
         {
             var harmony = new Harmony("fandeline.purposeoftherim");
             harmony.PatchAll();
-            // Marqueur de version : si tu ne vois pas cette ligne au demarrage, le jeu
-            // charge un vieux DLL (probleme de deploiement, pas de code).
-            Log.Message("[Purpose of the Rim] loaded - build B13 (audit fixes: valid nourisher stat, cached bridge reflection, read-only tab, tick-gated nightmares)");
+            Log.Message("[Purpose of the Rim] loaded");
         }
     }
 }

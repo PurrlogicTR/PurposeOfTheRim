@@ -6,4 +6,11 @@
   <Purpose_NM_Fire.label>arder vivo</Purpose_NM_Fire.label>
   <Purpose_NM_Madness.label>perder la razón</Purpose_NM_Madness.label>
 
+  <Purpose_NM_ChildLoss.label>sobrevivir a su propio hijo</Purpose_NM_ChildLoss.label>
+  <Purpose_NM_PartnerLoss.label>perder al amor de su vida</Purpose_NM_PartnerLoss.label>
+  <Purpose_NM_Starvation.label>morir de hambre sin salida</Purpose_NM_Starvation.label>
+  <Purpose_NM_Agony.label>quedar atrapado en un dolor insoportable</Purpose_NM_Agony.label>
+  <Purpose_NM_BleedingOut.label>desangrarse antes de que llegue ayuda</Purpose_NM_BleedingOut.label>
+  <Purpose_NM_Frozen.label>morir congelado a solas en la oscuridad</Purpose_NM_Frozen.label>
+
 </LanguageData>

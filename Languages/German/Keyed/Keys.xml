@@ -48,4 +48,41 @@
   <Purpose_Settings_KeepArchived>Dennoch einen Brief archivieren (Verlauf behalten)</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>Das Ereignis wird still im Nachrichtenverlauf abgelegt, sodass du es später wieder aufrufen kannst, ohne dass ein zweiter Brief aufpoppt.</Purpose_Settings_KeepArchivedTip>
 
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>Aktive Ziele:</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>Erfüllte Ziele:</Purpose_CompletedHistory>
+  <Purpose_Condition>So wird es erfüllt:</Purpose_Condition>
+  <Purpose_Tier_Arc>Lebenstraum</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>Meilenstein</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>Persönliches Ziel</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>Erreiche das biologische Alter {TARGET}.</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>Baue {TARGET} Tierbindungen auf.</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>Trage die erforderliche Kleidung.</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>Besitze ein zugewiesenes Schlafzimmer.</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>Besitze {TARGET} künstliche Körperteile.</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>Erreiche {TARGET}% Gewissheit.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>Habe {TARGET} Kinder.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>Verbringe {TARGET} Stunden am Steuer.</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>Erlange {TARGET} Expertisen.</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>Habe {TARGET} Personen mit Meinung {OPINION} oder höher.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>Erhalte {HEDIFF}.</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>Werde Anführer der Ideoligion der Kolonie.</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>Verbringe {TARGET} Stunden mit {JOB}.</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>Erreiche insgesamt {TARGET} Tötungen.</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>Erziele {TARGET} neue Tötungen.</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>Habe einen Geliebten, Verlobten oder Ehepartner.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>Implantiere einen Mechlink.</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>Kontrolliere {TARGET} Mechs.</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>Erreiche Psizauber-Stufe {TARGET}.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>Erreiche Psylink-Stufe {TARGET}.</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>Ziehe eines deiner Kinder bis zum Erwachsenenalter auf.</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>Steigere {RECORD} um {TARGET}.</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>Erreiche {TARGET} in {RECORD}.</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>Übernimm eine Spezialistenrolle in der Ideoligion der Kolonie.</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>Erreiche Stufe {TARGET} in {SKILL}.</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>Erlebe {THOUGHT}.</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>Erreiche den königlichen Gunst-Rang {TARGET}.</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>Erhöhe den Koloniewert auf {TARGET}.</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>Besitze {TARGET} Xenogene.</Purpose_Requirement_Xenogenes>
+
 </LanguageData>

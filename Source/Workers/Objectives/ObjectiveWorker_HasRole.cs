@@ -11,5 +11,8 @@ namespace PurposeOfTheRim
             if (!ModsConfig.IdeologyActive) return false;
             return pawn?.Ideo?.GetRole(pawn) != null;
         }
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Role".Translate().ToString();
     }
 }

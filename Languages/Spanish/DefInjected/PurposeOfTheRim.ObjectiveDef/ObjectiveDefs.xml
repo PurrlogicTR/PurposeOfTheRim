@@ -27,11 +27,29 @@
   <Purpose_Arc_Voidhunter.label>abatir las cosas que acechan en la oscuridad</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>alimentarse de los de su propia especie</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.completionHint>Mata a 20 humanoides y después come carne humana.</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>convertirse en un cazador maestro</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>erigir un monumento duradero</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>crear una obra maestra</Purpose_Arc_Artist.label>
   <Purpose_Arc_Provider.label>alimentar a toda la colonia</Purpose_Arc_Provider.label>
   <Purpose_Arc_Ascetic.label>soportar un gran sufrimiento</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>cultivar un jardín floreciente</Purpose_Arc_Gardener.label>
+
+  <Purpose_Medium_Skilled.label>dominar un oficio útil</Purpose_Medium_Skilled.label>
+  <Purpose_Medium_Trusted.label>ganarse la confianza de la colonia</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Veteran.label>curtirse en combate</Purpose_Medium_Veteran.label>
+  <Purpose_Medium_Prosperous.label>construir un hogar próspero</Purpose_Medium_Prosperous.label>
+  <Purpose_Medium_Cook.label>alimentar bien a la colonia</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>demostrar su valía como cuidador</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>dar forma a la colonia con sus manos</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Mine.label>extraer riquezas de la tierra</Purpose_Medium_Mine.label>
+  <Purpose_Medium_Hunt.label>convertirse en un cazador veterano</Purpose_Medium_Hunt.label>
+  <Purpose_Medium_Tame.label>criar una manada leal</Purpose_Medium_Tame.label>
+  <Purpose_Medium_Research.label>impulsar el conocimiento de la colonia</Purpose_Medium_Research.label>
+  <Purpose_Medium_Bionics.label>mejorar el cuerpo con maquinaria</Purpose_Medium_Bionics.label>
+
+  <Purpose_Medium_Hunt.completionHint>Caza y mata 30 animales después de recibir este objetivo.</Purpose_Medium_Hunt.completionHint>
+  <Purpose_Minor_Aurora.completionHint>Presencia una aurora.</Purpose_Minor_Aurora.completionHint>
+  <Purpose_Minor_Fishing.completionHint>Pasa 8 horas pescando activamente.</Purpose_Minor_Fishing.completionHint>
 
 </LanguageData>

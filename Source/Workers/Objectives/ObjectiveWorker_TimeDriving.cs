@@ -19,6 +19,11 @@ namespace PurposeOfTheRim
         private static Type handlerType;
         private static PropertyInfo requiredForMovement;
 
+        public override bool CanSampleUnspawned => true;
+
+        public override bool CanAssign(Pawn pawn)
+            => pawn != null && RequiredForMovement != null;
+
         private static PropertyInfo RequiredForMovement
         {
             get
@@ -58,5 +63,8 @@ namespace PurposeOfTheRim
         public override string ProgressLabel(Pawn pawn, ObjectiveState state)
             => def.targetCount > 1 && state != null
                 ? $"{state.tally} / {def.targetCount}" : null;
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Driving".Translate(def.targetCount.Named("TARGET")).ToString();
     }
 }

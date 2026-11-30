@@ -12,5 +12,8 @@ namespace PurposeOfTheRim
             var title = pawn?.royalty?.MostSeniorTitle;
             return title != null && title.def.seniority >= def.targetCount;
         }
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Title".Translate(def.targetCount.Named("TARGET")).ToString();
     }
 }

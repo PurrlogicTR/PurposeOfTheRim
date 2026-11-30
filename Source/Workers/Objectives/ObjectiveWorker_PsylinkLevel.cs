@@ -18,6 +18,9 @@ namespace PurposeOfTheRim
         public override string ProgressLabel(Pawn pawn, ObjectiveState state)
             => ModsConfig.RoyaltyActive ? $"{Level(pawn)} / {def.targetCount}" : null;
 
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Psylink".Translate(def.targetCount.Named("TARGET")).ToString();
+
         private static int Level(Pawn pawn) => pawn?.GetPsylinkLevel() ?? 0;
     }
 }

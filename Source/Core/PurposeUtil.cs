@@ -23,6 +23,16 @@ namespace PurposeOfTheRim
             return true;
         }
 
+        public static bool CanUseSkill(Pawn pawn, SkillDef skill)
+        {
+            if (pawn?.skills == null || skill == null) return false;
+            var record = pawn.skills.GetSkill(skill);
+            return record != null && !record.TotallyDisabled;
+        }
+
+        public static bool CanUseSkill(Pawn pawn, string skillDefName)
+            => CanUseSkill(pawn, DefDatabase<SkillDef>.GetNamedSilentFail(skillDefName));
+
         // "A nous" : colon ou prisonnier de la colonie (peu importe la presence). Sert au
         // nettoyage : tout ce qui n'est pas a nous est purge de la memoire.
         public static bool IsOurs(Pawn p)

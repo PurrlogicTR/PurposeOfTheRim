@@ -48,4 +48,41 @@
   <Purpose_Settings_KeepArchived>Всё равно сохранять письмо (вести историю)</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>Событие тихо заносится в историю сообщений, чтобы позже к нему вернуться, не вызывая второе письмо.</Purpose_Settings_KeepArchivedTip>
 
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>Активные цели:</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>Выполненные цели:</Purpose_CompletedHistory>
+  <Purpose_Condition>Как выполнить:</Purpose_Condition>
+  <Purpose_Tier_Arc>Мечта всей жизни</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>Важный этап</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>Личная цель</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>Достигнуть биологического возраста {TARGET}.</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>Создать {TARGET} связей с животными.</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>Надеть требуемую одежду.</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>Иметь назначенную спальню.</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>Иметь {TARGET} искусственных частей тела.</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>Достигнуть {TARGET}% уверенности.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>Иметь {TARGET} детей.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>Провести {TARGET} часов за рулём.</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>Получить {TARGET} специализаций.</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>Иметь {TARGET} людей с мнением {OPINION} или выше.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>Получить {HEDIFF}.</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>Стать лидером идеологии колонии.</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>Провести {TARGET} часов за работой {JOB}.</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>Достигнуть {TARGET} убийств.</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>Совершить ещё {TARGET} убийств.</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>Иметь возлюбленного, жениха или супруга.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>Установить мехлинк.</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>Контролировать {TARGET} механоидов.</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>Достигнуть уровня пси-способностей {TARGET}.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>Достигнуть уровня пси-связи {TARGET}.</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>Вырастить одного из своих детей до совершеннолетия.</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>Увеличить показатель «{RECORD}» на {TARGET}.</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>Достигнуть {TARGET} в показателе «{RECORD}».</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>Занять роль специалиста в идеологии колонии.</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>Достигнуть уровня {TARGET} в навыке {SKILL}.</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>Пережить событие «{THOUGHT}».</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>Достигнуть ранга королевской благосклонности {TARGET}.</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>Повысить богатство колонии до {TARGET}.</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>Иметь {TARGET} ксеногенов.</Purpose_Requirement_Xenogenes>
+
 </LanguageData>

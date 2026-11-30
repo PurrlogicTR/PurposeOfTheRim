@@ -18,12 +18,15 @@ namespace PurposeOfTheRim
             {
                 if (!resolved)
                 {
-                    typeInt = GenTypes.GetTypeInAnyAssembly(def.apparelClass);
+                    if (!string.IsNullOrEmpty(def?.apparelClass))
+                        typeInt = GenTypes.GetTypeInAnyAssembly(def.apparelClass);
                     resolved = true;
                 }
                 return typeInt;
             }
         }
+
+        public override bool CanAssign(Pawn pawn) => pawn != null && ApparelType != null;
 
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
         {
@@ -34,5 +37,9 @@ namespace PurposeOfTheRim
                 if (type.IsInstanceOfType(worn[i])) return true;
             return false;
         }
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => !def.completionHint.NullOrEmpty() ? def.completionHint :
+                "Purpose_Requirement_Apparel".Translate().ToString();
     }
 }

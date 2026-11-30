@@ -48,4 +48,41 @@
   <Purpose_Settings_KeepArchived>それでも通知を記録に残す(履歴を保持)</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>そのできごとはメッセージ履歴に静かに保存され、後から見返せる。二つ目の通知は表示されない。</Purpose_Settings_KeepArchivedTip>
 
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>進行中の目標:</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>達成済みの目標:</Purpose_CompletedHistory>
+  <Purpose_Condition>達成条件:</Purpose_Condition>
+  <Purpose_Tier_Arc>生涯の夢</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>大きな節目</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>個人的な目標</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>生物学的年齢{TARGET}歳に達する。</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>動物との絆を{TARGET}件結ぶ。</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>必要な衣服を着用する。</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>割り当てられた寝室を持つ。</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>人工の身体部位を{TARGET}個持つ。</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>確信度{TARGET}%に達する。</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>子供を{TARGET}人持つ。</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>{TARGET}時間運転する。</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>専門技能を{TARGET}個得る。</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>評価{OPINION}以上の人物を{TARGET}人作る。</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>{HEDIFF}を得る。</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>コロニーのイデオロギー指導者になる。</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>{JOB}を{TARGET}時間行う。</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>合計{TARGET}体を倒す。</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>新たに{TARGET}体を倒す。</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>恋人、婚約者、または配偶者を持つ。</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>メカリンクを埋め込む。</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>メカノイドを{TARGET}体制御する。</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>サイキャストレベル{TARGET}に達する。</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>サイリンクレベル{TARGET}に達する。</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>自分の子供を成人まで育てる。</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>{RECORD}をさらに{TARGET}増やす。</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>{RECORD}を{TARGET}まで上げる。</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>コロニーのイデオロギーで専門家の役割に就く。</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>{SKILL}をレベル{TARGET}まで上げる。</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>{THOUGHT}を経験する。</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>王室好感度ランク{TARGET}に達する。</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>コロニー資産を{TARGET}まで増やす。</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>異種遺伝子を{TARGET}個持つ。</Purpose_Requirement_Xenogenes>
+
 </LanguageData>

@@ -48,4 +48,41 @@
   <Purpose_Settings_KeepArchived>仍然归档一封信件（保留历史记录）</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>该事件会静默归入消息历史，供你日后点回查看，而不会再弹出第二封信件。</Purpose_Settings_KeepArchivedTip>
 
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>当前目标：</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>已完成目标：</Purpose_CompletedHistory>
+  <Purpose_Condition>完成方式：</Purpose_Condition>
+  <Purpose_Tier_Arc>毕生梦想</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>重要里程碑</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>个人目标</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>达到生理年龄{TARGET}岁。</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>与动物建立{TARGET}份纽带。</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>穿戴所需服装。</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>拥有一间已分配的卧室。</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>拥有{TARGET}个人工身体部件。</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>信仰确定度达到{TARGET}%。</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>拥有{TARGET}个孩子。</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>驾驶{TARGET}小时。</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>获得{TARGET}项专精。</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>拥有{TARGET}名好感度不低于{OPINION}的人。</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>获得{HEDIFF}。</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>成为殖民地意识形态的领袖。</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>从事{JOB}累计{TARGET}小时。</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>总击杀数达到{TARGET}。</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>再击杀{TARGET}个目标。</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>拥有恋人、未婚伴侣或配偶。</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>植入机械链接。</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>控制{TARGET}个机械体。</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>灵能等级达到{TARGET}。</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>灵能链接等级达到{TARGET}。</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>将自己的一个孩子抚养成人。</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>让{RECORD}再增加{TARGET}。</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>让{RECORD}达到{TARGET}。</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>担任殖民地意识形态的专家角色。</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>将{SKILL}提升到{TARGET}级。</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>经历{THOUGHT}。</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>皇家恩宠等级达到{TARGET}。</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>将殖民地财富提升到{TARGET}。</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>拥有{TARGET}个异种基因。</Purpose_Requirement_Xenogenes>
+
 </LanguageData>

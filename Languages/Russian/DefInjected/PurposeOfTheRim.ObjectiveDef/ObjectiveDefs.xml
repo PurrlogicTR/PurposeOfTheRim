@@ -27,11 +27,29 @@
   <Purpose_Arc_Voidhunter.label>сразить то, что таится во тьме</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>пожирать себе подобных</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.completionHint>Убить 20 гуманоидов, затем съесть человеческое мясо.</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>стать мастером-охотником</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>возвести нетленный памятник</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>создать шедевр</Purpose_Arc_Artist.label>
   <Purpose_Arc_Provider.label>прокормить всю колонию</Purpose_Arc_Provider.label>
   <Purpose_Arc_Ascetic.label>вынести великие страдания</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>вырастить цветущий сад</Purpose_Arc_Gardener.label>
+
+  <Purpose_Medium_Skilled.label>освоить полезное ремесло</Purpose_Medium_Skilled.label>
+  <Purpose_Medium_Trusted.label>заслужить доверие колонии</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Veteran.label>закалиться в бою</Purpose_Medium_Veteran.label>
+  <Purpose_Medium_Prosperous.label>построить процветающий дом</Purpose_Medium_Prosperous.label>
+  <Purpose_Medium_Cook.label>хорошо кормить колонию</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>стать опытным лекарем</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>создать колонию своими руками</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Mine.label>добыть богатства из земли</Purpose_Medium_Mine.label>
+  <Purpose_Medium_Hunt.label>стать опытным охотником</Purpose_Medium_Hunt.label>
+  <Purpose_Medium_Tame.label>вырастить преданную стаю</Purpose_Medium_Tame.label>
+  <Purpose_Medium_Research.label>двигать знания колонии вперёд</Purpose_Medium_Research.label>
+  <Purpose_Medium_Bionics.label>усовершенствовать тело машинами</Purpose_Medium_Bionics.label>
+
+  <Purpose_Medium_Hunt.completionHint>Выследить и убить 30 животных после получения этой цели.</Purpose_Medium_Hunt.completionHint>
+  <Purpose_Minor_Aurora.completionHint>Увидеть полярное сияние.</Purpose_Minor_Aurora.completionHint>
+  <Purpose_Minor_Fishing.completionHint>Активно рыбачить 8 часов.</Purpose_Minor_Fishing.completionHint>
 
 </LanguageData>

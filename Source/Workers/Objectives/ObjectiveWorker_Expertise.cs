@@ -45,6 +45,8 @@ namespace PurposeOfTheRim
             return n;
         }
 
+        public override bool CanAssign(Pawn pawn) => pawn != null && Resolve();
+
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
             => Count(pawn) >= def.targetCount;
 
@@ -54,5 +56,8 @@ namespace PurposeOfTheRim
 
         public override string ProgressLabel(Pawn pawn, ObjectiveState state)
             => Resolve() && def.targetCount > 1 ? $"{Count(pawn)} / {def.targetCount}" : null;
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Expertise".Translate(def.targetCount.Named("TARGET")).ToString();
     }
 }

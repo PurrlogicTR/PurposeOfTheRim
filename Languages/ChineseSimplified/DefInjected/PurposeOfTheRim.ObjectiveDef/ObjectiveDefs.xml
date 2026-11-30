@@ -27,11 +27,29 @@
   <Purpose_Arc_Voidhunter.label>斩杀潜伏于黑暗中之物</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>啖食自己的同类</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.completionHint>杀死20名人形生物，然后食用人肉。</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>成为狩猎大师</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>竖起一座不朽的丰碑</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>创作一件杰作</Purpose_Arc_Artist.label>
   <Purpose_Arc_Provider.label>喂饱整个殖民地</Purpose_Arc_Provider.label>
   <Purpose_Arc_Ascetic.label>忍受巨大的苦痛</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>培育一座繁茂的花园</Purpose_Arc_Gardener.label>
+
+  <Purpose_Medium_Skilled.label>精通一门实用技艺</Purpose_Medium_Skilled.label>
+  <Purpose_Medium_Trusted.label>赢得殖民地的信任</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Veteran.label>久经战阵</Purpose_Medium_Veteran.label>
+  <Purpose_Medium_Prosperous.label>建设一个繁荣的家园</Purpose_Medium_Prosperous.label>
+  <Purpose_Medium_Cook.label>让殖民地丰衣足食</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>成为可靠的照护者</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>亲手塑造殖民地</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Mine.label>从大地中开采财富</Purpose_Medium_Mine.label>
+  <Purpose_Medium_Hunt.label>成为经验丰富的猎人</Purpose_Medium_Hunt.label>
+  <Purpose_Medium_Tame.label>培育一支忠诚的兽群</Purpose_Medium_Tame.label>
+  <Purpose_Medium_Research.label>推动殖民地的知识进步</Purpose_Medium_Research.label>
+  <Purpose_Medium_Bionics.label>用机械强化身体</Purpose_Medium_Bionics.label>
+
+  <Purpose_Medium_Hunt.completionHint>接到此目标后狩猎并杀死30只动物。</Purpose_Medium_Hunt.completionHint>
+  <Purpose_Minor_Aurora.completionHint>亲眼见证一次极光。</Purpose_Minor_Aurora.completionHint>
+  <Purpose_Minor_Fishing.completionHint>主动钓鱼8小时。</Purpose_Minor_Fishing.completionHint>
 
 </LanguageData>

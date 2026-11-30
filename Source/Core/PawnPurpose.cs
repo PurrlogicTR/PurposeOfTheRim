@@ -11,6 +11,9 @@ namespace PurposeOfTheRim
         public bool revealed;
         public bool completed;
         public int assignedTick;
+        public int completedTick = -1;
+        public bool replacementConsumed;
+        public float progressBaseline;
         public int tally; // compteur d'echantillonnage (workers a SampleTick, ex: heures au volant)
 
         public void ExposeData()
@@ -20,6 +23,9 @@ namespace PurposeOfTheRim
             Scribe_Values.Look(ref revealed, "revealed", false);
             Scribe_Values.Look(ref completed, "completed", false);
             Scribe_Values.Look(ref assignedTick, "assignedTick", 0);
+            Scribe_Values.Look(ref completedTick, "completedTick", -1);
+            Scribe_Values.Look(ref replacementConsumed, "replacementConsumed", false);
+            Scribe_Values.Look(ref progressBaseline, "progressBaseline", 0f);
             Scribe_Values.Look(ref tally, "tally", 0);
         }
     }
@@ -44,6 +50,7 @@ namespace PurposeOfTheRim
         public DriveDef drive;
         public List<ObjectiveState> objectives = new List<ObjectiveState>();
         public NightmareState nightmare;
+        public int objectiveSystemVersion;
 
         public ObjectiveState Arc
             => objectives.Find(o => o.def != null && o.def.tier == ObjectiveTier.Arc);
@@ -53,6 +60,7 @@ namespace PurposeOfTheRim
             Scribe_Defs.Look(ref drive, "drive");
             Scribe_Collections.Look(ref objectives, "objectives", LookMode.Deep);
             Scribe_Deep.Look(ref nightmare, "nightmare");
+            Scribe_Values.Look(ref objectiveSystemVersion, "objectiveSystemVersion", 0);
             if (Scribe.mode == LoadSaveMode.PostLoadInit && objectives == null)
                 objectives = new List<ObjectiveState>();
         }

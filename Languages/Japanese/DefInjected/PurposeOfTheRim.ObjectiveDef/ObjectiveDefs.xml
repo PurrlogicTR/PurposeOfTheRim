@@ -27,11 +27,29 @@
   <Purpose_Arc_Voidhunter.label>闇に潜むものを討つ</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>同族を喰らう</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.completionHint>人間種を20人殺し、その後に人肉を食べる。</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>狩りの達人になる</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>永く残る記念碑を建てる</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>傑作を生み出す</Purpose_Arc_Artist.label>
   <Purpose_Arc_Provider.label>入植地全体を養う</Purpose_Arc_Provider.label>
   <Purpose_Arc_Ascetic.label>大いなる苦しみに耐える</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>豊かに実る庭を育てる</Purpose_Arc_Gardener.label>
+
+  <Purpose_Medium_Skilled.label>役立つ技術を極める</Purpose_Medium_Skilled.label>
+  <Purpose_Medium_Trusted.label>コロニーの信頼を得る</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Veteran.label>実戦経験を積む</Purpose_Medium_Veteran.label>
+  <Purpose_Medium_Prosperous.label>豊かな故郷を築く</Purpose_Medium_Prosperous.label>
+  <Purpose_Medium_Cook.label>コロニーを十分に養う</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>熟練の介護者になる</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>自らの手でコロニーを築く</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Mine.label>大地から富を掘り出す</Purpose_Medium_Mine.label>
+  <Purpose_Medium_Hunt.label>熟練の狩人になる</Purpose_Medium_Hunt.label>
+  <Purpose_Medium_Tame.label>忠実な群れを育てる</Purpose_Medium_Tame.label>
+  <Purpose_Medium_Research.label>コロニーの知識を前進させる</Purpose_Medium_Research.label>
+  <Purpose_Medium_Bionics.label>機械で肉体を強化する</Purpose_Medium_Bionics.label>
+
+  <Purpose_Medium_Hunt.completionHint>この目標を受けた後に動物を30体狩って倒す。</Purpose_Medium_Hunt.completionHint>
+  <Purpose_Minor_Aurora.completionHint>オーロラを見る。</Purpose_Minor_Aurora.completionHint>
+  <Purpose_Minor_Fishing.completionHint>8時間釣りをする。</Purpose_Minor_Fishing.completionHint>
 
 </LanguageData>

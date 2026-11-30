@@ -17,15 +17,22 @@ namespace PurposeOfTheRim
             {
                 if (!resolved)
                 {
-                    hediffInt = DefDatabase<HediffDef>.GetNamedSilentFail(def.hediff);
+                    if (!string.IsNullOrEmpty(def?.hediff))
+                        hediffInt = DefDatabase<HediffDef>.GetNamedSilentFail(def.hediff);
                     resolved = true;
                 }
                 return hediffInt;
             }
         }
 
+        public override bool CanAssign(Pawn pawn) => pawn != null && Hediff != null;
+
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
             => Hediff != null
                && pawn?.health?.hediffSet?.GetFirstHediffOfDef(Hediff) != null;
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => Hediff == null ? base.RequirementLabel(pawn, state) :
+                "Purpose_Requirement_Hediff".Translate(Hediff.LabelCap.Named("HEDIFF")).ToString();
     }
 }

@@ -8,5 +8,8 @@ namespace PurposeOfTheRim
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
             => ModsConfig.BiotechActive && pawn != null && MechanitorUtility.IsMechanitor(pawn);
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Mechlink".Translate().ToString();
     }
 }

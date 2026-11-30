@@ -288,6 +288,9 @@
     <tier>Small</tier>
     <rarity>Uncommon</rarity>
     <workerClass>PurposeOfTheRim.ObjectiveWorker_LovePartner</workerClass>
+    <excludeTraits>
+      <li>Asexual</li>
+    </excludeTraits>
     <completionThought>Purpose_GoalReached</completionThought>
   </PurposeOfTheRim.ObjectiveDef>
 
@@ -313,9 +316,9 @@
     <label>feed on your own kind</label>
     <tier>Arc</tier>
     <rarity>Legendary</rarity>
-    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
-    <record>KillsHumanlikes</record>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Cannibal</workerClass>
     <targetCount>20</targetCount>
+    <completionHint>Kill 20 humanlikes, then eat human meat.</completionHint>
     <revealAfterTicks>60000</revealAfterTicks>
     <signatureTrait>Purpose_Sig_Devourer</signatureTrait>
     <completionThought>Purpose_DreamFulfilled</completionThought>
@@ -455,7 +458,7 @@
     <tier>Arc</tier>
     <rarity>Legendary</rarity>
     <workerClass>PurposeOfTheRim.ObjectiveWorker_HasTitle</workerClass>
-    <targetCount>800</targetCount>
+    <targetCount>600</targetCount>
     <revealAfterTicks>60000</revealAfterTicks>
     <signatureTrait>Purpose_Sig_Highborn</signatureTrait>
     <completionThought>Purpose_DreamFulfilled</completionThought>
@@ -745,6 +748,7 @@
     <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeInJob</workerClass>
     <job>Fish,VCEF_FishJob</job>
     <targetCount>8</targetCount>
+    <completionHint>Spend 8 hours actively fishing.</completionHint>
     <completionThought>Purpose_GoalReached</completionThought>
     <requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
   </PurposeOfTheRim.ObjectiveDef>
@@ -773,7 +777,7 @@
     <workerClass>PurposeOfTheRim.ObjectiveWorker_HasHediff</workerClass>
     <hediff>VacskinGland</hediff>
     <completionThought>Purpose_GoalReached</completionThought>
-    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+    <requiredMod>Ludeon.RimWorld.Odyssey&amp;Ludeon.RimWorld.Royalty</requiredMod>
   </PurposeOfTheRim.ObjectiveDef>
 
   <PurposeOfTheRim.ObjectiveDef>
@@ -814,6 +818,7 @@
     <rarity>Uncommon</rarity>
     <workerClass>PurposeOfTheRim.ObjectiveWorker_HasThought</workerClass>
     <thought>Aurora</thought>
+    <completionHint>Witness an aurora.</completionHint>
     <completionThought>Purpose_GoalReached</completionThought>
   </PurposeOfTheRim.ObjectiveDef>
 
@@ -879,6 +884,151 @@
     <signatureTrait>Purpose_Sig_Ironclad</signatureTrait>
     <completionThought>Purpose_DreamFulfilled</completionThought>
     <requiredMod>OskarPotocki.VFE.Pirates</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== OBJECTIFS MOYENS (renouvelables, visibles immediatement) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Skilled</defName>
+    <iconPath>Purpose/Goals/Minor_Skill</iconPath>
+    <label>master a useful craft</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <targetCount>12</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Trusted</defName>
+    <iconPath>Purpose/Goals/Minor_Friend</iconPath>
+    <label>become trusted by the colony</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BondCount</workerClass>
+    <targetCount>3</targetCount>
+    <opinionThreshold>50</opinionThreshold>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Veteran</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Arc_Predator</iconPath>
+    <label>become battle-tested</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_KillCount</workerClass>
+    <targetCount>10</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Prosperous</defName>
+    <iconPath>Purpose/Goals/Arc_Hoarder</iconPath>
+    <label>build a prosperous home</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Wealth</workerClass>
+    <targetCount>75000</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Cook</defName>
+    <iconPath>Purpose/Goals/Minor_Cook</iconPath>
+    <label>feed the colony well</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>MealsCooked</record>
+    <targetCount>500</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Tend</defName>
+    <iconPath>Purpose/Goals/Minor_Tend</iconPath>
+    <label>become a proven caregiver</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>TimesTendedOther</record>
+    <targetCount>75</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Construct</defName>
+    <iconPath>Purpose/Goals/Minor_Construct</iconPath>
+    <label>shape the colony by hand</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>ThingsConstructed</record>
+    <targetCount>250</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Mine</defName>
+    <iconPath>Purpose/Goals/Minor_Mine</iconPath>
+    <label>carve wealth from the earth</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>CellsMined</record>
+    <targetCount>1500</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Hunt</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Minor_Hunt</iconPath>
+    <label>become a seasoned hunter</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsAnimals</record>
+    <targetCount>30</targetCount>
+    <completionHint>Hunt and kill 30 animals after receiving this goal.</completionHint>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Tame</defName>
+    <iconPath>Purpose/Goals/Minor_Tame</iconPath>
+    <label>raise a loyal pack</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>AnimalsTamed</record>
+    <targetCount>5</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Research</defName>
+    <iconPath>Purpose/Goals/Arc_Scholar</iconPath>
+    <label>push the colony's knowledge forward</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>ResearchPointsResearched</record>
+    <targetCount>5000</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Bionics</defName>
+    <iconPath>Purpose/Goals/Arc_Transcendent</iconPath>
+    <label>improve the body with machinery</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BionicCount</workerClass>
+    <targetCount>2</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
   </PurposeOfTheRim.ObjectiveDef>
 
 </Defs>

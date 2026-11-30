@@ -21,7 +21,8 @@ namespace PurposeOfTheRim
                 if (!resolved)
                 {
                     if (!string.IsNullOrEmpty(def.job))
-                        foreach (var name in def.job.Split(','))
+                        foreach (var name in def.job.Split(
+                            new[] { ',' }, System.StringSplitOptions.None))
                         {
                             jobInt = DefDatabase<JobDef>.GetNamedSilentFail(name.Trim());
                             if (jobInt != null) break;
@@ -31,6 +32,12 @@ namespace PurposeOfTheRim
                 return jobInt;
             }
         }
+
+        public override bool CanAssign(Pawn pawn)
+            => pawn != null && Job != null
+               && (def.job == null
+                   || def.job.IndexOf("Fish", System.StringComparison.OrdinalIgnoreCase) < 0
+                   || PurposeUtil.CanUseSkill(pawn, "Animals"));
 
         public override void SampleTick(Pawn pawn, ObjectiveState state)
         {
@@ -47,5 +54,13 @@ namespace PurposeOfTheRim
         public override string ProgressLabel(Pawn pawn, ObjectiveState state)
             => Job != null && def.targetCount > 1 && state != null
                 ? $"{state.tally} / {def.targetCount}" : null;
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+        {
+            if (!def.completionHint.NullOrEmpty()) return def.completionHint;
+            return Job == null ? base.RequirementLabel(pawn, state) :
+                "Purpose_Requirement_JobHours".Translate(
+                    Job.LabelCap.Named("JOB"), def.targetCount.Named("TARGET")).ToString();
+        }
     }
 }

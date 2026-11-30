@@ -14,6 +14,9 @@ namespace PurposeOfTheRim
 
         public override string ProgressLabel(Pawn pawn, ObjectiveState state) => $"{Count(pawn)} / {def.targetCount}";
 
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Bionics".Translate(def.targetCount.Named("TARGET")).ToString();
+
         private int Count(Pawn pawn)
         {
             var hs = pawn?.health?.hediffSet;

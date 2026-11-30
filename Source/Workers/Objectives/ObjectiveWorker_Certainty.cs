@@ -17,6 +17,9 @@ namespace PurposeOfTheRim
         public override string ProgressLabel(Pawn pawn, ObjectiveState state)
             => ModsConfig.IdeologyActive ? $"{Percent(pawn)}% / {def.targetCount}%" : null;
 
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Certainty".Translate(def.targetCount.Named("TARGET")).ToString();
+
         private static int Percent(Pawn pawn)
             => pawn?.ideo != null ? Mathf.RoundToInt(pawn.ideo.Certainty * 100f) : 0;
     }

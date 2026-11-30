@@ -4,21 +4,16 @@ using Verse.AI;
 
 namespace PurposeOfTheRim
 {
-    // Couche comportement : le pawn AGIT selon son drive. Chaque categorie est gatee
-    // par un toggle de settings (securite compat). Appele par le moteur (tick horaire)
-    // sauf le deuil, declenche par l'evenement de mort.
+    // Comportements horaires, sauf le deuil declenche par une mort.
     public static class PurposeBehaviors
     {
-        private const int CrowdThreshold = 4;     // colons dans la piece = trop pour un solitaire
-        private const int HateThreshold = -40;    // opinion sous laquelle on hait
+        private const int CrowdThreshold = 4;
+        private const int HateThreshold = -40;
         private const float MoodLowPct = 0.25f;
 
-        // Gardes de coherence personnalite x pulsion : une vocation sombre ne s'exprime
-        // PAS si la personnalite a derive a l'oppose. C'est la cohabitation vivante avec
-        // Trauma : un predateur devenu compatissant n'agit plus, sa pulsion se tait.
-        private const float PredatorEmpathyCeiling = 0.25f; // au-dela, l'empathie etouffe la pulsion de meurtre
-        private const float GloryAmbitionFloor = -0.25f;    // en deca, trop nonchalant pour jalouser
-        private const float HealerEmpathyFloor = -0.4f;     // un soigneur devenu brutal ne pleure plus les morts
+        private const float PredatorEmpathyCeiling = 0.25f;
+        private const float GloryAmbitionFloor = -0.25f;
+        private const float HealerEmpathyFloor = -0.4f;
 
         private static MentalStateDef murderousRageInt;
         private static MentalStateDef MurderousRage
@@ -34,7 +29,6 @@ namespace PurposeOfTheRim
             TickGlory(pawn, pp);
         }
 
-        // ----- T7 reactif : inadequation sociale (repli / deperissement) -----
         private static void TickSocial(Pawn pawn, PawnPurpose pp)
         {
             if (!(PurposeMod.Settings?.behaviorSocialWithdrawal ?? true)) return;
@@ -49,10 +43,7 @@ namespace PurposeOfTheRim
                 GainOnce(pawn, PurposeDefOf.Purpose_Withdrawn);
         }
 
-        // Applique une memoire UNE SEULE FOIS : tant qu'elle est presente, on ne re-empile
-        // pas. Le malus existe puis decline naturellement sur sa duree, et ne se ravive
-        // qu'apres expiration si la condition tient encore. Evite la jauge de fond permanente
-        // qu'un TryGainMemory horaire produirait (epinglage au plafond du stack).
+        // Ne rafraichit pas la memoire avant son expiration.
         private static void GainOnce(Pawn pawn, ThoughtDef def, Pawn other = null)
         {
             var mem = pawn?.needs?.mood?.thoughts?.memories;
@@ -63,7 +54,6 @@ namespace PurposeOfTheRim
             mem.TryGainMemory(def, other);
         }
 
-        // ----- T7 reactif : deuil du soigneur, declenche par une mort de colon -----
         public static void OnColonistDeath(Pawn dead)
         {
             if (!(PurposeMod.Settings?.behaviorHealerGrief ?? true)) return;
@@ -79,17 +69,14 @@ namespace PurposeOfTheRim
                     if (p == dead || p.Dead) continue;
                     var pp = comp.Get(p);
                     if (pp?.drive == null || !pp.drive.behaviors.Contains(DriveBehavior.HealerGrief)) continue;
-                    // Coherence : un soigneur dont l'empathie s'est eteinte ne pleure plus.
                     if (PersonalityReader.Channel(p, PersonalityChannel.Empathy) < HealerEmpathyFloor) continue;
                     if (PurposeDefOf.Purpose_HealerGrief != null)
                         p.needs?.mood?.thoughts?.memories?.TryGainMemory(PurposeDefOf.Purpose_HealerGrief);
-                    // Version ratee : perdre un colon sous sa garde peut briser le soigneur (faible chance).
                     PurposeEngine.MaybeScar(p, pp.drive);
                 }
             }
         }
 
-        // ----- T8 actif : le predateur tente le meurtre -----
         private static void TickPredator(Pawn pawn, PawnPurpose pp)
         {
             if (!(PurposeMod.Settings?.behaviorPredatorMurder ?? true)) return;
@@ -97,9 +84,8 @@ namespace PurposeOfTheRim
             if (MurderousRage == null) return;
             if (pawn.InMentalState || pawn.Downed || pawn.needs?.mood == null) return;
             if (pawn.needs.mood.CurLevelPercentage > MoodLowPct) return;
-            // Coherence : un predateur dont l'empathie a derive haut ne passe pas a l'acte.
             if (PersonalityReader.Channel(pawn, PersonalityChannel.Empathy) > PredatorEmpathyCeiling) return;
-            if (!Rand.MTBEventOccurs(2f, 60000f, 2500f)) return; // rare : MTB ~2 jours
+            if (!Rand.MTBEventOccurs(2f, 60000f, 2500f)) return;
 
             var target = FindHatedTarget(pawn);
             if (target == null) return;
@@ -109,13 +95,11 @@ namespace PurposeOfTheRim
                 forceWake: false, causedByMood: true, transitionSilently: false, otherPawn: target);
         }
 
-        // ----- T8 actif : la gloire jalouse son rival -----
         private static void TickGlory(Pawn pawn, PawnPurpose pp)
         {
             if (!(PurposeMod.Settings?.behaviorGloryRivalry ?? true)) return;
             if (!pp.drive.behaviors.Contains(DriveBehavior.GloryRivalry)) return;
             if (PurposeDefOf.Purpose_Envy == null) return;
-            // Coherence : un nonchalant ne jalouse pas, meme avec une vocation de gloire.
             if (PersonalityReader.Channel(pawn, PersonalityChannel.Ambition) < GloryAmbitionFloor) return;
 
             var rival = FindRival(pawn);
@@ -123,7 +107,6 @@ namespace PurposeOfTheRim
                 GainOnce(pawn, PurposeDefOf.Purpose_Envy, rival);
         }
 
-        // ----- helpers -----
         private static bool InCrowdedQuarters(Pawn pawn)
         {
             var bed = pawn?.ownership?.OwnedBed;
@@ -140,7 +123,7 @@ namespace PurposeOfTheRim
             var map = pawn?.MapHeld;
             if (map == null || pawn.relations == null) return false;
             int colonists = map.mapPawns.FreeColonistsCount;
-            if (colonists < 2) return false; // seul dans la colonie : pas un manque, c'est le contexte
+            if (colonists < 2) return false;
             foreach (var other in map.mapPawns.FreeColonists)
             {
                 if (other == pawn) continue;
@@ -154,7 +137,7 @@ namespace PurposeOfTheRim
             var map = pawn?.MapHeld;
             if (map == null || pawn.relations == null) return null;
             Pawn worst = null;
-            int worstOpinion = HateThreshold;   // -40 : seuil exclusif (on hait STRICTEMENT en dessous)
+            int worstOpinion = HateThreshold;
             foreach (var other in map.mapPawns.AllPawnsSpawned)
             {
                 if (other == pawn || other.Dead || !other.RaceProps.Humanlike) continue;
@@ -180,7 +163,6 @@ namespace PurposeOfTheRim
                 if (other == pawn) continue;
                 int otherSeniority = TitleSeniority(other);
                 int otherSocial = other.skills?.GetSkill(SkillDefOf.Social)?.Level ?? 0;
-                // ne jalouse que quelqu'un qui le surclasse vraiment
                 bool outranks = otherSeniority > mySeniority
                     || (otherSeniority == mySeniority && otherSocial >= mySocial + 4);
                 if (!outranks) continue;

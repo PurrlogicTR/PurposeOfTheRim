@@ -32,7 +32,20 @@ namespace PurposeOfTheRim
             {
                 Pawn pawn = kv.Key;
                 PawnPurpose pp = kv.Value;
-                if (pawn == null || pawn.Dead || pp == null || !pawn.Spawned || !pawn.IsColonist) continue;
+                if (pawn == null || pawn.Dead || pp == null || !pawn.IsColonist) continue;
+
+                // Vehicle Framework place les occupants dans un ThingOwner et les despawn.
+                // On echantillonne uniquement les workers explicitement compatibles, puis
+                // on attend le retour sur map pour revelation, accomplissement et lettres.
+                if (!pawn.Spawned)
+                {
+                    foreach (var os in pp.objectives)
+                        if (!os.completed && os.def?.Worker?.CanSampleUnspawned == true)
+                            os.def.Worker.SampleTick(pawn, os);
+                    continue;
+                }
+
+                MigrateObjectiveSlots(pawn, pp, now);
 
                 foreach (var os in pp.objectives)
                 {
@@ -45,12 +58,7 @@ namespace PurposeOfTheRim
                         && now - os.assignedTick >= os.def.revealAfterTicks)
                     {
                         os.revealed = true;
-                        // Deja accompli pendant la fenetre cachee : on saute seulement la
-                        // lettre de revelation (une seule lettre ce tick, celle de
-                        // l'accomplissement), mais la recompense passe par le vrai
-                        // Complete : trait signature, thought, resilience Trauma.
-                        // L'ancien code posait juste completed=true et perdait tout ca
-                        // definitivement (finding review, audit).
+                        // Les objectifs caches passent par le chemin normal de recompense.
                         if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
                         {
                             os.completed = true;
@@ -70,6 +78,9 @@ namespace PurposeOfTheRim
                         Complete(pawn, os);
                     }
                 }
+
+                RefillObjectives(pawn, pp, ObjectiveTier.Medium, now);
+                RefillObjectives(pawn, pp, ObjectiveTier.Small, now);
 
                 var nm = pp.nightmare;
                 if (nm?.def?.Worker != null && !nm.triggered
@@ -111,7 +122,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        // Outil de test (debug) : revele et accomplit l'arc du pawn immediatement.
         public static void DebugComplete(Pawn pawn)
         {
             var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
@@ -125,8 +135,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        // Outil de test (debug) : declenche le cauchemar du pawn immediatement (vrai chemin :
-        // moral, stress Trauma, bandeau rouge).
         public static void DebugTriggerNightmare(Pawn pawn)
         {
             var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
@@ -161,9 +169,6 @@ namespace PurposeOfTheRim
             return d != null ? PurposeIcons.Get(d.iconPath) : null;
         }
 
-        // Version ratee : quand l'echec defini d'un drive frappe (cauchemar realise, ou
-        // mort sous la garde du soigneur), faible chance d'une cicatrice durable. Jamais
-        // sur l'inaction : appele seulement depuis un evenement reel.
         public static void MaybeScar(Pawn pawn, DriveDef drive)
         {
             if (pawn?.story?.traits == null || drive?.failureScar == null) return;
@@ -203,6 +208,8 @@ namespace PurposeOfTheRim
         private static void Complete(Pawn pawn, ObjectiveState os)
         {
             var def = os.def;
+            if (os.completedTick < 0)
+                os.completedTick = Find.TickManager?.TicksGame ?? 0;
             if (def.signatureTrait != null && pawn.story?.traits != null
                 && !pawn.story.traits.HasTrait(def.signatureTrait))
             {
@@ -228,6 +235,39 @@ namespace PurposeOfTheRim
             }
         }
 
+        private static void RefillObjectives(Pawn pawn, PawnPurpose purpose, ObjectiveTier tier, int now)
+        {
+            int missing = ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, tier);
+            while (missing > 0 && ObjectiveLifecyclePolicy.HasReplacementCredit(purpose, tier, now))
+            {
+                int added = PurposeGenerator.AddObjectives(pawn, purpose, tier, 1, now);
+                if (added == 0) break;
+                if (!ObjectiveLifecyclePolicy.FinalizeSuccessfulReplacement(
+                    purpose, tier, now, added > 0)) break;
+                ObjectiveLifecyclePolicy.TrimCompletedHistory(purpose);
+                missing--;
+            }
+        }
+
+        private static void MigrateObjectiveSlots(Pawn pawn, PawnPurpose purpose, int now)
+        {
+            if (!ObjectiveLifecyclePolicy.NeedsSlotMigration(purpose.objectiveSystemVersion)) return;
+
+            bool allActiveObjectivesUsable = PurposeGenerator.RepairInvalidActiveObjectives(
+                pawn, purpose, now);
+
+            foreach (ObjectiveTier tier in new[] { ObjectiveTier.Medium, ObjectiveTier.Small })
+            {
+                int missing = ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, tier);
+                PurposeGenerator.AddObjectives(pawn, purpose, tier, missing, now);
+            }
+            if (allActiveObjectivesUsable
+                && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Arc) == 0
+                && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Medium) == 0
+                && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Small) == 0)
+                purpose.objectiveSystemVersion = ObjectiveLifecyclePolicy.CurrentVersion;
+        }
+
         private static void TriggerNightmare(Pawn pawn, PawnPurpose pp)
         {
             var nm = pp.nightmare;
@@ -241,7 +281,6 @@ namespace PurposeOfTheRim
                 "Purpose_Letter_NightmareText".Translate(pawn.LabelShortCap.Named("PAWN"), nm.def.label.Named("FEAR")),
                 LetterDefOf.NegativeEvent, PurposeToastKind.Dread, pawn);
 
-            // Version ratee : le cauchemar realise peut laisser une cicatrice (faible chance).
             MaybeScar(pawn, pp.drive);
         }
     }

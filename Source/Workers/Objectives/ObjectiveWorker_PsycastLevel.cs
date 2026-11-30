@@ -38,6 +38,8 @@ namespace PurposeOfTheRim
             return 0;
         }
 
+        public override bool CanAssign(Pawn pawn) => pawn != null && HediffType != null;
+
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
             => Level(pawn) >= def.targetCount;
 
@@ -46,5 +48,8 @@ namespace PurposeOfTheRim
 
         public override string ProgressLabel(Pawn pawn, ObjectiveState state)
             => HediffType != null ? $"{Level(pawn)} / {def.targetCount}" : null;
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Psycast".Translate(def.targetCount.Named("TARGET")).ToString();
     }
 }

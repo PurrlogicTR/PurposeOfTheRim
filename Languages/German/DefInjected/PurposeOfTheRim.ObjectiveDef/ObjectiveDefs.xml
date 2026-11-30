@@ -27,11 +27,29 @@
   <Purpose_Arc_Voidhunter.label>die Dinge im Dunkeln erschlagen</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>sich an den Seinesgleichen laben</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.completionHint>Töte 20 Humanoide und iss anschließend Menschenfleisch.</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>ein Meisterjäger werden</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>ein bleibendes Monument errichten</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>ein Meisterwerk erschaffen</Purpose_Arc_Artist.label>
   <Purpose_Arc_Provider.label>die ganze Kolonie ernähren</Purpose_Arc_Provider.label>
   <Purpose_Arc_Ascetic.label>großes Leid ertragen</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>einen blühenden Garten aufziehen</Purpose_Arc_Gardener.label>
+
+  <Purpose_Medium_Skilled.label>ein nützliches Handwerk meistern</Purpose_Medium_Skilled.label>
+  <Purpose_Medium_Trusted.label>das Vertrauen der Kolonie gewinnen</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Veteran.label>kampferprobt werden</Purpose_Medium_Veteran.label>
+  <Purpose_Medium_Prosperous.label>ein wohlhabendes Zuhause aufbauen</Purpose_Medium_Prosperous.label>
+  <Purpose_Medium_Cook.label>die Kolonie gut ernähren</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>sich als Fürsorger bewähren</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>die Kolonie mit eigenen Händen formen</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Mine.label>Reichtum aus der Erde holen</Purpose_Medium_Mine.label>
+  <Purpose_Medium_Hunt.label>ein erfahrener Jäger werden</Purpose_Medium_Hunt.label>
+  <Purpose_Medium_Tame.label>ein treues Rudel aufziehen</Purpose_Medium_Tame.label>
+  <Purpose_Medium_Research.label>das Wissen der Kolonie voranbringen</Purpose_Medium_Research.label>
+  <Purpose_Medium_Bionics.label>den Körper mit Maschinen verbessern</Purpose_Medium_Bionics.label>
+
+  <Purpose_Medium_Hunt.completionHint>Nach Erhalt dieses Ziels 30 Tiere jagen und töten.</Purpose_Medium_Hunt.completionHint>
+  <Purpose_Minor_Aurora.completionHint>Ein Polarlicht erleben.</Purpose_Minor_Aurora.completionHint>
+  <Purpose_Minor_Fishing.completionHint>8 Stunden aktiv fischen.</Purpose_Minor_Fishing.completionHint>
 
 </LanguageData>

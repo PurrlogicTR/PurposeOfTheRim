@@ -6,4 +6,11 @@
   <Purpose_NM_Fire.label>生きたまま焼かれること</Purpose_NM_Fire.label>
   <Purpose_NM_Madness.label>正気を失うこと</Purpose_NM_Madness.label>
 
+  <Purpose_NM_ChildLoss.label>我が子より長く生きること</Purpose_NM_ChildLoss.label>
+  <Purpose_NM_PartnerLoss.label>生涯の伴侶を失うこと</Purpose_NM_PartnerLoss.label>
+  <Purpose_NM_Starvation.label>何もないまま飢え死にすること</Purpose_NM_Starvation.label>
+  <Purpose_NM_Agony.label>耐え難い苦痛に囚われること</Purpose_NM_Agony.label>
+  <Purpose_NM_BleedingOut.label>助けが来る前に失血死すること</Purpose_NM_BleedingOut.label>
+  <Purpose_NM_Frozen.label>暗闇で独り凍死すること</Purpose_NM_Frozen.label>
+
 </LanguageData>

@@ -3,21 +3,19 @@
   <name>Purpose of the Rim</name>
   <author>Fandeline</author>
 
-  <!-- Identifiant unique GLOBAL. Ne jamais changer apres publication.
-       Doit correspondre a l'id Harmony et au RootNamespace du projet C#. -->
   <packageId>fandeline.purposeoftherim</packageId>
 
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
 
-  <description>Gives colonists an inner life, Sims style. At generation each pawn gets a deep drive, one to three life objectives, and one nightmare.
+  <description>Gives colonists personal ambitions and fears. Each colonist receives one drive, one life arc, one medium goal, two small goals, and one nightmare.
 
-Some goals are quick, some are lifelong. The hard ones stay hidden and reveal themselves a few days in, with a letter. A pawn acts on its nature: a healer whose patient dies grieves, a predator who hates someone may try to kill them when their mood breaks.
+The Aspiration tab explains how to finish each revealed goal and shows its progress. Medium and small goals renew after completion, while finished goals remain in the pawn's history. Life arcs begin hidden and grant a signature trait when completed.
 
-There is no nagging meter: not chasing your dream costs nothing. Fulfilling a life goal grants a permanent, positive signature trait. Failing one only stings, lightly.
+Ignoring a goal has no penalty. Nightmares react to events in play and may leave a lasting scar.
 
-Built purely on vanilla, fully additive (Harmony Postfix only). Hooks into all four DLCs (Royalty, Ideology, Biotech, Anomaly) when present, and reads Trauma of the Rim's personality layer if it is installed. Requires Harmony.</description>
+Supports Royalty, Ideology, Biotech, Anomaly, and Odyssey. Optional integrations use reflection and fail closed when their mod is absent. Purpose uses Harmony Postfix patches and checks objectives once per in-game hour. Requires Harmony.</description>
 
   <modDependencies>
     <li>
@@ -30,7 +28,6 @@ Built purely on vanilla, fully additive (Harmony Postfix only). Hooks into all f
 
   <loadAfter>
     <li>brrainz.harmony</li>
-    <!-- Pont optionnel : si Trauma est present, on lit sa personnalite. -->
     <li>fandeline.traumaoftherim</li>
   </loadAfter>
 </ModMetaData>

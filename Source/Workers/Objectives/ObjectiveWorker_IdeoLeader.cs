@@ -13,5 +13,8 @@ namespace PurposeOfTheRim
             var role = pawn?.Ideo?.GetRole(pawn);
             return role != null && role.def.leaderRole;
         }
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_IdeoLeader".Translate().ToString();
     }
 }
