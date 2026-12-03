@@ -50,4 +50,6 @@ The first line builds the RimWorld 1.7 assembly (.NET 10, Harmony 3) into `1.7/A
 
 ## License
 
-MIT. Credit is appreciated.
+MIT. Do what you want with it. A credit is appreciated.
+
+RimWorld is a trademark of Ludeon Studios. This mod is not affiliated with or endorsed by Ludeon Studios.
