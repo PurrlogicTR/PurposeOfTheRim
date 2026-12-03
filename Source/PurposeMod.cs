@@ -1,3 +1,4 @@
+using System;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
@@ -55,8 +56,15 @@ namespace PurposeOfTheRim
     {
         static HarmonyInit()
         {
+            // Harmony 3 (RimWorld 1.7) : PatchAll() sans assembly est obsolete, et un patch
+            // qui echoue ne doit ni bloquer les autres ni faire sauter ce constructeur statique.
             var harmony = new Harmony("fandeline.purposeoftherim");
-            harmony.PatchAll();
+            foreach (Type type in AccessTools.GetTypesFromAssembly(typeof(HarmonyInit).Assembly))
+            {
+                if (!type.HasHarmonyAttribute()) continue;
+                try { harmony.CreateClassProcessor(type).Patch(); }
+                catch (Exception e) { Log.Error($"[Purpose of the Rim] patch {type.Name} failed: {e}"); }
+            }
             Log.Message("[Purpose of the Rim] loaded");
         }
     }
