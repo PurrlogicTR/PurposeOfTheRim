@@ -1,16 +1,16 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <!-- RimWorld 1.6 tourne sur .NET Framework 4.7.2. Ne pas changer. -->
-    <TargetFramework>net472</TargetFramework>
-    <LangVersion>latest</LangVersion>
+    <!-- RimWorld 1.7 runs on .NET 10 (Waylith engine). The 1.6 build lives in Build/1.6. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>disable</Nullable>
 
     <AssemblyName>PurposeOfTheRim</AssemblyName>
     <RootNamespace>PurposeOfTheRim</RootNamespace>
 
-    <!-- Le jeu charge les DLL depuis le dossier Assemblies du mod.
-         Le .csproj est dans Source/, on remonte d'un cran. -->
-    <OutputPath>..\Assemblies\</OutputPath>
+    <!-- The game loads the DLL from the version folder of the mod. -->
+    <OutputPath>..\1.7\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
 
@@ -20,21 +20,30 @@
 
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+
+    <!-- Override on the command line: -p:RimWorldDir=... -p:HarmonyDir=... -->
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldDir>
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">$(RimWorldDir)\..\..\workshop\content\294100\2009463077\1.7\Assemblies</HarmonyDir>
   </PropertyGroup>
 
+  <!-- Compile against the installed game and the Harmony mod; never copy them to the output. -->
   <ItemGroup>
-    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4850">
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
-
-    <!-- Harmony : on compile contre, on n'embarque PAS 0Harmony.dll. -->
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" ExcludeAssets="runtime">
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
-    </PackageReference>
-
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3">
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>$(RimWorldDir)\Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 
 </Project>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Drive_Healer.label>alma de sanador</Drive_Healer.label>
+  <Drive_Healer.description>Vive para mantener a los demás con vida. Una muerte bajo su cuidado le deja una herida profunda.</Drive_Healer.description>
+
+  <Drive_Predator.label>depredador</Drive_Predator.label>
+  <Drive_Predator.description>Solo se siente vivo en combate. Ansía matar, teme la impotencia.</Drive_Predator.description>
+
+  <Drive_Bond.label>corazón abierto</Drive_Bond.label>
+  <Drive_Bond.description>Necesita lazos profundos para florecer. Se marchita en el aislamiento.</Drive_Bond.description>
+
+  <Drive_Loner.label>solitario</Drive_Loner.label>
+  <Drive_Loner.description>Quiere que le dejen trabajar en paz. El gentío le desgasta.</Drive_Loner.description>
+
+  <Drive_Glory.label>sediento de gloria</Drive_Glory.label>
+  <Drive_Glory.description>Sediento de estatus y reconocimiento. Detesta que le dejen de lado.</Drive_Glory.description>
+
+  <Drive_Master.label>perfeccionista</Drive_Master.label>
+  <Drive_Master.description>Empujado a dominar su oficio por encima de todo.</Drive_Master.description>
+
+  <Drive_Killer.label>asesino</Drive_Killer.label>
+  <Drive_Killer.description>Matar es lo único que le hace sentirse verdaderamente vivo.</Drive_Killer.description>
+
+  <Drive_Zealot.label>fanático</Drive_Zealot.label>
+  <Drive_Zealot.description>Arde por servir a una verdad superior y por hacer que los demás se arrodillen ante ella.</Drive_Zealot.description>
+
+  <Drive_Hoarder.label>acumulador</Drive_Hoarder.label>
+  <Drive_Hoarder.description>Nunca es suficiente. La riqueza es lo único que calma el vacío que lleva dentro.</Drive_Hoarder.description>
+
+  <Drive_Survivor.label>superviviente</Drive_Survivor.label>
+  <Drive_Survivor.description>Sobrevivirá a todo y a todos. Se niega en redondo a morir.</Drive_Survivor.description>
+
+  <Drive_Parent.label>progenitor</Drive_Parent.label>
+  <Drive_Parent.description>Vive para criar un linaje que perdure mucho después de él.</Drive_Parent.description>
+
+  <Drive_Beastmaster.label>domador de bestias</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>Confía más en las bestias que en las personas, y las bestias le corresponden.</Drive_Beastmaster.description>
+
+  <Drive_Mechlord.label>señor de los mechs</Drive_Mechlord.label>
+  <Drive_Mechlord.description>Sueña con un ejército de acero que obedezca la menor de sus órdenes.</Drive_Mechlord.description>
+
+  <Drive_Transcendent.label>trascendente</Drive_Transcendent.label>
+  <Drive_Transcendent.description>Desprecia la debilidad de la carne. Se convertirá en algo más que humano.</Drive_Transcendent.description>
+
+  <Drive_Madman.label>demente</Drive_Madman.label>
+  <Drive_Madman.description>La cordura es una jaula. Anhela, en silencio, deshacerse de ella para siempre.</Drive_Madman.description>
+
+  <Drive_Voidhunter.label>cazador del vacío</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>Mira fijamente la oscuridad y quiere destripar aquello que le devuelve la mirada.</Drive_Voidhunter.description>
+
+  <Drive_Cannibal.label>devorador</Drive_Cannibal.label>
+  <Drive_Cannibal.description>Encuentra sentido en consumir a los demás. La línea entre el hambre y la caza se borró hace mucho.</Drive_Cannibal.description>
+
+  <Drive_Hunter.label>cazador</Drive_Hunter.label>
+  <Drive_Hunter.description>Vive por la persecución y la muerte limpia. La naturaleza salvaje es su despensa.</Drive_Hunter.description>
+
+  <Drive_Builder.label>constructor</Drive_Builder.label>
+  <Drive_Builder.description>Empujado a levantar algo que le sobreviva, en piedra y acero.</Drive_Builder.description>
+
+  <Drive_Artist.label>artista</Drive_Artist.label>
+  <Drive_Artist.description>Arde por crear algo lo bastante bello como para ser recordado.</Drive_Artist.description>
+
+  <Drive_Provider.label>proveedor</Drive_Provider.label>
+  <Drive_Provider.description>Encuentra su propósito en alimentar a los demás y mantenerlos enteros.</Drive_Provider.description>
+
+  <Drive_Ascetic.label>asceta</Drive_Ascetic.label>
+  <Drive_Ascetic.description>Cree que la penuria purifica. Busca el dolor del que otros huyen.</Drive_Ascetic.description>
+
+  <Drive_Gardener.label>jardinero</Drive_Gardener.label>
+  <Drive_Gardener.description>En paz entre lo que crece, incómodo entre las personas.</Drive_Gardener.description>
+
+</LanguageData>

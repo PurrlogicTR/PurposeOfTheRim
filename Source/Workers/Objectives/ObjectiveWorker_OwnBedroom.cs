@@ -13,5 +13,8 @@ namespace PurposeOfTheRim
             var room = bed.GetRoom();
             return room != null && room.Role == RoomRoleDefOf.Bedroom;
         }
+
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Bedroom".Translate().ToString();
     }
 }

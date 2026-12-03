@@ -1,10 +1,10 @@
+using System;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Point d'entree objet du mod : charge les settings et dessine la fenetre d'options.
     public class PurposeMod : Mod
     {
         public static PurposeSettings Settings { get; private set; }
@@ -51,17 +51,21 @@ namespace PurposeOfTheRim
         }
     }
 
-    // Application des patches Harmony une fois tous les Def charges.
     [StaticConstructorOnStartup]
     public static class HarmonyInit
     {
         static HarmonyInit()
         {
+            // Harmony 3 (RimWorld 1.7) : PatchAll() sans assembly est obsolete, et un patch
+            // qui echoue ne doit ni bloquer les autres ni faire sauter ce constructeur statique.
             var harmony = new Harmony("fandeline.purposeoftherim");
-            harmony.PatchAll();
-            // Marqueur de version : si tu ne vois pas cette ligne au demarrage, le jeu
-            // charge un vieux DLL (probleme de deploiement, pas de code).
-            Log.Message("[Purpose of the Rim] loaded - build B13 (audit fixes: valid nourisher stat, cached bridge reflection, read-only tab, tick-gated nightmares)");
+            foreach (Type type in AccessTools.GetTypesFromAssembly(typeof(HarmonyInit).Assembly))
+            {
+                if (!type.HasHarmonyAttribute()) continue;
+                try { harmony.CreateClassProcessor(type).Patch(); }
+                catch (Exception e) { Log.Error($"[Purpose of the Rim] patch {type.Name} failed: {e}"); }
+            }
+            Log.Message("[Purpose of the Rim] loaded");
         }
     }
 }

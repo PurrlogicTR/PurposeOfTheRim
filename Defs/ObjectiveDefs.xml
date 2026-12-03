@@ -19,6 +19,7 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Arc_Predator</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
     <iconPath>Purpose/Goals/Arc_Predator</iconPath>
     <label>become a legend of war</label>
     <tier>Arc</tier>
@@ -139,6 +140,8 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Arc_Killer</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <excludeTraits><li>Kind</li></excludeTraits>
     <iconPath>Purpose/Goals/Arc_Killer</iconPath>
     <label>become a name spoken in fear</label>
     <tier>Arc</tier>
@@ -192,6 +195,7 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Arc_Parent</defName>
+    <minAge>16</minAge>
     <iconPath>Purpose/Goals/Arc_Parent</iconPath>
     <label>raise a lineage</label>
     <tier>Arc</tier>
@@ -260,6 +264,7 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Arc_Voidhunter</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
     <iconPath>Purpose/Goals/Arc_Voidhunter</iconPath>
     <label>slay the things in the dark</label>
     <tier>Arc</tier>
@@ -277,16 +282,21 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Minor_TrueLove</defName>
+    <minAge>16</minAge>
     <iconPath>Purpose/Goals/Minor_TrueLove</iconPath>
     <label>find true love</label>
     <tier>Small</tier>
     <rarity>Uncommon</rarity>
     <workerClass>PurposeOfTheRim.ObjectiveWorker_LovePartner</workerClass>
+    <excludeTraits>
+      <li>Asexual</li>
+    </excludeTraits>
     <completionThought>Purpose_GoalReached</completionThought>
   </PurposeOfTheRim.ObjectiveDef>
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Minor_RaiseChild</defName>
+    <minAge>16</minAge>
     <iconPath>Purpose/Goals/Minor_RaiseChild</iconPath>
     <label>raise a child to adulthood</label>
     <tier>Small</tier>
@@ -300,13 +310,15 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Arc_Cannibal</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <excludeTraits><li>Kind</li></excludeTraits>
     <iconPath>Purpose/Goals/Arc_Cannibal</iconPath>
     <label>feed on your own kind</label>
     <tier>Arc</tier>
     <rarity>Legendary</rarity>
-    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
-    <record>KillsHumanlikes</record>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Cannibal</workerClass>
     <targetCount>20</targetCount>
+    <completionHint>Kill 20 humanlikes, then eat human meat.</completionHint>
     <revealAfterTicks>60000</revealAfterTicks>
     <signatureTrait>Purpose_Sig_Devourer</signatureTrait>
     <completionThought>Purpose_DreamFulfilled</completionThought>
@@ -314,6 +326,7 @@
 
   <PurposeOfTheRim.ObjectiveDef>
     <defName>Purpose_Arc_Hunter</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
     <iconPath>Purpose/Goals/Arc_Hunter</iconPath>
     <label>become a master hunter</label>
     <tier>Arc</tier>
@@ -394,6 +407,628 @@
     <revealAfterTicks>60000</revealAfterTicks>
     <signatureTrait>Purpose_Sig_Greenhand</signatureTrait>
     <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 4 : DLC profonds ===== -->
+
+  <!-- Royalty -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Title</defName>
+    <iconPath>Purpose/Goals/Minor_Title</iconPath>
+    <label>earn a place at court</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasTitle</workerClass>
+    <targetCount>200</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Royalty</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Psylink</defName>
+    <iconPath>Purpose/Goals/Minor_Psylink</iconPath>
+    <label>awaken a psychic link</label>
+    <tier>Small</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_PsylinkLevel</workerClass>
+    <targetCount>1</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Royalty</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Psion</defName>
+    <iconPath>Purpose/Goals/Arc_Psion</iconPath>
+    <label>commune with the archotech minds</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_PsylinkLevel</workerClass>
+    <targetCount>6</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Ascendant</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Royalty</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Consul</defName>
+    <iconPath>Purpose/Goals/Arc_Consul</iconPath>
+    <label>rise among the highest nobility</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasTitle</workerClass>
+    <targetCount>600</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Highborn</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Royalty</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- Ideology -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Faithful</defName>
+    <iconPath>Purpose/Goals/Minor_Faithful</iconPath>
+    <label>reach unshakable conviction</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Certainty</workerClass>
+    <targetCount>100</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Ideology</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Prophet</defName>
+    <iconPath>Purpose/Goals/Arc_Prophet</iconPath>
+    <label>become the voice of the faith</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_IdeoLeader</workerClass>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Prophet</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Ideology</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- Biotech -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Mechlink</defName>
+    <iconPath>Purpose/Goals/Minor_Mechlink</iconPath>
+    <label>bond with a mechlink</label>
+    <tier>Small</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Mechlink</workerClass>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Geneshaper</defName>
+    <iconPath>Purpose/Goals/Arc_Geneshaper</iconPath>
+    <label>rewrite their own flesh</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_XenogeneCount</workerClass>
+    <targetCount>5</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Genewoven</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Biotech</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- Anomaly -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_FirstEntity</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Minor_FirstEntity</iconPath>
+    <label>kill one of the horrors</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsEntities</record>
+    <targetCount>1</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Anomaly</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Suppressor</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Arc_Suppressor</iconPath>
+    <label>drag the horrors down alive</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>PawnsDownedEntities</record>
+    <targetCount>5</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Suppressor</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Anomaly</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 4 : nouveaux arcs vanilla (records natifs) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Scholar</defName>
+    <iconPath>Purpose/Goals/Arc_Scholar</iconPath>
+    <label>unravel the secrets of the world</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>ResearchPointsResearched</record>
+    <targetCount>20000</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Erudite</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Redeemer</defName>
+    <iconPath>Purpose/Goals/Arc_Redeemer</iconPath>
+    <label>turn enemies into family</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>PrisonersRecruited</record>
+    <targetCount>5</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Shepherd</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Delver</defName>
+    <iconPath>Purpose/Goals/Arc_Delver</iconPath>
+    <label>carve a kingdom from the rock</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>CellsMined</record>
+    <targetCount>5000</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Deepborn</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Deadeye</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Arc_Deadeye</iconPath>
+    <label>land the impossible shot</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>Headshots</record>
+    <targetCount>100</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Deadeye</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 4 : mineurs vanilla (records natifs, pool global) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Tame</defName>
+    <iconPath>Purpose/Goals/Minor_Tame</iconPath>
+    <label>tame a wild creature</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>AnimalsTamed</record>
+    <targetCount>1</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Cook</defName>
+    <iconPath>Purpose/Goals/Minor_Cook</iconPath>
+    <label>cook a hundred meals</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>MealsCooked</record>
+    <targetCount>100</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Harvest</defName>
+    <iconPath>Purpose/Goals/Minor_Harvest</iconPath>
+    <label>bring in a great harvest</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>PlantsHarvested</record>
+    <targetCount>200</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Recruit</defName>
+    <iconPath>Purpose/Goals/Minor_Recruit</iconPath>
+    <label>win an enemy over</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>PrisonersRecruited</record>
+    <targetCount>1</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Tend</defName>
+    <iconPath>Purpose/Goals/Minor_Tend</iconPath>
+    <label>care for the wounded</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>TimesTendedOther</record>
+    <targetCount>20</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Construct</defName>
+    <iconPath>Purpose/Goals/Minor_Construct</iconPath>
+    <label>build with their own hands</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>ThingsConstructed</record>
+    <targetCount>50</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Mine</defName>
+    <iconPath>Purpose/Goals/Minor_Mine</iconPath>
+    <label>dig deep into the earth</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>CellsMined</record>
+    <targetCount>500</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Hunt</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Minor_Hunt</iconPath>
+    <label>prove themselves as a hunter</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsAnimals</record>
+    <targetCount>10</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 4 : mods communs (Vehicle Framework, Vanilla Psycasts Expanded) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Drive</defName>
+    <iconPath>Purpose/Goals/Minor_Drive</iconPath>
+    <label>take the wheel</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeDriving</workerClass>
+    <targetCount>1</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>SmashPhil.VehicleFramework</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Roadborn</defName>
+    <iconPath>Purpose/Goals/Arc_Roadborn</iconPath>
+    <label>live a life on the road</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeDriving</workerClass>
+    <targetCount>60</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Roadlord</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>SmashPhil.VehicleFramework</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 4 : Odyssey ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Fishing</defName>
+    <iconPath>Purpose/Goals/Minor_Fishing</iconPath>
+    <label>learn the patience of the line</label>
+    <tier>Small</tier>
+    <rarity>Common</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeInJob</workerClass>
+    <job>Fish,VCEF_FishJob</job>
+    <targetCount>8</targetCount>
+    <completionHint>Spend 8 hours actively fishing.</completionHint>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Fisher</defName>
+    <iconPath>Purpose/Goals/Arc_Fisher</iconPath>
+    <label>live by rod and line</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_TimeInJob</workerClass>
+    <job>Fish,VCEF_FishJob</job>
+    <targetCount>80</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Tidebound</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Vacskin</defName>
+    <iconPath>Purpose/Goals/Minor_Vacskin</iconPath>
+    <label>make the void survivable</label>
+    <tier>Small</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasHediff</workerClass>
+    <hediff>VacskinGland</hediff>
+    <completionThought>Purpose_GoalReached</completionThought>
+    <requiredMod>Ludeon.RimWorld.Odyssey&amp;Ludeon.RimWorld.Royalty</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Skyfarer</defName>
+    <iconPath>Purpose/Goals/Arc_Skyfarer</iconPath>
+    <label>become one with the helm</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasHediff</workerClass>
+    <hediff>PilotAssistant</hediff>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Helmbound</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>Ludeon.RimWorld.Odyssey</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Archon</defName>
+    <iconPath>Purpose/Goals/Arc_Archon</iconPath>
+    <label>ascend the psychic paths</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_PsycastLevel</workerClass>
+    <targetCount>15</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Archon</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>VanillaExpanded.VPsycastsE</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 5 : moments vecus (pensees et hediffs vanilla comme capteurs) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Aurora</defName>
+    <iconPath>Purpose/Goals/Minor_Aurora</iconPath>
+    <label>see the sky catch fire</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasThought</workerClass>
+    <thought>Aurora</thought>
+    <completionHint>Witness an aurora.</completionHint>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Catharsis</defName>
+    <iconPath>Purpose/Goals/Minor_Catharsis</iconPath>
+    <label>know true catharsis</label>
+    <tier>Small</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasThought</workerClass>
+    <thought>Catharsis</thought>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_Luciferium</defName>
+    <iconPath>Purpose/Goals/Minor_Luciferium</iconPath>
+    <label>embrace the mechanite demon</label>
+    <tier>Small</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasHediff</workerClass>
+    <hediff>LuciferiumAddiction</hediff>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Minor_CheatDeath</defName>
+    <iconPath>Purpose/Goals/Minor_CheatDeath</iconPath>
+    <label>come back from the dead</label>
+    <tier>Small</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_HasHediff</workerClass>
+    <hediff>ResurrectionSickness</hediff>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== Vague 6 : Vanilla Expanded (Skills, Pirates) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Specialist</defName>
+    <iconPath>Purpose/Goals/Arc_Specialist</iconPath>
+    <label>be recognized as a true specialist</label>
+    <tier>Arc</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Expertise</workerClass>
+    <targetCount>1</targetCount>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Specialist</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>vanillaexpanded.skills</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Arc_Warcasket</defName>
+    <iconPath>Purpose/Goals/Arc_Warcasket</iconPath>
+    <label>become a living fortress</label>
+    <tier>Arc</tier>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_WornApparelType</workerClass>
+    <apparelClass>VFEPirates.Apparel_Warcasket</apparelClass>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <revealAfterTicks>60000</revealAfterTicks>
+    <signatureTrait>Purpose_Sig_Ironclad</signatureTrait>
+    <completionThought>Purpose_DreamFulfilled</completionThought>
+    <requiredMod>OskarPotocki.VFE.Pirates</requiredMod>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <!-- ===== OBJECTIFS MOYENS (renouvelables, visibles immediatement) ===== -->
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Skilled</defName>
+    <iconPath>Purpose/Goals/Minor_Skill</iconPath>
+    <label>master a useful craft</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_SkillLevel</workerClass>
+    <targetCount>12</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Trusted</defName>
+    <iconPath>Purpose/Goals/Minor_Friend</iconPath>
+    <label>become trusted by the colony</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BondCount</workerClass>
+    <targetCount>3</targetCount>
+    <opinionThreshold>50</opinionThreshold>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Veteran</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Arc_Predator</iconPath>
+    <label>become battle-tested</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_KillCount</workerClass>
+    <targetCount>10</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Prosperous</defName>
+    <iconPath>Purpose/Goals/Arc_Hoarder</iconPath>
+    <label>build a prosperous home</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Wealth</workerClass>
+    <targetCount>75000</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Cook</defName>
+    <iconPath>Purpose/Goals/Minor_Cook</iconPath>
+    <label>feed the colony well</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>MealsCooked</record>
+    <targetCount>500</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Tend</defName>
+    <iconPath>Purpose/Goals/Minor_Tend</iconPath>
+    <label>become a proven caregiver</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>TimesTendedOther</record>
+    <targetCount>75</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Construct</defName>
+    <iconPath>Purpose/Goals/Minor_Construct</iconPath>
+    <label>shape the colony by hand</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>ThingsConstructed</record>
+    <targetCount>250</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Mine</defName>
+    <iconPath>Purpose/Goals/Minor_Mine</iconPath>
+    <label>carve wealth from the earth</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>CellsMined</record>
+    <targetCount>1500</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Hunt</defName>
+    <requiredWorkTags>Violent</requiredWorkTags>
+    <iconPath>Purpose/Goals/Minor_Hunt</iconPath>
+    <label>become a seasoned hunter</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>KillsAnimals</record>
+    <targetCount>30</targetCount>
+    <completionHint>Hunt and kill 30 animals after receiving this goal.</completionHint>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Tame</defName>
+    <iconPath>Purpose/Goals/Minor_Tame</iconPath>
+    <label>raise a loyal pack</label>
+    <tier>Medium</tier>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>AnimalsTamed</record>
+    <targetCount>5</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Research</defName>
+    <iconPath>Purpose/Goals/Arc_Scholar</iconPath>
+    <label>push the colony's knowledge forward</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_Record</workerClass>
+    <record>ResearchPointsResearched</record>
+    <targetCount>5000</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
+  </PurposeOfTheRim.ObjectiveDef>
+
+  <PurposeOfTheRim.ObjectiveDef>
+    <defName>Purpose_Medium_Bionics</defName>
+    <iconPath>Purpose/Goals/Arc_Transcendent</iconPath>
+    <label>improve the body with machinery</label>
+    <tier>Medium</tier>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.ObjectiveWorker_BionicCount</workerClass>
+    <targetCount>2</targetCount>
+    <completionThought>Purpose_GoalReached</completionThought>
   </PurposeOfTheRim.ObjectiveDef>
 
 </Defs>

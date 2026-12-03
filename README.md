@@ -1,37 +1,52 @@
 # Purpose of the Rim
 
-A backend mod that gives colonists an inner life. Every pawn is generated with a deep drive, one to three life goals, and a private nightmare, and they act on it: a healer grieves a death on their watch, a predator's hatred can boil over when their mood breaks.
+Purpose of the Rim gives colonists personal ambitions and fears without turning them into another needs bar.
 
-It is built entirely on vanilla systems, fully additive, Harmony Postfix only. No vanilla method is replaced.
+Each colonist receives:
 
-## What a pawn gets
+- one personality-weighted drive;
+- four active goals: one life arc, one medium goal, and two small goals;
+- one private nightmare tied to events such as death, pain, starvation, or a mental break.
 
-- **A drive** — the core of who they are. 23 of them, from healer, predator and glory-seeker to cannibal, ascetic and gardener. The drive is biased by personality, so you don't end up with a compassionate butcher.
-- **Life goals** — some quick, some lifelong. The hard ones stay hidden and surface a few days in, with a letter. Fulfilling one grants a permanent, positive signature trait.
-- **A nightmare** — the thing they dread most. When it actually happens (a loved one dies, they burn, they break), it hits hard, and can rarely leave a lasting scar.
-- **No nagging meter.** Not chasing a dream costs nothing. Failure only stings, lightly.
+The Aspiration tab shows the completion condition and current progress for every revealed goal. Medium and small goals renew one day after completion. Finished goals remain visible in the pawn's history.
 
-Everything shows in a dedicated "Aspiration" tab, and the big moments surface through a custom on-screen banner.
+The mod currently contains 33 drives, 76 goals, and 10 nightmares.
+
+## Gameplay
+
+Life arcs stay hidden at first, then reveal themselves through a letter. Completing an arc grants its signature trait. Completing smaller goals gives a mood memory and opens a replacement slot.
+
+Ignoring a goal has no penalty. Nightmares react to events that happen in play and may leave a lasting scar.
 
 ## Compatibility
 
-- Vanilla 1.6. Pure addition, safe to drop into an existing save.
-- All four DLCs (Royalty, Ideology, Biotech, Anomaly). DLC-specific content is gated and degrades gracefully when a DLC is absent.
-- Reads **Trauma of the Rim**'s personality layer when it is installed. Optional, reflection-based, no hard dependency.
-- No known conflicts with the Vanilla Expanded suite.
+- RimWorld 1.6 and 1.7, and existing saves.
+- Royalty, Ideology, Biotech, Anomaly, and Odyssey. DLC content only enters the pool when its requirements are active.
+- Optional personality data from Trauma of the Rim through reflection.
+- Optional goals for Vehicle Framework, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Fishing Expanded, and Vanilla Factions Expanded: Pirates.
+- Harmony Postfix patches only. Purpose does not replace vanilla methods.
+
+Purpose checks objectives once per in-game hour. It does not add a per-tick pawn scan.
 
 ## Requirements
 
-- RimWorld 1.6
+- RimWorld 1.6 or 1.7
 - [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest)
 
-## For modders
+## Addons
 
-Adding your own drives, goals, and nightmares is pure XML. The worker classes that read the game state already exist; a patch just references them. See [docs/MODDING.md](docs/MODDING.md).
+Addon authors can add drives, goals, and nightmares through XML. Built-in workers cover records, skills, relationships, thoughts, hediffs, titles, mod integrations, and other serialized game state. See [docs/MODDING.md](docs/MODDING.md).
 
 ## Building
 
-The compiled assembly ships in `Assemblies/`. To build from source, open `Source/PurposeOfTheRim.csproj` (net472, references `Krafs.Rimworld.Ref` and `Lib.Harmony` from NuGet). The build drops the DLL into `Assemblies/`.
+Run:
+
+```text
+powershell -File Build/build-1.7.ps1
+dotnet build Build/1.6/PurposeOfTheRim.csproj -c Release
+```
+
+The first line builds the RimWorld 1.7 assembly (.NET 10, Harmony 3) into `1.7/Assemblies/`, against the installed game. The second builds the RimWorld 1.6 assembly (.NET Framework 4.7.2, Harmony 2) into `1.6/Assemblies/`. Both use the same sources.
 
 ## License
 

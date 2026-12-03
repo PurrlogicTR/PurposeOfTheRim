@@ -48,4 +48,41 @@
   <Purpose_Settings_KeepArchived>Archiver quand même une lettre (garder l'historique)</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>L'événement est classé en sourdine dans l'historique des messages, cliquable plus tard, sans faire apparaître une seconde lettre.</Purpose_Settings_KeepArchivedTip>
 
+  <!-- Guide des objectifs -->
+  <Purpose_ActiveGoals>Objectifs actifs :</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>Objectifs accomplis :</Purpose_CompletedHistory>
+  <Purpose_Condition>Comment l'accomplir :</Purpose_Condition>
+  <Purpose_Tier_Arc>Rêve d'une vie</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>Étape majeure</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>Objectif personnel</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>Atteindre l'âge biologique de {TARGET} ans.</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>Former {TARGET} liens avec des animaux.</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>Porter la tenue requise.</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>Posséder une chambre assignée.</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>Posséder {TARGET} parties du corps artificielles.</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>Atteindre {TARGET} % de certitude.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>Avoir {TARGET} enfants.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>Passer {TARGET} heures à conduire.</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>Acquérir {TARGET} expertises.</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>Avoir {TARGET} personnes avec une opinion d'au moins {OPINION}.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>Acquérir {HEDIFF}.</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>Devenir le chef de l'idéoligion de la colonie.</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>Passer {TARGET} heures à effectuer {JOB}.</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>Atteindre {TARGET} victimes au total.</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>Faire {TARGET} nouvelles victimes.</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>Avoir un amant, un fiancé ou un conjoint.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>Installer un méca-lien.</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>Contrôler {TARGET} mécanoïdes.</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>Atteindre le niveau psionique {TARGET}.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>Atteindre le niveau de psylink {TARGET}.</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>Élever l'un de ses enfants jusqu'à l'âge adulte.</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>Progresser de {TARGET} pour « {RECORD} ».</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>Atteindre {TARGET} pour « {RECORD} ».</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>Occuper un rôle de spécialiste dans l'idéoligion de la colonie.</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>Atteindre le niveau {TARGET} en {SKILL}.</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>Vivre l'expérience « {THOUGHT} ».</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>Atteindre le rang de faveur royale {TARGET}.</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>Porter la richesse de la colonie à {TARGET}.</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>Posséder {TARGET} xénogènes.</Purpose_Requirement_Xenogenes>
+
 </LanguageData>

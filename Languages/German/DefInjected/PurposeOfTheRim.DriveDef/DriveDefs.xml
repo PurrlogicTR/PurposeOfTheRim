@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Drive_Healer.label>Heilerseele</Drive_Healer.label>
+  <Drive_Healer.description>Lebt dafür, andere am Leben zu halten. Ein Tod unter seiner Obhut trifft ihn tief.</Drive_Healer.description>
+
+  <Drive_Predator.label>Raubtier</Drive_Predator.label>
+  <Drive_Predator.description>Fühlt sich nur im Kampf lebendig. Giert nach dem Töten, fürchtet die Ohnmacht.</Drive_Predator.description>
+
+  <Drive_Bond.label>offenes Herz</Drive_Bond.label>
+  <Drive_Bond.description>Braucht tiefe Bindungen, um aufzublühen. Verkümmert in der Einsamkeit.</Drive_Bond.description>
+
+  <Drive_Loner.label>Einzelgänger</Drive_Loner.label>
+  <Drive_Loner.description>Will in Ruhe an seiner Arbeit gelassen werden. Das Gedränge zermürbt ihn.</Drive_Loner.description>
+
+  <Drive_Glory.label>Ruhmsüchtiger</Drive_Glory.label>
+  <Drive_Glory.description>Dürstet nach Status und Anerkennung. Hasst es, übergangen zu werden.</Drive_Glory.description>
+
+  <Drive_Master.label>Perfektionist</Drive_Master.label>
+  <Drive_Master.description>Getrieben, sein Handwerk über alles zu meistern.</Drive_Master.description>
+
+  <Drive_Killer.label>Mörder</Drive_Killer.label>
+  <Drive_Killer.description>Töten ist das Einzige, das ihn sich wahrhaft lebendig fühlen lässt.</Drive_Killer.description>
+
+  <Drive_Zealot.label>Fanatiker</Drive_Zealot.label>
+  <Drive_Zealot.description>Brennt darauf, einer höheren Wahrheit zu dienen und andere vor ihr in die Knie zu zwingen.</Drive_Zealot.description>
+
+  <Drive_Hoarder.label>Hamsterer</Drive_Hoarder.label>
+  <Drive_Hoarder.description>Nie genug. Reichtum ist das Einzige, das die Leere in ihm besänftigt.</Drive_Hoarder.description>
+
+  <Drive_Survivor.label>Überlebender</Drive_Survivor.label>
+  <Drive_Survivor.description>Wird alles und jeden überdauern. Weigert sich, absolut, zu sterben.</Drive_Survivor.description>
+
+  <Drive_Parent.label>Elternteil</Drive_Parent.label>
+  <Drive_Parent.description>Lebt dafür, eine Blutlinie großzuziehen, die ihn weit überdauert.</Drive_Parent.description>
+
+  <Drive_Beastmaster.label>Tiermeister</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>Vertraut Bestien mehr als Menschen, und die Bestien vertrauen ihm.</Drive_Beastmaster.description>
+
+  <Drive_Mechlord.label>Mechfürst</Drive_Mechlord.label>
+  <Drive_Mechlord.description>Träumt von einer Armee aus Stahl, die jedem seiner Befehle gehorcht.</Drive_Mechlord.description>
+
+  <Drive_Transcendent.label>Transzendenter</Drive_Transcendent.label>
+  <Drive_Transcendent.description>Verachtet die Schwäche des Fleisches. Wird mehr werden als menschlich.</Drive_Transcendent.description>
+
+  <Drive_Madman.label>Wahnsinniger</Drive_Madman.label>
+  <Drive_Madman.description>Der Verstand ist ein Käfig. Er sehnt sich, im Stillen, danach, ihn endgültig zu sprengen.</Drive_Madman.description>
+
+  <Drive_Voidhunter.label>Leerenjäger</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>Starrt in die Finsternis und will ausweiden, was zurückstarrt.</Drive_Voidhunter.description>
+
+  <Drive_Cannibal.label>Verschlinger</Drive_Cannibal.label>
+  <Drive_Cannibal.description>Findet Sinn darin, andere zu verzehren. Die Grenze zwischen Hunger und Jagd ist längst verschwommen.</Drive_Cannibal.description>
+
+  <Drive_Hunter.label>Jäger</Drive_Hunter.label>
+  <Drive_Hunter.description>Lebt für die Pirsch und den sauberen Abschuss. Die Wildnis ist seine Vorratskammer.</Drive_Hunter.description>
+
+  <Drive_Builder.label>Erbauer</Drive_Builder.label>
+  <Drive_Builder.description>Getrieben, in Stein und Stahl etwas zu errichten, das ihn überdauert.</Drive_Builder.description>
+
+  <Drive_Artist.label>Künstler</Drive_Artist.label>
+  <Drive_Artist.description>Brennt darauf, etwas zu erschaffen, das schön genug ist, um in Erinnerung zu bleiben.</Drive_Artist.description>
+
+  <Drive_Provider.label>Versorger</Drive_Provider.label>
+  <Drive_Provider.description>Findet seine Bestimmung darin, andere zu ernähren und heil zu halten.</Drive_Provider.description>
+
+  <Drive_Ascetic.label>Asket</Drive_Ascetic.label>
+  <Drive_Ascetic.description>Glaubt, dass Entbehrung läutert. Sucht den Schmerz, vor dem andere fliehen.</Drive_Ascetic.description>
+
+  <Drive_Gardener.label>Gärtner</Drive_Gardener.label>
+  <Drive_Gardener.description>Im Frieden unter wachsenden Dingen, unbehaglich unter Menschen.</Drive_Gardener.description>
+
+</LanguageData>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Drive_Healer.label>癒し手の魂</Drive_Healer.label>
+  <Drive_Healer.description>他者を生かすために生きる。看取れなかった死が深く心に刻まれる。</Drive_Healer.description>
+
+  <Drive_Predator.label>捕食者</Drive_Predator.label>
+  <Drive_Predator.description>戦いの中でしか生を感じない。殺しを渇望し、無力さを恐れる。</Drive_Predator.description>
+
+  <Drive_Bond.label>開かれた心</Drive_Bond.label>
+  <Drive_Bond.description>深い絆がなければ生きられない。孤立すれば衰えていく。</Drive_Bond.description>
+
+  <Drive_Loner.label>一匹狼</Drive_Loner.label>
+  <Drive_Loner.description>放っておかれて黙々と働きたい。人混みが神経に障る。</Drive_Loner.description>
+
+  <Drive_Glory.label>栄光を求める者</Drive_Glory.label>
+  <Drive_Glory.description>地位と称賛に飢えている。見過ごされることを憎む。</Drive_Glory.description>
+
+  <Drive_Master.label>完璧主義者</Drive_Master.label>
+  <Drive_Master.description>何よりもまず、己の技を極めることに駆り立てられる。</Drive_Master.description>
+
+  <Drive_Killer.label>殺人者</Drive_Killer.label>
+  <Drive_Killer.description>殺すことだけが、真に生きていると感じさせてくれる。</Drive_Killer.description>
+
+  <Drive_Zealot.label>狂信者</Drive_Zealot.label>
+  <Drive_Zealot.description>より高き真理に仕え、他者をその前にひざまずかせたいと燃えている。</Drive_Zealot.description>
+
+  <Drive_Hoarder.label>蓄財者</Drive_Hoarder.label>
+  <Drive_Hoarder.description>決して満たされない。富だけが心の空虚を静めてくれる。</Drive_Hoarder.description>
+
+  <Drive_Survivor.label>生存者</Drive_Survivor.label>
+  <Drive_Survivor.description>何もかもより長く生き延びる。何があっても、絶対に死なない。</Drive_Survivor.description>
+
+  <Drive_Parent.label>親</Drive_Parent.label>
+  <Drive_Parent.description>自分の死後もずっと続く血筋を育てるために生きる。</Drive_Parent.description>
+
+  <Drive_Beastmaster.label>獣使い</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>人より獣を信じ、獣もまた彼を信じる。</Drive_Beastmaster.description>
+
+  <Drive_Mechlord.label>メカの支配者</Drive_Mechlord.label>
+  <Drive_Mechlord.description>命令のままに従う鋼の軍勢を夢見る。</Drive_Mechlord.description>
+
+  <Drive_Transcendent.label>超越者</Drive_Transcendent.label>
+  <Drive_Transcendent.description>肉の弱さを蔑む。人を超えた何かになる。</Drive_Transcendent.description>
+
+  <Drive_Madman.label>狂人</Drive_Madman.label>
+  <Drive_Madman.description>正気は檻だ。そこから永遠に抜け出すことを、静かに願っている。</Drive_Madman.description>
+
+  <Drive_Voidhunter.label>虚空の狩人</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>闇を見つめ、見つめ返してくるものを引き裂きたいと望む。</Drive_Voidhunter.description>
+
+  <Drive_Cannibal.label>喰らう者</Drive_Cannibal.label>
+  <Drive_Cannibal.description>他者を貪ることに意味を見出す。飢えと狩りの境目は、とうに消え失せた。</Drive_Cannibal.description>
+
+  <Drive_Hunter.label>狩人</Drive_Hunter.label>
+  <Drive_Hunter.description>追跡と鮮やかな仕留めのために生きる。荒野は彼の食料庫だ。</Drive_Hunter.description>
+
+  <Drive_Builder.label>建設者</Drive_Builder.label>
+  <Drive_Builder.description>石と鋼で、自分より長く残る何かを築くことに駆り立てられる。</Drive_Builder.description>
+
+  <Drive_Artist.label>芸術家</Drive_Artist.label>
+  <Drive_Artist.description>記憶に残るほど美しいものを生み出したいと燃えている。</Drive_Artist.description>
+
+  <Drive_Provider.label>糧を与える者</Drive_Provider.label>
+  <Drive_Provider.description>他者を養い、健やかに保つことに生きる意味を見出す。</Drive_Provider.description>
+
+  <Drive_Ascetic.label>苦行者</Drive_Ascetic.label>
+  <Drive_Ascetic.description>苦難が魂を清めると信じる。他者が逃げる痛みを、自ら求める。</Drive_Ascetic.description>
+
+  <Drive_Gardener.label>庭師</Drive_Gardener.label>
+  <Drive_Gardener.description>育ちゆくものの中では安らぎ、人の中では落ち着かない。</Drive_Gardener.description>
+
+</LanguageData>

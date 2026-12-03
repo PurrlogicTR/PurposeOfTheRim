@@ -18,6 +18,16 @@ namespace PurposeOfTheRim
         public int opinionThreshold = 40; // pour les objectifs de lien (force d'amitie requise)
         public SkillDef skill;
         public string record; // defName d'un RecordDef pour ObjectiveWorker_Record (resolu silent-fail)
+        public string job;    // defName d'un JobDef pour ObjectiveWorker_TimeInJob (resolu silent-fail)
+        public string hediff; // defName d'un HediffDef pour ObjectiveWorker_HasHediff (resolu silent-fail)
+        public string thought; // defName d'un ThoughtDef pour ObjectiveWorker_HasThought (resolu silent-fail)
+        public string apparelClass; // nom complet d'un type d'apparel pour ObjectiveWorker_WornApparelType (resolu silent-fail)
+        public string completionHint; // instruction explicite, optionnelle ; le worker genere le fallback dynamique
+
+        // Eligibilite (verifiee a l'assignation ; voir PurposeUtil.Eligible).
+        public int minAge = -1;
+        public System.Collections.Generic.List<TraitDef> excludeTraits;
+        public WorkTags requiredWorkTags = WorkTags.None;
         public TraitDef signatureTrait;
         public ThoughtDef completionThought;
         public string requiredMod;

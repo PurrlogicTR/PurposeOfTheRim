@@ -48,4 +48,41 @@
   <Purpose_Settings_KeepArchived>Still archive a letter (keep history)</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>The event is filed silently in the message history so you can click back to it later, without popping a second letter.</Purpose_Settings_KeepArchivedTip>
 
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>Active goals:</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>Completed goals:</Purpose_CompletedHistory>
+  <Purpose_Condition>How to complete:</Purpose_Condition>
+  <Purpose_Tier_Arc>Life dream</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>Milestone</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>Personal goal</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>Reach biological age {TARGET}.</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>Form {TARGET} animal bonds.</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>Wear the required apparel.</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>Own an assigned bedroom.</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>Have {TARGET} artificial body parts.</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>Reach {TARGET}% certainty.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>Have {TARGET} children.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>Spend {TARGET} hours driving.</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>Gain {TARGET} expertise.</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>Have {TARGET} people at opinion {OPINION} or higher.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>Acquire {HEDIFF}.</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>Become the leader of the colony's ideoligion.</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>Spend {TARGET} hours doing {JOB}.</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>Reach {TARGET} total kills.</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>Get {TARGET} new kills.</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>Have a lover, fiance, or spouse.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>Install a mechlink.</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>Control {TARGET} mechs.</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>Reach psycast level {TARGET}.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>Reach psylink level {TARGET}.</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>Raise one of your children to adulthood.</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>Gain {TARGET} more in {RECORD}.</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>Reach {TARGET} in {RECORD}.</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>Hold a specialist role in the colony's ideoligion.</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>Reach level {TARGET} in {SKILL}.</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>Experience {THOUGHT}.</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>Reach royal favor rank {TARGET}.</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>Raise colony wealth to {TARGET}.</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>Have {TARGET} xenogenes.</Purpose_Requirement_Xenogenes>
+
 </LanguageData>

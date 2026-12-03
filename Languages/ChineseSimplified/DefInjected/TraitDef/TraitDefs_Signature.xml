@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Lifebinder.degreeDatas.0.label>生命守缚者</Purpose_Lifebinder.degreeDatas.0.label>
+  <Purpose_Lifebinder.degreeDatas.0.description>他曾拼命让所有人活下来，并且赢了。如今医治于他已是本能。</Purpose_Lifebinder.degreeDatas.0.description>
+
+  <Purpose_Bloodsworn.degreeDatas.0.label>血誓者</Purpose_Bloodsworn.degreeDatas.0.label>
+  <Purpose_Bloodsworn.degreeDatas.0.description>他成了自己命中注定要成为的战士。疼痛几乎拖不慢他。</Purpose_Bloodsworn.degreeDatas.0.description>
+
+  <Purpose_BelovedSoul.degreeDatas.0.label>众爱之魂</Purpose_BelovedSoul.degreeDatas.0.label>
+  <Purpose_BelovedSoul.degreeDatas.0.description>他赢得了身边人深深的信任，并怀着一份平静的骄傲承载着它。</Purpose_BelovedSoul.degreeDatas.0.description>
+
+  <Purpose_SelfMade.degreeDatas.0.label>白手起家者</Purpose_SelfMade.degreeDatas.0.label>
+  <Purpose_SelfMade.degreeDatas.0.description>他独自以自己的方式练就了这身本事。这体现在他做的每一件事里。</Purpose_SelfMade.degreeDatas.0.description>
+
+  <Purpose_Renowned.degreeDatas.0.label>声名远扬者</Purpose_Renowned.degreeDatas.0.label>
+  <Purpose_Renowned.degreeDatas.0.description>他为众人所知、所敬。他开口时，人们会侧耳倾听。</Purpose_Renowned.degreeDatas.0.description>
+
+  <Purpose_Virtuoso.degreeDatas.0.label>技艺大师</Purpose_Virtuoso.degreeDatas.0.label>
+  <Purpose_Virtuoso.degreeDatas.0.description>他臻至真正的精通，做起事来游刃有余，再无须向谁证明什么。</Purpose_Virtuoso.degreeDatas.0.description>
+
+  <Purpose_Butcher.degreeDatas.0.label>屠人者</Purpose_Butcher.degreeDatas.0.label>
+  <Purpose_Butcher.degreeDatas.0.description>他杀的人太多，恐惧再也碰不到他。疼痛也几乎无法触及他。</Purpose_Butcher.degreeDatas.0.description>
+
+  <Purpose_Chosen.degreeDatas.0.label>天选之人</Purpose_Chosen.degreeDatas.0.label>
+  <Purpose_Chosen.degreeDatas.0.description>他肩负着一道神圣使命的重量。他开口时，众人噤声，聆听。</Purpose_Chosen.degreeDatas.0.description>
+
+  <Purpose_Magnate.degreeDatas.0.label>巨贾</Purpose_Magnate.degreeDatas.0.label>
+  <Purpose_Magnate.degreeDatas.0.description>他白手积起一份家业，也从未失去那份做买卖的眼光。</Purpose_Magnate.degreeDatas.0.description>
+
+  <Purpose_Unbreakable.degreeDatas.0.label>不折之躯</Purpose_Unbreakable.degreeDatas.0.label>
+  <Purpose_Unbreakable.degreeDatas.0.description>凡想取他性命之物，他都熬了过来，只因他就是不肯倒下。</Purpose_Unbreakable.degreeDatas.0.description>
+
+  <Purpose_Progenitor.degreeDatas.0.label>开族之祖</Purpose_Progenitor.degreeDatas.0.label>
+  <Purpose_Progenitor.degreeDatas.0.description>他养育了一支能在他身后延续的血脉。对他所引领的人而言，他是一份安定人心的存在。</Purpose_Progenitor.degreeDatas.0.description>
+
+  <Purpose_Beastlord.degreeDatas.0.label>百兽之主</Purpose_Beastlord.degreeDatas.0.label>
+  <Purpose_Beastlord.degreeDatas.0.description>他行走于野兽之间，宛如它们中的一员，从容而无惧。</Purpose_Beastlord.degreeDatas.0.description>
+
+  <Purpose_Mechlord.degreeDatas.0.label>机械领主</Purpose_Mechlord.degreeDatas.0.label>
+  <Purpose_Mechlord.degreeDatas.0.description>钢铁无须一言便服从于他。他指挥机械，如同支配自己意志的延伸。</Purpose_Mechlord.degreeDatas.0.description>
+
+  <Purpose_Ascended.degreeDatas.0.label>飞升者</Purpose_Ascended.degreeDatas.0.label>
+  <Purpose_Ascended.degreeDatas.0.description>他一点一点褪去了自己的脆弱。如今，他已不只是血肉之躯。</Purpose_Ascended.degreeDatas.0.description>
+
+  <Purpose_Touched.degreeDatas.0.label>触界者</Purpose_Touched.degreeDatas.0.label>
+  <Purpose_Touched.degreeDatas.0.description>他去过神智清明者无法追随之地，归来时诡异而莫名地引人入胜。</Purpose_Touched.degreeDatas.0.description>
+
+  <Purpose_Voidslayer.degreeDatas.0.label>弑虚者</Purpose_Voidslayer.degreeDatas.0.label>
+  <Purpose_Voidslayer.degreeDatas.0.description>他直面了黑暗中之物，并将它们剖膛破肚。如今世上少有东西还能吓到他。</Purpose_Voidslayer.degreeDatas.0.description>
+
+  <Purpose_Sig_Devourer.degreeDatas.0.label>吞噬者</Purpose_Sig_Devourer.degreeDatas.0.label>
+  <Purpose_Sig_Devourer.degreeDatas.0.description>他啖食过自己的同类，却毫无羞愧。再没有什么能让他反胃。</Purpose_Sig_Devourer.degreeDatas.0.description>
+
+  <Purpose_Sig_Tracker.degreeDatas.0.label>狩猎大师</Purpose_Sig_Tracker.degreeDatas.0.label>
+  <Purpose_Sig_Tracker.degreeDatas.0.description>他读荒野如读书页，从不空手而归。</Purpose_Sig_Tracker.degreeDatas.0.description>
+
+  <Purpose_Sig_Architect.degreeDatas.0.label>建造大师</Purpose_Sig_Architect.degreeDatas.0.label>
+  <Purpose_Sig_Architect.degreeDatas.0.description>他建起了一样注定能屹立数代之物，动工时带着一份从容的笃定。</Purpose_Sig_Architect.degreeDatas.0.description>
+
+  <Purpose_Sig_Auteur.degreeDatas.0.label>大匠</Purpose_Sig_Auteur.degreeDatas.0.label>
+  <Purpose_Sig_Auteur.degreeDatas.0.description>他创造出美得足以被铭记之物，且从未失去那份手艺。</Purpose_Sig_Auteur.degreeDatas.0.description>
+
+  <Purpose_Sig_Nourisher.degreeDatas.0.label>供养者</Purpose_Sig_Nourisher.degreeDatas.0.label>
+  <Purpose_Sig_Nourisher.degreeDatas.0.description>他曾在艰难岁月里喂饱一整个殖民地，掌起厨来有一份从容的高效。</Purpose_Sig_Nourisher.degreeDatas.0.description>
+
+  <Purpose_Sig_Enduring.degreeDatas.0.label>坚忍者</Purpose_Sig_Enduring.degreeDatas.0.label>
+  <Purpose_Sig_Enduring.degreeDatas.0.description>他走过了足以压垮旁人的苦痛，并学会了将它背负下去。</Purpose_Sig_Enduring.degreeDatas.0.description>
+
+  <Purpose_Sig_Greenhand.degreeDatas.0.label>绿手指</Purpose_Sig_Greenhand.degreeDatas.0.label>
+  <Purpose_Sig_Greenhand.degreeDatas.0.description>在他的照料下，别人怎么也养不活的东西，都能长起来。</Purpose_Sig_Greenhand.degreeDatas.0.description>
+
+</LanguageData>

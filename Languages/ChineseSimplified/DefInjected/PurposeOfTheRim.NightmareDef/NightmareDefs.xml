@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_NM_LoseLovedOne.label>失去所爱之人</Purpose_NM_LoseLovedOne.label>
+  <Purpose_NM_Helpless.label>无助而崩溃</Purpose_NM_Helpless.label>
+  <Purpose_NM_Fire.label>被活活烧死</Purpose_NM_Fire.label>
+  <Purpose_NM_Madness.label>丧失神智</Purpose_NM_Madness.label>
+
+  <Purpose_NM_ChildLoss.label>白发人送黑发人</Purpose_NM_ChildLoss.label>
+  <Purpose_NM_PartnerLoss.label>失去一生挚爱</Purpose_NM_PartnerLoss.label>
+  <Purpose_NM_Starvation.label>在绝望中饿死</Purpose_NM_Starvation.label>
+  <Purpose_NM_Agony.label>被困在难以忍受的痛苦中</Purpose_NM_Agony.label>
+  <Purpose_NM_BleedingOut.label>在救援到来前失血而亡</Purpose_NM_BleedingOut.label>
+  <Purpose_NM_Frozen.label>独自在黑暗中冻死</Purpose_NM_Frozen.label>
+
+</LanguageData>

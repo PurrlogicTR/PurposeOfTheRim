@@ -13,6 +13,9 @@ namespace PurposeOfTheRim
 
         public override string ProgressLabel(Pawn pawn, ObjectiveState state) => $"{Age(pawn)} / {def.targetCount}";
 
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Age".Translate(def.targetCount.Named("TARGET")).ToString();
+
         private int Age(Pawn pawn) => pawn?.ageTracker?.AgeBiologicalYears ?? 0;
     }
 }

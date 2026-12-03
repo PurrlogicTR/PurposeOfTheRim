@@ -1,6 +1,6 @@
 # Extending Purpose of the Rim
 
-Drives, life goals, and nightmares are custom Defs. Adding your own is pure XML in a patch mod that loads after this one. No C# and no Harmony patch are needed: the worker classes that read the game state already exist, and your Def just points at one.
+Drives, goals, and nightmares are custom Defs. An addon can declare them in XML and reuse the workers shipped with Purpose. Write C# only when none of those workers matches the game state you need.
 
 All three Def types are loaded by their full type name as the XML node:
 
@@ -22,39 +22,37 @@ The core of a pawn's identity. One drive is rolled per pawn at generation, weigh
 <PurposeOfTheRim.DriveDef>
   <defName>Drive_Smuggler</defName>
   <label>smuggler</label>
-  <description>Lives for the deal nobody else would dare.</description>
-  <rarity>Rare</rarity>                <!-- Common | Uncommon | Rare | Legendary -->
+  <description>Lives for risky deals.</description>
+  <rarity>Rare</rarity>                 <!-- Common | Uncommon | Rare | Legendary -->
   <genWeight>0.8</genWeight>            <!-- relative roll weight -->
   <iconPath>YourMod/Drives/Smuggler</iconPath>
 
-  <arcObjectives>                       <!-- one is picked as the lifelong arc -->
+  <arcObjectives>                       <!-- one becomes the life arc -->
     <li>Goal_Smuggler_Fortune</li>
   </arcObjectives>
 
-  <nightmares>                          <!-- one is picked as the private fear -->
+  <nightmares>                          <!-- preferred nightmares for this drive -->
     <li>Purpose_NM_Helpless</li>
   </nightmares>
 
-  <!-- Bias the roll toward a coherent personality. weight > 0 favours the high pole,
-       < 0 the low pole. Read from Trauma of the Rim if present, else from vanilla traits. -->
+  <!-- Positive weights favour the high pole. Negative weights favour the low pole. -->
   <personalityAffinities>
     <li><channel>Ambition</channel><weight>0.8</weight></li>
     <li><channel>Honesty</channel><weight>-0.5</weight></li>
   </personalityAffinities>
 
-  <!-- Optional: a small chance of a permanent scar when the defining failure hits. -->
   <failureScar>Purpose_Scar_Bitter</failureScar>
   <failureChance>0.10</failureChance>
 
-  <!-- Optional: gate the whole drive behind a DLC / mod. Omitted = always available. -->
   <!-- <requiredMod>Ludeon.RimWorld.Royalty</requiredMod> -->
 </PurposeOfTheRim.DriveDef>
 ```
 
 Optional fields:
 
-- `minorObjectives` — a list of `ObjectiveDef` for this drive's small goals. If omitted, the global pool of every `tier=Small` objective is used.
-- `behaviors` — active behaviours the drive enables: `PredatorMurder`, `HealerGrief`, `GloryRivalry`, `SocialWithdrawalCrowded`, `SocialWithdrawalIsolated`.
+- `mediumObjectives`: preferred medium goals. Purpose uses the global Medium pool when the list is empty.
+- `minorObjectives`: preferred small goals. Purpose uses the global Small pool when the list is empty.
+- `behaviors`: `PredatorMurder`, `HealerGrief`, `GloryRivalry`, `SocialWithdrawalCrowded`, or `SocialWithdrawalIsolated`.
 
 `personalityAffinities` channels: `Empathy`, `Temperament`, `Resilience`, `Sociability`, `Optimism`, `Ambition`, `Honesty`.
 
@@ -62,7 +60,7 @@ Optional fields:
 
 ## ObjectiveDef
 
-A life goal. `workerClass` decides when it is complete. Pick one of the built-in workers below; none of them need any setup beyond the fields they read.
+`workerClass` decides whether a goal is eligible, how it reports progress, and when it completes.
 
 ```xml
 <PurposeOfTheRim.ObjectiveDef>
@@ -73,11 +71,14 @@ A life goal. `workerClass` decides when it is complete. Pick one of the built-in
   <iconPath>YourMod/Goals/Smuggler</iconPath>
   <workerClass>PurposeOfTheRim.ObjectiveWorker_Wealth</workerClass>
   <targetCount>150000</targetCount>
-  <revealAfterTicks>60000</revealAfterTicks>   <!-- > 0 = hidden, revealed by letter -->
-  <signatureTrait>Purpose_Magnate</signatureTrait>  <!-- granted on completion (arcs) -->
+  <completionHint>Reach 150,000 colony wealth.</completionHint>
+  <revealAfterTicks>60000</revealAfterTicks>   <!-- hidden until this delay passes -->
+  <signatureTrait>Purpose_Magnate</signatureTrait>
   <completionThought>Purpose_DreamFulfilled</completionThought>
 </PurposeOfTheRim.ObjectiveDef>
 ```
+
+Purpose keeps one Arc, one Medium, and two Small goals active. Medium and Small slots refill 60,000 ticks after completion. Arcs do not repeat. `completionHint` overrides the worker's generated instruction and should describe an action the player can recognize in game.
 
 ### Built-in objective workers
 
@@ -87,17 +88,56 @@ A life goal. `workerClass` decides when it is complete. Pick one of the built-in
 | `ObjectiveWorker_KillCount` | total kills reach the target | `targetCount` |
 | `ObjectiveWorker_Record` | any `RecordDef` reaches the target | `record` (RecordDef defName), `targetCount` |
 | `ObjectiveWorker_BondCount` | N colonists like the pawn enough | `targetCount`, `opinionThreshold` |
-| `ObjectiveWorker_LovePartner` | the pawn has a spouse, lover or fiance | — |
-| `ObjectiveWorker_RaiseChild` | a child of theirs reaches adulthood | — |
+| `ObjectiveWorker_LovePartner` | the pawn has a living spouse, lover or fiance | none |
+| `ObjectiveWorker_RaiseChild` | a living child reaches the game's Adult developmental stage | none |
 | `ObjectiveWorker_ChildrenCount` | N living children (Biotech) | `targetCount` |
 | `ObjectiveWorker_AnimalBond` | N bonded animals | `targetCount` |
-| `ObjectiveWorker_OwnBedroom` | owns a private bedroom | — |
+| `ObjectiveWorker_OwnBedroom` | owns a private bedroom | none |
 | `ObjectiveWorker_HasTitle` | royal title seniority reaches the target (Royalty) | `targetCount` |
-| `ObjectiveWorker_HasRole` | holds an ideoligion role (Ideology) | — |
+| `ObjectiveWorker_HasRole` | holds an ideoligion role (Ideology) | none |
 | `ObjectiveWorker_MechCount` | controls N mechs (Biotech) | `targetCount` |
 | `ObjectiveWorker_BionicCount` | N installed bionic/archotech parts | `targetCount` |
 | `ObjectiveWorker_Wealth` | colony wealth reaches the target | `targetCount` |
 | `ObjectiveWorker_AgeReached` | biological age reaches the target | `targetCount` |
+| `ObjectiveWorker_PsylinkLevel` | psylink level reaches the target (Royalty) | `targetCount` |
+| `ObjectiveWorker_IdeoLeader` | holds the leader role of their ideoligion (Ideology) | none |
+| `ObjectiveWorker_Certainty` | ideoligion certainty reaches the target percent (Ideology) | `targetCount` (0 to 100) |
+| `ObjectiveWorker_XenogeneCount` | carries N implanted xenogenes (Biotech) | `targetCount` |
+| `ObjectiveWorker_Mechlink` | is a mechanitor (Biotech) | none |
+| `ObjectiveWorker_TimeDriving` | sampled in-game hours spent crewing a movement seat of any Vehicle Framework vehicle; `targetCount` 1 = has driven at least once | `targetCount` |
+| `ObjectiveWorker_PsycastLevel` | Vanilla Psycasts Expanded psycaster level reaches the target | `targetCount` |
+| `ObjectiveWorker_TimeInJob` | sampled in-game hours spent in a `JobDef`; a comma-separated list uses the first existing JobDef | `job` (JobDef defName(s)), `targetCount` |
+| `ObjectiveWorker_WornApparelType` | wears an apparel of the given class (full type name, silent-fail), e.g. `VFEPirates.Apparel_Warcasket` | `apparelClass` |
+| `ObjectiveWorker_Expertise` | holds N Vanilla Skills Expanded expertises (reflection, no-op without VSE) | `targetCount` |
+| `ObjectiveWorker_HasHediff` | carries a matching implant, condition, or mutation | `hediff` (HediffDef defName) |
+| `ObjectiveWorker_HasThought` | has a matching memory or active situational thought | `thought` (ThoughtDef defName) |
+| `ObjectiveWorker_Cannibal` | kills the target number of humanlikes, then eats human meat | `targetCount` |
+
+Memories expire after a few days, so `ObjectiveWorker_HasThought` belongs on **Small** objectives only: a hidden Arc could miss its thought during the reveal window.
+
+### Eligibility filters
+
+Both `DriveDef` and `ObjectiveDef` accept eligibility fields. Purpose checks them before assignment and when migrating older saves.
+
+```xml
+<minAge>16</minAge>                                <!-- minimum biological age -->
+<requiredWorkTags>Violent</requiredWorkTags>       <!-- skip if any listed WorkTag is disabled -->
+<excludeTraits><li>Kind</li></excludeTraits>       <!-- skip if the pawn has any of these traits -->
+```
+
+`excludeTraits` is a hard cross-reference: only list traits from the base game or from mods your addon already depends on.
+
+`ObjectiveWorker_TimeDriving`, `ObjectiveWorker_PsycastLevel`, `ObjectiveWorker_Expertise`, and `ObjectiveWorker_WornApparelType` resolve mod APIs through reflection. Pair them with the matching `requiredMod`: `SmashPhil.VehicleFramework`, `VanillaExpanded.VPsycastsE`, `vanillaexpanded.skills`, or `OskarPotocki.VFE.Pirates`. Workers reject the goal when their runtime signal cannot be resolved.
+
+`requiredMod` supports OR groups separated by commas and AND terms separated by `&amp;` in XML.
+
+```xml
+<!-- Odyssey OR Vanilla Fishing Expanded -->
+<requiredMod>Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF</requiredMod>
+
+<!-- Odyssey AND Royalty -->
+<requiredMod>Ludeon.RimWorld.Odyssey&amp;Ludeon.RimWorld.Royalty</requiredMod>
+```
 
 Use metrics the game actually records. Avoid anything that depends on tracking which pawn did what to whom: it is fragile and tends to cause problems.
 
@@ -122,10 +162,16 @@ The fear. Triggered by a real event through its worker; when it fires, the pawn 
 
 | workerClass | Fires when |
 |---|---|
-| `NightmareWorker_LovedOneDied` | a bonded pawn dies |
+| `NightmareWorker_Bleeding` | total bleed rate reaches 20% per day |
 | `NightmareWorker_Downed` | the pawn is downed |
 | `NightmareWorker_Burning` | the pawn catches fire |
+| `NightmareWorker_ChildDied` | one of the pawn's children dies |
+| `NightmareWorker_Hypothermia` | the pawn has hypothermia |
+| `NightmareWorker_LovedOneDied` | a loved one or close relative dies |
 | `NightmareWorker_MentalBreak` | the pawn enters a mental state |
+| `NightmareWorker_PartnerDied` | a spouse, lover, or fiance dies |
+| `NightmareWorker_SeverePain` | pain reaches 60% |
+| `NightmareWorker_Starving` | food falls to 10% or lower |
 
 ---
 
@@ -145,4 +191,8 @@ Vanilla types injected by your patch (`ThoughtDef`, `TraitDef`) use their plain 
 
 ## Writing your own worker
 
-If none of the built-in workers fit, subclass `ObjectiveWorker` (override `IsComplete`, optionally `Progress` and `ProgressLabel`) or `NightmareWorker` (override `IsTriggered`) in your own assembly and point `workerClass` at it.
+If the built-in workers do not fit, subclass `ObjectiveWorker` or `NightmareWorker` in your own assembly and point `workerClass` at it.
+
+An objective worker must implement `IsComplete`. Override `CanAssign` when the goal depends on a pawn capability, DLC Def, or reflected API. Use `InitializeState` for a starting record value and `SampleTick` for short-lived signals. `CanSampleUnspawned` should remain false unless the worker supports contained pawns such as Vehicle Framework occupants. Implement `RequirementLabel`, `Progress`, and `ProgressLabel` when the base fields cannot explain the condition.
+
+Purpose calls workers once per in-game hour. Keep checks local to the pawn and use game state that survives save and load.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_DreamFulfilled.stages.0.label>Lebenstraum erfüllt</Purpose_DreamFulfilled.stages.0.label>
+  <Purpose_DreamFulfilled.stages.0.description>Ich habe es geschafft. Das, wonach ich mich immer gesehnt habe. Das kann mir niemand mehr nehmen.</Purpose_DreamFulfilled.stages.0.description>
+
+  <Purpose_GoalReached.stages.0.label>Ziel erreicht</Purpose_GoalReached.stages.0.label>
+  <Purpose_GoalReached.stages.0.description>Ich hatte mir etwas vorgenommen, und ich habe es geschafft.</Purpose_GoalReached.stages.0.description>
+
+  <Purpose_NightmareStruck.stages.0.label>meine schlimmste Angst, wahr geworden</Purpose_NightmareStruck.stages.0.label>
+  <Purpose_NightmareStruck.stages.0.description>Das Eine, das ich am meisten gefürchtet habe, ist gerade geschehen. Ich komme nicht darüber hinweg.</Purpose_NightmareStruck.stages.0.description>
+
+  <Purpose_Envy.stages.0.label>stellt mich in den Schatten</Purpose_Envy.stages.0.label>
+  <Purpose_Envy.stages.0.description>Er steht dort, wo ich stehen sollte. Das nagt an mir.</Purpose_Envy.stages.0.description>
+
+  <Purpose_HealerGrief.stages.0.label>jemanden verloren, den ich zu retten versuchte</Purpose_HealerGrief.stages.0.label>
+  <Purpose_HealerGrief.stages.0.description>Er starb trotz allem, was ich tat. Es lag an mir, ihn am Leben zu halten.</Purpose_HealerGrief.stages.0.description>
+
+  <Purpose_Withdrawn.stages.0.label>nicht mein Platz</Purpose_Withdrawn.stages.0.label>
+  <Purpose_Withdrawn.stages.0.description>Das ist nicht das Leben, für das ich gemacht bin. Es zehrt an mir.</Purpose_Withdrawn.stages.0.description>
+
+</LanguageData>

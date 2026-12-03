@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_DreamFulfilled.stages.0.label>生涯の夢がかなった</Purpose_DreamFulfilled.stages.0.label>
+  <Purpose_DreamFulfilled.stages.0.description>やり遂げた。ずっと望んでいたことを。もう誰にも奪えない。</Purpose_DreamFulfilled.stages.0.description>
+
+  <Purpose_GoalReached.stages.0.label>目標を達成した</Purpose_GoalReached.stages.0.label>
+  <Purpose_GoalReached.stages.0.description>やろうと決めたことを、やり遂げた。</Purpose_GoalReached.stages.0.description>
+
+  <Purpose_NightmareStruck.stages.0.label>最悪の恐怖が現実に</Purpose_NightmareStruck.stages.0.label>
+  <Purpose_NightmareStruck.stages.0.description>いちばん恐れていたことが、たった今起きた。どうしても振り払えない。</Purpose_NightmareStruck.stages.0.description>
+
+  <Purpose_Envy.stages.0.label>私を霞ませる</Purpose_Envy.stages.0.label>
+  <Purpose_Envy.stages.0.description>本来は私が立つべき場所に、あいつがいる。それが胸を蝕む。</Purpose_Envy.stages.0.description>
+
+  <Purpose_HealerGrief.stages.0.label>救おうとした者を失った</Purpose_HealerGrief.stages.0.label>
+  <Purpose_HealerGrief.stages.0.description>できる限りを尽くしたのに、死なせてしまった。生かすのは私の役目だった。</Purpose_HealerGrief.stages.0.description>
+
+  <Purpose_Withdrawn.stages.0.label>ここは私の居場所じゃない</Purpose_Withdrawn.stages.0.label>
+  <Purpose_Withdrawn.stages.0.description>これは私のための暮らしじゃない。じわじわとすり減っていく。</Purpose_Withdrawn.stages.0.description>
+
+</LanguageData>

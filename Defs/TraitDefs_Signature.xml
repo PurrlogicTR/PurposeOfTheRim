@@ -341,4 +341,221 @@
     </degreeDatas>
   </TraitDef>
 
+  <!-- ===== Vague 4 : DLC profonds + records vanilla + mods communs ===== -->
+
+  <TraitDef>
+    <defName>Purpose_Sig_Ascendant</defName>
+    <degreeDatas>
+      <li>
+        <label>ascendant</label>
+        <description>They walked the psychic paths to their end. The veil never quite closed behind them.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PsychicSensitivity>0.10</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Highborn</defName>
+    <degreeDatas>
+      <li>
+        <label>highborn</label>
+        <description>They clawed their way to the highest courts, and the bearing never leaves them.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.12</SocialImpact>
+          <NegotiationAbility>0.10</NegotiationAbility>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Prophet</defName>
+    <degreeDatas>
+      <li>
+        <label>prophet</label>
+        <description>They became the voice their faith listens to. When they speak, others fall quiet.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <SocialImpact>0.15</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Genewoven</defName>
+    <degreeDatas>
+      <li>
+        <label>genewoven</label>
+        <description>Their body is their own work now, stitched strand by strand into something chosen.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <ImmunityGainSpeed>0.10</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Suppressor</defName>
+    <degreeDatas>
+      <li>
+        <label>suppressor</label>
+        <description>They have wrestled horrors into chains and lived. Little of this world frightens them now.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <MeleeHitChance>2</MeleeHitChance>
+          <PainShockThreshold>0.05</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Erudite</defName>
+    <degreeDatas>
+      <li>
+        <label>erudite</label>
+        <description>They pulled answers out of the dark until the world made sense. Learning is reflex now.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <ResearchSpeed>0.15</ResearchSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Shepherd</defName>
+    <degreeDatas>
+      <li>
+        <label>shepherd</label>
+        <description>They turned enemies into family, one patient word at a time. People open up to them.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <NegotiationAbility>0.15</NegotiationAbility>
+          <SocialImpact>0.08</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Deepborn</defName>
+    <degreeDatas>
+      <li>
+        <label>deepborn</label>
+        <description>They carved their dream out of living rock. Stone gives way to them like an old friend.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <MiningSpeed>0.15</MiningSpeed>
+          <MiningYield>0.04</MiningYield>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Deadeye</defName>
+    <degreeDatas>
+      <li>
+        <label>deadeye</label>
+        <description>A hundred perfect shots taught their hands a stillness most people never know.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Roadlord</defName>
+    <degreeDatas>
+      <li>
+        <label>roadlord</label>
+        <description>They lived their dream at full throttle. Standing still is the only thing that tires them.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <MoveSpeed>0.10</MoveSpeed>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Tidebound</defName>
+    <degreeDatas>
+      <li>
+        <label>tidebound</label>
+        <description>A lifetime by the water taught them a patience that never runs out.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <FishingSpeed MayRequire="Ludeon.RimWorld.Odyssey">0.15</FishingSpeed>
+          <FishingYield MayRequire="Ludeon.RimWorld.Odyssey">0.05</FishingYield>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Helmbound</defName>
+    <degreeDatas>
+      <li>
+        <label>helmbound</label>
+        <description>The ship answers them like a second body now. They never look at the ground the same way.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PilotingAbility MayRequire="Ludeon.RimWorld.Odyssey">0.10</PilotingAbility>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Specialist</defName>
+    <degreeDatas>
+      <li>
+        <label>true specialist</label>
+        <description>They narrowed their whole life down to one craft, and it made them formidable.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <WorkSpeedGlobal>0.04</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Ironclad</defName>
+    <degreeDatas>
+      <li>
+        <label>ironclad</label>
+        <description>They sealed themselves into walking steel and never looked back. The weight feels like home.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <CarryingCapacity>20</CarryingCapacity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>Purpose_Sig_Archon</defName>
+    <degreeDatas>
+      <li>
+        <label>archon</label>
+        <description>They climbed the psychic paths higher than most minds can bear, and came back changed.</description>
+        <commonality>0</commonality>
+        <statOffsets>
+          <PsychicSensitivity>0.12</PsychicSensitivity>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
 </Defs>

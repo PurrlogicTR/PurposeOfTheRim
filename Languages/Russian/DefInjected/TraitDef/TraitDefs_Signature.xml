@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Lifebinder.degreeDatas.0.label>хранитель жизни</Purpose_Lifebinder.degreeDatas.0.label>
+  <Purpose_Lifebinder.degreeDatas.0.description>Он бился за то, чтобы сохранить всем жизнь, и победил. Врачевание стало для него второй натурой.</Purpose_Lifebinder.degreeDatas.0.description>
+
+  <Purpose_Bloodsworn.degreeDatas.0.label>кровью клявшийся</Purpose_Bloodsworn.degreeDatas.0.label>
+  <Purpose_Bloodsworn.degreeDatas.0.description>Он стал воином, которым ему было суждено стать. Боль его почти не замедляет.</Purpose_Bloodsworn.degreeDatas.0.description>
+
+  <Purpose_BelovedSoul.degreeDatas.0.label>любимая душа</Purpose_BelovedSoul.degreeDatas.0.label>
+  <Purpose_BelovedSoul.degreeDatas.0.description>Он завоевал глубокое доверие окружающих и несёт его с тихой гордостью.</Purpose_BelovedSoul.degreeDatas.0.description>
+
+  <Purpose_SelfMade.degreeDatas.0.label>всего добившийся сам</Purpose_SelfMade.degreeDatas.0.label>
+  <Purpose_SelfMade.degreeDatas.0.description>Он достиг мастерства в одиночку, своим путём. Это видно во всём, что он делает.</Purpose_SelfMade.degreeDatas.0.description>
+
+  <Purpose_Renowned.degreeDatas.0.label>прославленный</Purpose_Renowned.degreeDatas.0.label>
+  <Purpose_Renowned.degreeDatas.0.description>Его знают и уважают повсюду. Когда он говорит, к нему прислушиваются.</Purpose_Renowned.degreeDatas.0.description>
+
+  <Purpose_Virtuoso.degreeDatas.0.label>виртуоз</Purpose_Virtuoso.degreeDatas.0.label>
+  <Purpose_Virtuoso.degreeDatas.0.description>Он достиг истинного мастерства и работает с лёгкостью того, кому больше нечего доказывать.</Purpose_Virtuoso.degreeDatas.0.description>
+
+  <Purpose_Butcher.degreeDatas.0.label>мясник</Purpose_Butcher.degreeDatas.0.label>
+  <Purpose_Butcher.degreeDatas.0.description>Он убил столько людей, что страх его больше не берёт. Боль он почти не чувствует.</Purpose_Butcher.degreeDatas.0.description>
+
+  <Purpose_Chosen.degreeDatas.0.label>избранный</Purpose_Chosen.degreeDatas.0.label>
+  <Purpose_Chosen.degreeDatas.0.description>Он несёт бремя священного призвания. Другие умолкают и слушают, когда он говорит.</Purpose_Chosen.degreeDatas.0.description>
+
+  <Purpose_Magnate.degreeDatas.0.label>магнат</Purpose_Magnate.degreeDatas.0.label>
+  <Purpose_Magnate.degreeDatas.0.description>Он сколотил состояние из ничего и не утратил чутья на выгодную сделку.</Purpose_Magnate.degreeDatas.0.description>
+
+  <Purpose_Unbreakable.degreeDatas.0.label>несокрушимый</Purpose_Unbreakable.degreeDatas.0.label>
+  <Purpose_Unbreakable.degreeDatas.0.description>Он пережил всё, что пыталось его убить, и просто отказывается пасть.</Purpose_Unbreakable.degreeDatas.0.description>
+
+  <Purpose_Progenitor.degreeDatas.0.label>родоначальник</Purpose_Progenitor.degreeDatas.0.label>
+  <Purpose_Progenitor.degreeDatas.0.description>Он вырастил род, который его переживёт. Опора для тех, кого он ведёт.</Purpose_Progenitor.degreeDatas.0.description>
+
+  <Purpose_Beastlord.degreeDatas.0.label>повелитель зверей</Purpose_Beastlord.degreeDatas.0.label>
+  <Purpose_Beastlord.degreeDatas.0.description>Он движется среди зверей как один из них — спокойно и без страха.</Purpose_Beastlord.degreeDatas.0.description>
+
+  <Purpose_Mechlord.degreeDatas.0.label>повелитель мехов</Purpose_Mechlord.degreeDatas.0.label>
+  <Purpose_Mechlord.degreeDatas.0.description>Сталь повинуется ему без единого слова. Он повелевает машинами, как продолжением собственной воли.</Purpose_Mechlord.degreeDatas.0.description>
+
+  <Purpose_Ascended.degreeDatas.0.label>вознёсшийся</Purpose_Ascended.degreeDatas.0.label>
+  <Purpose_Ascended.degreeDatas.0.description>Он сбросил свою хрупкость кусок за куском. Теперь он больше, чем плоть.</Purpose_Ascended.degreeDatas.0.description>
+
+  <Purpose_Touched.degreeDatas.0.label>отмеченный</Purpose_Touched.degreeDatas.0.label>
+  <Purpose_Touched.degreeDatas.0.description>Он побывал там, куда здравомыслящим хода нет, и вернулся странным и непостижимо притягательным.</Purpose_Touched.degreeDatas.0.description>
+
+  <Purpose_Voidslayer.degreeDatas.0.label>убийца пустоты</Purpose_Voidslayer.degreeDatas.0.label>
+  <Purpose_Voidslayer.degreeDatas.0.description>Он встретил тварей из тьмы и выпотрошил их. Мало что ещё способно его напугать.</Purpose_Voidslayer.degreeDatas.0.description>
+
+  <Purpose_Sig_Devourer.degreeDatas.0.label>пожиратель</Purpose_Sig_Devourer.degreeDatas.0.label>
+  <Purpose_Sig_Devourer.degreeDatas.0.description>Он ел себе подобных, не чувствуя стыда. Его больше ничем не вывернет.</Purpose_Sig_Devourer.degreeDatas.0.description>
+
+  <Purpose_Sig_Tracker.degreeDatas.0.label>мастер-охотник</Purpose_Sig_Tracker.degreeDatas.0.label>
+  <Purpose_Sig_Tracker.degreeDatas.0.description>Он читает дикую природу как раскрытую книгу и никогда не возвращается с пустыми руками.</Purpose_Sig_Tracker.degreeDatas.0.description>
+
+  <Purpose_Sig_Architect.degreeDatas.0.label>мастер-строитель</Purpose_Sig_Architect.degreeDatas.0.label>
+  <Purpose_Sig_Architect.degreeDatas.0.description>Он возвёл то, что простоит поколения, и строит со спокойной уверенностью.</Purpose_Sig_Architect.degreeDatas.0.description>
+
+  <Purpose_Sig_Auteur.degreeDatas.0.label>автор</Purpose_Sig_Auteur.degreeDatas.0.label>
+  <Purpose_Sig_Auteur.degreeDatas.0.description>Он создал нечто столь прекрасное, что его запомнили, и не утратил мастерства.</Purpose_Sig_Auteur.degreeDatas.0.description>
+
+  <Purpose_Sig_Nourisher.degreeDatas.0.label>кормилец</Purpose_Sig_Nourisher.degreeDatas.0.label>
+  <Purpose_Sig_Nourisher.degreeDatas.0.description>Он кормил целую колонию сквозь тяжёлые времена и ведёт кухню со спокойной сноровкой.</Purpose_Sig_Nourisher.degreeDatas.0.description>
+
+  <Purpose_Sig_Enduring.degreeDatas.0.label>стойкий</Purpose_Sig_Enduring.degreeDatas.0.label>
+  <Purpose_Sig_Enduring.degreeDatas.0.description>Он прошёл через боль, что сломила бы других, и научился нести её.</Purpose_Sig_Enduring.degreeDatas.0.description>
+
+  <Purpose_Sig_Greenhand.degreeDatas.0.label>лёгкая рука</Purpose_Sig_Greenhand.degreeDatas.0.label>
+  <Purpose_Sig_Greenhand.degreeDatas.0.description>Под его присмотром растёт то, что не растёт ни у кого другого.</Purpose_Sig_Greenhand.degreeDatas.0.description>
+
+</LanguageData>

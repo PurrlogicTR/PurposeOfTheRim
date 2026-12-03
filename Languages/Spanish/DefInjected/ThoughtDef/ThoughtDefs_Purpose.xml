@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_DreamFulfilled.stages.0.label>sueño de toda la vida cumplido</Purpose_DreamFulfilled.stages.0.label>
+  <Purpose_DreamFulfilled.stages.0.description>Lo he conseguido. Lo que siempre anhelé. Nadie podrá quitármelo.</Purpose_DreamFulfilled.stages.0.description>
+
+  <Purpose_GoalReached.stages.0.label>objetivo alcanzado</Purpose_GoalReached.stages.0.label>
+  <Purpose_GoalReached.stages.0.description>Me propuse algo, y lo logré.</Purpose_GoalReached.stages.0.description>
+
+  <Purpose_NightmareStruck.stages.0.label>mi peor miedo, hecho realidad</Purpose_NightmareStruck.stages.0.label>
+  <Purpose_NightmareStruck.stages.0.description>Lo que más temía acaba de ocurrir. No consigo quitármelo de la cabeza.</Purpose_NightmareStruck.stages.0.description>
+
+  <Purpose_Envy.stages.0.label>me eclipsa</Purpose_Envy.stages.0.label>
+  <Purpose_Envy.stages.0.description>Está donde yo debería estar. Me corroe por dentro.</Purpose_Envy.stages.0.description>
+
+  <Purpose_HealerGrief.stages.0.label>perdí a alguien que intentaba salvar</Purpose_HealerGrief.stages.0.label>
+  <Purpose_HealerGrief.stages.0.description>Murió a pesar de todo lo que hice. Era responsabilidad mía mantenerlo con vida.</Purpose_HealerGrief.stages.0.description>
+
+  <Purpose_Withdrawn.stages.0.label>este no es mi lugar</Purpose_Withdrawn.stages.0.label>
+  <Purpose_Withdrawn.stages.0.description>No es la vida para la que estoy hecho. Me está desgastando.</Purpose_Withdrawn.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_Scar_Feverish.degreeDatas.0.label>躁热</Purpose_Scar_Feverish.degreeDatas.0.label>
+  <Purpose_Scar_Feverish.degreeDatas.0.description>有件他无力阻止的事，把他压垮了一点。从那以后，他的双手再没稳过。</Purpose_Scar_Feverish.degreeDatas.0.description>
+
+  <Purpose_Scar_Shaken.degreeDatas.0.label>动摇</Purpose_Scar_Shaken.degreeDatas.0.label>
+  <Purpose_Scar_Shaken.degreeDatas.0.description>他直面了自己最畏惧之事，归来时已不再完整。</Purpose_Scar_Shaken.degreeDatas.0.description>
+
+  <Purpose_Scar_Bitter.degreeDatas.0.label>心怀怨怼</Purpose_Scar_Bitter.degreeDatas.0.label>
+  <Purpose_Scar_Bitter.degreeDatas.0.description>他始终没得到自己渴求的认可，这让他变得刻薄。</Purpose_Scar_Bitter.degreeDatas.0.description>
+
+  <Purpose_Scar_Heartbroken.degreeDatas.0.label>心碎</Purpose_Scar_Heartbroken.degreeDatas.0.label>
+  <Purpose_Scar_Heartbroken.degreeDatas.0.description>他失去了自己最珍爱之物，心里有一处便悄然合上了。</Purpose_Scar_Heartbroken.degreeDatas.0.description>
+
+  <Purpose_Scar_Hollow.degreeDatas.0.label>空洞</Purpose_Scar_Hollow.degreeDatas.0.label>
+  <Purpose_Scar_Hollow.degreeDatas.0.description>他伸手去够彼岸之物，归来时已被掏空。</Purpose_Scar_Hollow.degreeDatas.0.description>
+
+</LanguageData>

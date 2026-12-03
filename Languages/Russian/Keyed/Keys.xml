@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>Устремление</Purpose_TabPurpose>
+
+  <!-- Rarity -->
+  <Purpose_Rarity_Common>обычное</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>необычное</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>редкое</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>легендарное</Purpose_Rarity_Legendary>
+
+  <!-- Letters -->
+  <Purpose_Letter_RevealLabel>Скрытая мечта</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN} раскрывает скрытую мечту: {GOAL}.</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>Мечта сбылась</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN} осуществил мечту всей жизни: {GOAL}. Это останется с ним навсегда.</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>Цель достигнута</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN} достиг личной цели: {GOAL}.</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>Кошмар</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN} только что пережил свой самый глубокий страх: {FEAR}.</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>Что-то надломилось</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN} вышел из этого изменившимся, и не к лучшему: {SCAR}.</Purpose_Letter_ScarText>
+
+  <!-- ITab -->
+  <Purpose_NoInnerLife>Внутренняя жизнь пока не записана.</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>Вы не знаете внутренней жизни этого человека.</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>Возьмите его в плен или переманите в свою колонию, чтобы узнать его стремление, мечты и страхи.</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>Жизненные цели:</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>Скрытая мечта, пока неизвестная.</Purpose_HiddenDream>
+  <Purpose_Fulfilled>исполнено</Purpose_Fulfilled>
+  <Purpose_NoGoals>Нет.</Purpose_NoGoals>
+  <Purpose_FearHeader>Самый глубокий страх:</Purpose_FearHeader>
+  <Purpose_HiddenFear>Скрытый страх, пока неизвестный.</Purpose_HiddenFear>
+
+  <!-- Settings -->
+  <Purpose_Settings_BehaviorsHeader>Поведение персонажей (персонаж действует согласно своей натуре):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>Хищник может попытаться совершить убийство (глубокая ненависть + низкое настроение)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>Целитель скорбит по умершему колонисту</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>Жаждущий славы завидует тому, кто его превосходит</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>Замыкание при социальном несоответствии (одиночка в толпе / привязанный в изоляции)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Связь с Trauma of the Rim, если установлен</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>Кошмары питают стресс Trauma, исполнение жизненной цели даёт устойчивость к травме, а стремления опираются на личность из Trauma. Не действует, если Trauma не установлен.</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Notifications -->
+  <Purpose_Settings_NotifHeader>Уведомления:</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>Анимированные баннеры для важных моментов</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>Раскрытия, сбывшиеся мечты и кошмары показываются выезжающим баннером вверху экрана вместо обычного письма.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>Всё равно сохранять письмо (вести историю)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>Событие тихо заносится в историю сообщений, чтобы позже к нему вернуться, не вызывая второе письмо.</Purpose_Settings_KeepArchivedTip>
+
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>Активные цели:</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>Выполненные цели:</Purpose_CompletedHistory>
+  <Purpose_Condition>Как выполнить:</Purpose_Condition>
+  <Purpose_Tier_Arc>Мечта всей жизни</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>Важный этап</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>Личная цель</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>Достигнуть биологического возраста {TARGET}.</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>Создать {TARGET} связей с животными.</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>Надеть требуемую одежду.</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>Иметь назначенную спальню.</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>Иметь {TARGET} искусственных частей тела.</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>Достигнуть {TARGET}% уверенности.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>Иметь {TARGET} детей.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>Провести {TARGET} часов за рулём.</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>Получить {TARGET} специализаций.</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>Иметь {TARGET} людей с мнением {OPINION} или выше.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>Получить {HEDIFF}.</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>Стать лидером идеологии колонии.</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>Провести {TARGET} часов за работой {JOB}.</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>Достигнуть {TARGET} убийств.</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>Совершить ещё {TARGET} убийств.</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>Иметь возлюбленного, жениха или супруга.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>Установить мехлинк.</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>Контролировать {TARGET} механоидов.</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>Достигнуть уровня пси-способностей {TARGET}.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>Достигнуть уровня пси-связи {TARGET}.</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>Вырастить одного из своих детей до совершеннолетия.</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>Увеличить показатель «{RECORD}» на {TARGET}.</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>Достигнуть {TARGET} в показателе «{RECORD}».</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>Занять роль специалиста в идеологии колонии.</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>Достигнуть уровня {TARGET} в навыке {SKILL}.</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>Пережить событие «{THOUGHT}».</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>Достигнуть ранга королевской благосклонности {TARGET}.</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>Повысить богатство колонии до {TARGET}.</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>Иметь {TARGET} ксеногенов.</Purpose_Requirement_Xenogenes>
+
+</LanguageData>

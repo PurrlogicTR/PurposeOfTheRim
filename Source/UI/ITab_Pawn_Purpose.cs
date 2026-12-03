@@ -26,6 +26,10 @@ namespace PurposeOfTheRim
         private const float Gap = 6f;
         private const float DriveIcon = 50f;
         private const float RowIcon = 34f;
+        private const float ConditionHeaderHeight = 18f;
+        private const float ConditionGap = 2f;
+        private const float ProgressGap = 8f;
+        private const float ProgressBarHeight = 18f;
 
         public ITab_Pawn_Purpose()
         {
@@ -73,20 +77,38 @@ namespace PurposeOfTheRim
             var objHeights = new List<float>();
             var objProg = new List<float>();
             var objLabel = new List<string>();
+            var objRequirement = new List<string>();
+            var activeObjectives = new List<int>();
+            var completedObjectives = new List<int>();
             foreach (var os in pp.objectives)
             {
-                if (os?.def == null) { objHeights.Add(0f); objProg.Add(-1f); objLabel.Add(null); continue; }
+                if (os?.def == null)
+                {
+                    objHeights.Add(0f);
+                    objProg.Add(-1f);
+                    objLabel.Add(null);
+                    objRequirement.Add(null);
+                    continue;
+                }
                 float prog = (os.revealed && !os.completed) ? (os.def.Worker?.Progress(pawn, os) ?? -1f) : -1f;
                 string pl = (os.revealed && !os.completed) ? os.def.Worker?.ProgressLabel(pawn, os) : null;
+                string requirement = os.revealed ? os.def.Worker?.RequirementLabel(pawn, os) : null;
                 objProg.Add(prog);
                 objLabel.Add(pl);
-                objHeights.Add(ObjectiveCardHeight(os, width, prog, pl));
+                objRequirement.Add(requirement);
+                objHeights.Add(ObjectiveCardHeight(os, width, prog, pl, requirement));
+                if (os.completed) completedObjectives.Add(objHeights.Count - 1);
+                else activeObjectives.Add(objHeights.Count - 1);
             }
             float nmH = pp.nightmare?.def != null ? NightmareCardHeight(pp.nightmare, width) : 0f;
 
             float total = driveH + 10f + 20f;
-            for (int i = 0; i < objHeights.Count; i++)
-                if (pp.objectives[i]?.def != null) total += objHeights[i] + Gap;
+            foreach (int i in activeObjectives) total += objHeights[i] + Gap;
+            if (completedObjectives.Count > 0)
+            {
+                total += 24f;
+                foreach (int i in completedObjectives) total += objHeights[i] + Gap;
+            }
             if (nmH > 0f) total += nmH + Gap;
             total += 12f;
 
@@ -99,17 +121,34 @@ namespace PurposeOfTheRim
 
             Text.Font = GameFont.Tiny;
             GUI.color = Grey;
-            Widgets.Label(new Rect(2f, y, view.width, 18f), "Purpose_GoalsHeader".Translate());
+            Widgets.Label(new Rect(2f, y, view.width, 18f), "Purpose_ActiveGoals".Translate());
             GUI.color = Color.white;
             Text.Font = GameFont.Small;
             y += 20f;
 
-            for (int i = 0; i < pp.objectives.Count; i++)
+            foreach (int i in activeObjectives)
             {
                 var os = pp.objectives[i];
-                if (os?.def == null) continue;
-                DrawObjectiveCard(new Rect(0f, y, view.width, objHeights[i]), os, objProg[i], objLabel[i]);
+                DrawObjectiveCard(new Rect(0f, y, view.width, objHeights[i]), os,
+                    objProg[i], objLabel[i], objRequirement[i]);
                 y += objHeights[i] + Gap;
+            }
+
+            if (completedObjectives.Count > 0)
+            {
+                Text.Font = GameFont.Tiny;
+                GUI.color = Grey;
+                Widgets.Label(new Rect(2f, y + 4f, view.width, 18f), "Purpose_CompletedHistory".Translate());
+                GUI.color = Color.white;
+                Text.Font = GameFont.Small;
+                y += 24f;
+                foreach (int i in completedObjectives)
+                {
+                    var os = pp.objectives[i];
+                    DrawObjectiveCard(new Rect(0f, y, view.width, objHeights[i]), os,
+                        objProg[i], objLabel[i], objRequirement[i]);
+                    y += objHeights[i] + Gap;
+                }
             }
 
             if (nmH > 0f)
@@ -132,11 +171,14 @@ namespace PurposeOfTheRim
             return h;
         }
 
-        private static float RarityTagWidth(PurposeRarity rarity)
+        private static string TierLabel(ObjectiveTier tier)
+            => ("Purpose_Tier_" + tier).Translate();
+
+        private static float TierTagWidth(ObjectiveTier tier)
         {
             GameFont prev = Text.Font;
             Text.Font = GameFont.Tiny;
-            float w = Text.CalcSize(rarity.Label().CapitalizeFirst()).x + 4f;
+            float w = Text.CalcSize(TierLabel(tier)).x + 4f;
             Text.Font = prev;
             return w;
         }
@@ -150,24 +192,35 @@ namespace PurposeOfTheRim
             return Mathf.Max(content, DriveIcon + 2f * PadY + 8f);
         }
 
-        private float ObjectiveCardHeight(ObjectiveState os, float width, float prog, string pl)
+        private float ObjectiveCardHeight(ObjectiveState os, float width, float prog, string pl,
+            string requirement)
         {
             float tx = PadX + RowIcon + PadX;
             float tw = width - tx - 12f;
             if (!os.revealed)
                 return PadY + 22f + 2f + 16f + PadY;
 
-            float labelW = tw - RarityTagWidth(os.def.rarity) - 6f;
+            float labelW = tw - TierTagWidth(os.def.tier) - 6f;
             float labelH = TextH(os.def.LabelCap, labelW, GameFont.Small);
+            float requirementH = requirement.NullOrEmpty() ? 0f : TextH(requirement, tw, GameFont.Tiny);
 
             float belowH = 0f;
             if (os.completed) belowH = 20f;
-            else if (prog >= 0f) belowH = 14f;
-            else if (!pl.NullOrEmpty()) belowH = 16f;
+            else if (prog >= 0f) belowH = ProgressBarHeight;
+            else if (!pl.NullOrEmpty()) belowH = 18f;
 
-            float content = PadY + labelH + (belowH > 0f ? 4f + belowH : 0f) + PadY;
+            float content = ObjectiveContentHeight(labelH, requirementH, belowH);
             return Mathf.Max(content, RowIcon + 2f * PadY);
         }
+
+        private static float ObjectiveContentHeight(
+            float labelHeight, float requirementHeight, float belowHeight)
+            => PadY + labelHeight
+                + (requirementHeight > 0f
+                    ? 6f + ConditionHeaderHeight + ConditionGap + requirementHeight
+                    : 0f)
+                + (belowHeight > 0f ? ProgressGap + belowHeight : 0f)
+                + PadY;
 
         private float NightmareCardHeight(NightmareState nm, float width)
         {
@@ -216,7 +269,8 @@ namespace PurposeOfTheRim
             Text.Font = GameFont.Small;
         }
 
-        private void DrawObjectiveCard(Rect rect, ObjectiveState os, float prog, string pl)
+        private void DrawObjectiveCard(Rect rect, ObjectiveState os, float prog, string pl,
+            string requirement)
         {
             var def = os.def;
             Color accent = def.rarity.Color();
@@ -242,12 +296,11 @@ namespace PurposeOfTheRim
                 return;
             }
 
-            // Rarete en haut a droite.
-            string rar = def.rarity.Label().CapitalizeFirst();
-            float rw = RarityTagWidth(def.rarity);
+            string tier = TierLabel(def.tier);
+            float rw = TierTagWidth(def.tier);
             Text.Font = GameFont.Tiny;
             GUI.color = accent;
-            Widgets.Label(new Rect(rect.xMax - rw - 10f, rect.y + PadY, rw, 16f), rar);
+            Widgets.Label(new Rect(rect.xMax - rw - 10f, rect.y + PadY, rw, 16f), tier);
             GUI.color = Color.white;
             Text.Font = GameFont.Small;
 
@@ -255,7 +308,24 @@ namespace PurposeOfTheRim
             float labelH = Text.CalcHeight(def.LabelCap, labelW);
             Widgets.Label(new Rect(tx, rect.y + PadY, labelW, labelH), def.LabelCap);
 
-            float by = rect.y + PadY + labelH + 4f;
+            float by = rect.y + PadY + labelH;
+
+            if (!requirement.NullOrEmpty())
+            {
+                by += 6f;
+                GUI.color = Grey;
+                Text.Font = GameFont.Tiny;
+                Widgets.Label(new Rect(tx, by, tw, ConditionHeaderHeight), "Purpose_Condition".Translate());
+                by += ConditionHeaderHeight + ConditionGap;
+                float requirementH = Text.CalcHeight(requirement, tw);
+                GUI.color = Color.white;
+                Widgets.Label(new Rect(tx, by, tw, requirementH), requirement);
+                by += requirementH;
+                Text.Font = GameFont.Small;
+            }
+
+            if (os.completed || prog >= 0f || !pl.NullOrEmpty())
+                by += ProgressGap;
 
             if (os.completed)
             {
@@ -267,7 +337,7 @@ namespace PurposeOfTheRim
 
             if (prog >= 0f)
             {
-                Rect bar = new Rect(tx, by, tw - 4f, 12f);
+                Rect bar = new Rect(tx, by, tw - 4f, ProgressBarHeight);
                 Widgets.DrawBoxSolid(bar, new Color(0f, 0f, 0f, 0.35f));
                 Widgets.DrawBoxSolid(new Rect(bar.x, bar.y, bar.width * Mathf.Clamp01(prog), bar.height), accent);
                 if (!pl.NullOrEmpty())

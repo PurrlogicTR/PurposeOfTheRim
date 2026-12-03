@@ -14,6 +14,10 @@ namespace PurposeOfTheRim
 
         public override string ProgressLabel(Pawn pawn, ObjectiveState state) => $"{Count(pawn)} / {def.targetCount}";
 
+        public override string RequirementLabel(Pawn pawn, ObjectiveState state)
+            => "Purpose_Requirement_Friends".Translate(
+                def.targetCount.Named("TARGET"), def.opinionThreshold.Named("OPINION")).ToString();
+
         private int Count(Pawn pawn)
         {
             if (pawn?.relations == null) return 0;
@@ -24,7 +28,7 @@ namespace PurposeOfTheRim
             foreach (var other in PawnsFinder.AllMaps_FreeColonists)
             {
                 if (other == pawn) continue;
-                if (pawn.relations.OpinionOf(other) >= def.opinionThreshold) n++;
+                if (other.relations.OpinionOf(pawn) >= def.opinionThreshold) n++;
             }
             return n;
         }

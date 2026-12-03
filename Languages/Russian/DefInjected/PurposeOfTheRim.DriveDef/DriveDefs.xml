@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Drive_Healer.label>душа целителя</Drive_Healer.label>
+  <Drive_Healer.description>Живёт ради того, чтобы сохранять другим жизнь. Смерть на его попечении ранит до глубины души.</Drive_Healer.description>
+
+  <Drive_Predator.label>хищник</Drive_Predator.label>
+  <Drive_Predator.description>По-настоящему живёт лишь в бою. Жаждет убивать, страшится беспомощности.</Drive_Predator.description>
+
+  <Drive_Bond.label>открытое сердце</Drive_Bond.label>
+  <Drive_Bond.description>Расцветает лишь в глубоких связях. Чахнет в одиночестве.</Drive_Bond.description>
+
+  <Drive_Loner.label>одиночка</Drive_Loner.label>
+  <Drive_Loner.description>Хочет лишь одного: чтобы дали спокойно работать. Толпа его изматывает.</Drive_Loner.description>
+
+  <Drive_Glory.label>жаждущий славы</Drive_Glory.label>
+  <Drive_Glory.description>Жаждет положения и признания. Не выносит, когда его обходят.</Drive_Glory.description>
+
+  <Drive_Master.label>перфекционист</Drive_Master.label>
+  <Drive_Master.description>Одержим стремлением в совершенстве овладеть своим ремеслом.</Drive_Master.description>
+
+  <Drive_Killer.label>убийца</Drive_Killer.label>
+  <Drive_Killer.description>Лишь убийство даёт ему ощутить себя по-настоящему живым.</Drive_Killer.description>
+
+  <Drive_Zealot.label>фанатик</Drive_Zealot.label>
+  <Drive_Zealot.description>Горит желанием служить высшей истине и заставить других склониться перед ней.</Drive_Zealot.description>
+
+  <Drive_Hoarder.label>стяжатель</Drive_Hoarder.label>
+  <Drive_Hoarder.description>Всегда мало. Лишь богатство заглушает пустоту внутри.</Drive_Hoarder.description>
+
+  <Drive_Survivor.label>выживший</Drive_Survivor.label>
+  <Drive_Survivor.description>Переживёт всё и всех. Наотрез отказывается умирать.</Drive_Survivor.description>
+
+  <Drive_Parent.label>родитель</Drive_Parent.label>
+  <Drive_Parent.description>Живёт ради того, чтобы вырастить род, который переживёт его самого.</Drive_Parent.description>
+
+  <Drive_Beastmaster.label>укротитель зверей</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>Доверяет зверям больше, чем людям, и звери отвечают ему тем же.</Drive_Beastmaster.description>
+
+  <Drive_Mechlord.label>повелитель мехов</Drive_Mechlord.label>
+  <Drive_Mechlord.description>Мечтает о стальной армии, что подчинится любому его приказу.</Drive_Mechlord.description>
+
+  <Drive_Transcendent.label>возвысившийся</Drive_Transcendent.label>
+  <Drive_Transcendent.description>Презирает слабость плоти. Станет чем-то большим, чем человек.</Drive_Transcendent.description>
+
+  <Drive_Madman.label>безумец</Drive_Madman.label>
+  <Drive_Madman.description>Рассудок — это клетка. Он тихо мечтает вырваться из неё навсегда.</Drive_Madman.description>
+
+  <Drive_Voidhunter.label>охотник на пустоту</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>Смотрит во тьму и жаждет выпотрошить то, что смотрит на него в ответ.</Drive_Voidhunter.description>
+
+  <Drive_Cannibal.label>пожиратель</Drive_Cannibal.label>
+  <Drive_Cannibal.description>Находит смысл в том, чтобы поглощать других. Грань между голодом и охотой давно стёрлась.</Drive_Cannibal.description>
+
+  <Drive_Hunter.label>охотник</Drive_Hunter.label>
+  <Drive_Hunter.description>Живёт ради погони и чистого убийства. Дикие земли — его кладовая.</Drive_Hunter.description>
+
+  <Drive_Builder.label>строитель</Drive_Builder.label>
+  <Drive_Builder.description>Одержим желанием возвести из камня и стали то, что его переживёт.</Drive_Builder.description>
+
+  <Drive_Artist.label>творец</Drive_Artist.label>
+  <Drive_Artist.description>Горит желанием создать нечто столь прекрасное, что его запомнят.</Drive_Artist.description>
+
+  <Drive_Provider.label>кормилец</Drive_Provider.label>
+  <Drive_Provider.description>Обретает смысл в том, чтобы кормить других и хранить их целыми.</Drive_Provider.description>
+
+  <Drive_Ascetic.label>аскет</Drive_Ascetic.label>
+  <Drive_Ascetic.description>Верит, что страдание очищает. Ищет боль, от которой бегут другие.</Drive_Ascetic.description>
+
+  <Drive_Gardener.label>садовник</Drive_Gardener.label>
+  <Drive_Gardener.description>В мире с тем, что растёт, и не в своей тарелке среди людей.</Drive_Gardener.description>
+
+</LanguageData>

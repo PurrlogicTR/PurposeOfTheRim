@@ -70,4 +70,50 @@
   <Purpose_Sig_Greenhand.degreeDatas.0.label>main verte</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>Sous ses soins, des choses poussent qui ne poussent pour personne d'autre.</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
+  <!-- Vague 4 -->
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>ascendant</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>Il a suivi les voies psychiques jusqu'à leur terme. Le voile ne s'est jamais tout à fait refermé derrière lui.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+
+  <Purpose_Sig_Highborn.degreeDatas.0.label>haute naissance</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>Il s'est hissé jusqu'aux plus hautes cours, et le port de tête ne l'a jamais quitté.</Purpose_Sig_Highborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Prophet.degreeDatas.0.label>prophète</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>Il est devenu la voix que sa foi écoute. Quand il parle, les autres se taisent.</Purpose_Sig_Prophet.degreeDatas.0.description>
+
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>tissé de gènes</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>Son corps est désormais son œuvre, cousu brin par brin en quelque chose de choisi.</Purpose_Sig_Genewoven.degreeDatas.0.description>
+
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>mateur d'horreurs</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>Il a enchaîné des horreurs à mains nues et survécu. Peu de choses de ce monde l'effraient encore.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+
+  <Purpose_Sig_Erudite.degreeDatas.0.label>érudit accompli</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>Il a arraché des réponses à l'obscurité jusqu'à ce que le monde ait un sens. Apprendre est devenu un réflexe.</Purpose_Sig_Erudite.degreeDatas.0.description>
+
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>berger</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>Il a fait de ses ennemis une famille, un mot patient à la fois. Les gens s'ouvrent à lui.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>né des profondeurs</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>Il a taillé son rêve dans la roche vive. La pierre cède sous ses mains comme une vieille amie.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>œil de lynx</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>Cent tirs parfaits ont appris à ses mains une immobilité que peu de gens connaissent.</Purpose_Sig_Deadeye.degreeDatas.0.description>
+
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>seigneur de la route</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>Il a vécu son rêve à pleins gaz. L'immobilité est la seule chose qui le fatigue.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>lié aux marées</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>Une vie au bord de l'eau lui a appris une patience qui ne s'épuise jamais.</Purpose_Sig_Tidebound.degreeDatas.0.description>
+
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>lié à la barre</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>Le vaisseau lui répond désormais comme un second corps. Il ne regarde plus jamais le sol de la même façon.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+
+  <Purpose_Sig_Specialist.degreeDatas.0.label>vrai spécialiste</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>Il a réduit sa vie entière à un seul art, et cela l'a rendu redoutable.</Purpose_Sig_Specialist.degreeDatas.0.description>
+
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>cuirassé</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>Il s'est scellé dans un acier qui marche et n'a jamais regardé en arrière. Le poids est devenu son foyer.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+
+  <Purpose_Sig_Archon.degreeDatas.0.label>archonte</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>Il a gravi les voies psychiques plus haut que la plupart des esprits ne peuvent le supporter, et en est revenu changé.</Purpose_Sig_Archon.degreeDatas.0.description>
+
 </LanguageData>

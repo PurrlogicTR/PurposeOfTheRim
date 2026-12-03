@@ -41,4 +41,64 @@
     <traumaStress>1.5</traumaStress>
   </PurposeOfTheRim.NightmareDef>
 
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_ChildLoss</defName>
+    <iconPath>Purpose/Nightmares/NM_LoseLovedOne</iconPath>
+    <label>outliving their child</label>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_ChildDied</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>3.0</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_PartnerLoss</defName>
+    <iconPath>Purpose/Nightmares/NM_LoseLovedOne</iconPath>
+    <label>losing their life partner</label>
+    <rarity>Legendary</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_PartnerDied</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>2.5</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_Starvation</defName>
+    <iconPath>Purpose/Nightmares/NM_Helpless</iconPath>
+    <label>starving with nothing left</label>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_Starving</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>1.5</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_Agony</defName>
+    <iconPath>Purpose/Nightmares/NM_Helpless</iconPath>
+    <label>being trapped in unbearable pain</label>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_SeverePain</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>2.0</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_BleedingOut</defName>
+    <iconPath>Purpose/Nightmares/NM_Helpless</iconPath>
+    <label>bleeding out before help comes</label>
+    <rarity>Rare</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_Bleeding</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>2.0</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
+  <PurposeOfTheRim.NightmareDef>
+    <defName>Purpose_NM_Frozen</defName>
+    <iconPath>Purpose/Nightmares/NM_Helpless</iconPath>
+    <label>freezing alone in the dark</label>
+    <rarity>Uncommon</rarity>
+    <workerClass>PurposeOfTheRim.NightmareWorker_Hypothermia</workerClass>
+    <hitThought>Purpose_NightmareStruck</hitThought>
+    <traumaStress>1.5</traumaStress>
+  </PurposeOfTheRim.NightmareDef>
+
 </Defs>

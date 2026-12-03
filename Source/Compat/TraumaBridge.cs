@@ -5,72 +5,88 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Pont optionnel vers Trauma of the Rim, par reflexion. Zero dependance dure :
-    // si Trauma est absent (ou la methode cible inexistante), tout est no-op et Purpose
-    // tourne identiquement. Quand Trauma expose AddExternalStress(Pawn, float) /
-    // GrantExternalResilience(Pawn), le pont s'allume sans changer Purpose.
-    // Les lookups de reflexion (MethodInfo, FieldInfo) sont caches : le type et ses
-    // membres ne changent pas, et ce pont est sur un chemin chaud (lecture de personnalite
-    // a chaque tick par colon).
+    // Pont optionnel vers Psyche et les hooks Trauma, sans dependance dure.
     public static class TraumaBridge
     {
-        private static bool resolved;
+        private static bool watcherResolved;
         private static Type watcherType;
         private static readonly Dictionary<string, MethodInfo> methodCache = new Dictionary<string, MethodInfo>();
-        private static readonly Dictionary<string, FieldInfo> fieldCache = new Dictionary<string, FieldInfo>();
 
         private static Type WatcherType
         {
             get
             {
-                if (!resolved)
+                if (!watcherResolved)
                 {
                     watcherType = GenTypes.GetTypeInAnyAssembly("TraumaOfTheRim.GameComponent_TraumaWatcher");
-                    resolved = true;
+                    watcherResolved = true;
                 }
                 return watcherType;
             }
         }
 
-        private static bool Enabled => (PurposeMod.Settings?.traumaBridge ?? true) && WatcherType != null;
+        private static bool BridgeWanted => PurposeMod.Settings?.traumaBridge ?? true;
 
-        // Cauchemar declenche : pousse de la pression de stress dans Trauma.
-        public static void FeedStress(Pawn pawn, float days)
+        public static void FeedStress(Pawn pawn, float stressAmount)
         {
-            if (!Enabled || pawn == null || days <= 0f) return;
-            Invoke("AddExternalStress", pawn, days);
+            if (!BridgeWanted || WatcherType == null || pawn == null || stressAmount <= 0f) return;
+            Invoke("AddExternalStress", pawn, stressAmount);
         }
 
-        // Arc accompli : petite resistance au trauma.
         public static void GrantResilience(Pawn pawn)
         {
-            if (!Enabled || pawn == null) return;
+            if (!BridgeWanted || WatcherType == null || pawn == null) return;
             Invoke("GrantExternalResilience", pawn);
         }
 
-        // Lit un champ float du profil de personnalite Trauma d'un pawn (empathy,
-        // temperament, resilience, sociability, optimism, ambition, honesty). On force la
-        // creation du profil (GetOrCreateProfile) pour que la valeur existe meme tot a la
-        // generation. false si Trauma absent, personnalite desactivee, ou pawn non sujet.
-        public static bool TryReadPersonality(Pawn pawn, string field, out float value)
+        private static bool psycheResolved;
+        private static MethodInfo hasPsycheRead;
+        private static MethodInfo nodeRead;
+        private static MethodInfo facetRead;
+        private static Type nodeDefType;
+        private static Type facetDefType;
+        private static readonly Dictionary<string, Def> psycheDefCache = new Dictionary<string, Def>();
+
+        private static void ResolvePsyche()
+        {
+            if (psycheResolved) return;
+            psycheResolved = true;
+
+            Type api = GenTypes.GetTypeInAnyAssembly("Psyche.PsycheApi");
+            nodeDefType = GenTypes.GetTypeInAnyAssembly("Psyche.PsycheNodeDef");
+            facetDefType = GenTypes.GetTypeInAnyAssembly("Psyche.PsycheFacetDef");
+            if (api == null || nodeDefType == null || facetDefType == null) return;
+
+            var versionField = api.GetField("Version", BindingFlags.Public | BindingFlags.Static);
+            if (versionField == null || !(versionField.GetRawConstantValue() is int v) || v < 1) return;
+
+            hasPsycheRead = api.GetMethod("HasPsyche", BindingFlags.Public | BindingFlags.Static);
+            nodeRead = api.GetMethod("Node", BindingFlags.Public | BindingFlags.Static);
+            facetRead = api.GetMethod("Facet", BindingFlags.Public | BindingFlags.Static);
+        }
+
+        public static bool TryReadPersonality(Pawn pawn, string psycheDefName, out float value)
         {
             value = 0f;
-            if (!Enabled || pawn == null || string.IsNullOrEmpty(field)) return false;
+            if (!BridgeWanted || pawn == null || string.IsNullOrEmpty(psycheDefName)) return false;
             try
             {
-                var w = Watcher();
-                if (w == null) return false;
-                var prof = Method("GetOrCreateProfile")?.Invoke(w, new object[] { pawn });
-                if (prof == null) return false;
+                ResolvePsyche();
+                bool isFacet = psycheDefName.StartsWith("Psyche_Facet_");
+                MethodInfo reader = isFacet ? facetRead : nodeRead;
+                Type defType = isFacet ? facetDefType : nodeDefType;
+                if (reader == null || defType == null || hasPsycheRead == null) return false;
 
-                if (!fieldCache.TryGetValue(field, out var fi))
+                if (!(bool)hasPsycheRead.Invoke(null, new object[] { pawn })) return false;
+
+                if (!psycheDefCache.TryGetValue(psycheDefName, out Def def))
                 {
-                    fi = prof.GetType().GetField(field, BindingFlags.Public | BindingFlags.Instance);
-                    fieldCache[field] = fi;
+                    def = GenDefDatabase.GetDef(defType, psycheDefName, errorOnFail: false);
+                    psycheDefCache[psycheDefName] = def;
                 }
-                if (fi == null || fi.FieldType != typeof(float)) return false;
+                if (def == null) return false;
 
-                value = (float)fi.GetValue(prof);
+                value = (float)reader.Invoke(null, new object[] { pawn, def });
                 return true;
             }
             catch
@@ -79,7 +95,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        // MethodInfo cache : le type et ses methodes sont stables sur la duree de vie du jeu.
         private static MethodInfo Method(string name)
         {
             if (!methodCache.TryGetValue(name, out var mi))
@@ -109,7 +124,6 @@ namespace PurposeOfTheRim
             }
             catch
             {
-                // Pont best-effort : ne jamais bloquer Purpose sur une erreur de Trauma.
             }
         }
     }

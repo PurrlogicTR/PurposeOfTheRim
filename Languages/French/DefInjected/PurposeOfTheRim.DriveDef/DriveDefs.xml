@@ -70,4 +70,35 @@
   <Drive_Gardener.label>jardinier</Drive_Gardener.label>
   <Drive_Gardener.description>En paix parmi ce qui pousse, mal à l'aise parmi les gens.</Drive_Gardener.description>
 
+  <!-- Vague 4 -->
+  <Drive_Psion.label>psion</Drive_Psion.label>
+  <Drive_Psion.description>Entend le murmure derrière le voile du monde, et veut y répondre.</Drive_Psion.description>
+
+  <Drive_Geneshaper.label>façonneur de gènes</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>Voit son propre corps comme un premier jet. L'hélice lui appartient, à réécrire.</Drive_Geneshaper.description>
+
+  <Drive_Scholar.label>érudit</Drive_Scholar.label>
+  <Drive_Scholar.description>A besoin de comprendre comment tout fonctionne. L'ignorance est la seule chose qui lui fait peur.</Drive_Scholar.description>
+
+  <Drive_Redeemer.label>rédempteur</Drive_Redeemer.label>
+  <Drive_Redeemer.description>Croit que personne n'est au-delà du salut, et compte le prouver, une âme à la fois.</Drive_Redeemer.description>
+
+  <Drive_Delver.label>fouisseur</Drive_Delver.label>
+  <Drive_Delver.description>Ne se sent en sécurité que sous une montagne de pierre. Les profondeurs l'appellent.</Drive_Delver.description>
+
+  <Drive_Sharpshooter.label>tireur d'élite</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>Une respiration, un tir. Le reste de la vie n'est que de l'attente entre deux cibles.</Drive_Sharpshooter.description>
+
+  <Drive_Fisher.label>pêcheur</Drive_Fisher.label>
+  <Drive_Fisher.description>Jamais aussi heureux qu'avec une ligne dans l'eau et personne qui parle. La prise est presque secondaire.</Drive_Fisher.description>
+
+  <Drive_Skyfarer.label>navigateur des étoiles</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>Regarde en haut plus souvent qu'autour. Un jour le ciel sera à lui, et le sol un souvenir.</Drive_Skyfarer.description>
+
+  <Drive_Juggernaut.label>juggernaut</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>La chair est une faiblesse. Il rêve de se sceller dans un acier qui marche, pour toujours.</Drive_Juggernaut.description>
+
+  <Drive_Roadborn.label>enfant de la route</Drive_Roadborn.label>
+  <Drive_Roadborn.description>Jamais en paix à l'arrêt. L'horizon est le seul foyer en qui il a confiance.</Drive_Roadborn.description>
+
 </LanguageData>

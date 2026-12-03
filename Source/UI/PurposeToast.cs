@@ -6,18 +6,15 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Nature de l'evenement : pilote la couleur d'accent du bandeau.
     public enum PurposeToastKind
     {
-        Reveal,   // un objectif cache se devoile      -> bleu
-        Triumph,  // un arc s'accomplit                -> or
-        Goal,     // un objectif mineur tombe          -> vert
-        Dread,    // un cauchemar / echec frappe       -> rouge
+        Reveal,
+        Triumph,
+        Goal,
+        Dread,
     }
 
-    // Un bandeau a afficher. L'animation est calculee en TEMPS REEL (Time.realtime),
-    // donc elle joue meme quand le jeu est en pause : les grands moments narratifs
-    // arrivent souvent pause active.
+    // Le temps reel garde l'animation active quand le jeu est en pause.
     public class PurposeToast
     {
         public string title;
@@ -25,7 +22,7 @@ namespace PurposeOfTheRim
         public Color accent;
         public Texture2D icon;
         public Pawn target;
-        public float spawnRealtime;   // stampe a l'affichage (pas a la mise en file)
+        public float spawnRealtime;
         public float duration = 6.5f;
 
         private const float SlideInDur = 0.38f;
@@ -38,7 +35,6 @@ namespace PurposeOfTheRim
             return Mathf.Min(fin, fout);
         }
 
-        // 0 (juste au-dessus de l'ecran) -> 1 (en place), ease-out cubique.
         public float SlideProgress(float elapsed)
         {
             float t = Mathf.Clamp01(elapsed / SlideInDur);
@@ -48,19 +44,17 @@ namespace PurposeOfTheRim
         public bool Expired(float now) => now - spawnRealtime >= duration;
     }
 
-    // Canal de notification maison : file d'attente + rendu overlay. Dessine par un
-    // Postfix Harmony sur UIRoot_Play.UIRootOnGUI, donc par-dessus toute l'UI vanilla.
-    // Robuste : toute exception de dessin est avalee (jamais casser l'UI du jeu).
+    // File de notifications dessinee par le Postfix UIRoot_Play.
     public static class PurposeNotify
     {
         private const int MaxVisible = 3;
         private const float Width = 432f;
         private const float PadX = 12f;
         private const float PadY = 9f;
-        private const float Portrait = 46f;        // vignette du pawn concerne
-        private const float IconBadge = 22f;        // icone de drive en pastille sur la vignette
+        private const float Portrait = 46f;
+        private const float IconBadge = 22f;
         private const float Gap = 8f;
-        private const float BottomMargin = 64f;     // remonte au-dessus des controles de vitesse
+        private const float BottomMargin = 64f;
         private const float MinHeight = 60f;
 
         private static readonly Queue<PurposeToast> pending = new Queue<PurposeToast>();
@@ -80,15 +74,14 @@ namespace PurposeOfTheRim
             });
         }
 
-        // Mappe le type d'evenement a sa couleur d'accent.
         private static Color Accent(PurposeToastKind kind)
         {
             switch (kind)
             {
-                case PurposeToastKind.Triumph: return new Color(1.00f, 0.84f, 0.40f); // or
-                case PurposeToastKind.Goal: return new Color(0.45f, 0.80f, 0.45f);    // vert
-                case PurposeToastKind.Dread: return new Color(0.86f, 0.33f, 0.31f);   // rouge
-                default: return new Color(0.42f, 0.64f, 0.93f);                       // bleu
+                case PurposeToastKind.Triumph: return new Color(1.00f, 0.84f, 0.40f);
+                case PurposeToastKind.Goal: return new Color(0.45f, 0.80f, 0.45f);
+                case PurposeToastKind.Dread: return new Color(0.86f, 0.33f, 0.31f);
+                default: return new Color(0.42f, 0.64f, 0.93f);
             }
         }
 
@@ -103,7 +96,9 @@ namespace PurposeOfTheRim
             try
             {
                 float now = Time.realtimeSinceStartup;
-                active.RemoveAll(t => t.Expired(now));
+                // Evite une lambda capturee dans OnGUI.
+                for (int i = active.Count - 1; i >= 0; i--)
+                    if (active[i].Expired(now)) active.RemoveAt(i);
                 while (active.Count < MaxVisible && pending.Count > 0)
                 {
                     PurposeToast t = pending.Dequeue();
@@ -113,7 +108,6 @@ namespace PurposeOfTheRim
                 if (active.Count == 0) return;
 
                 float textW = Width - (PadX + Portrait + 12f) - PadX;
-                // Empilement depuis le bas : le plus recent en bas, les autres au-dessus.
                 float cursorBottom = UI.screenHeight - BottomMargin;
                 int clicked = -1;
                 for (int i = active.Count - 1; i >= 0; i--)
@@ -122,12 +116,12 @@ namespace PurposeOfTheRim
                     float elapsed = now - t.spawnRealtime;
                     float alpha = t.Alpha(elapsed);
                     float slide = t.SlideProgress(elapsed);
-                    float h = MeasureHeight(t, textW);
+                    float h = MeasureHeight(t, textW, out float titleH, out float bodyH);
 
-                    float rise = (1f - slide) * 36f;   // monte depuis le bas a l'apparition
+                    float rise = (1f - slide) * 36f;
                     Rect rect = new Rect((UI.screenWidth - Width) / 2f, cursorBottom - h + rise, Width, h);
 
-                    Draw(t, rect, alpha);
+                    Draw(t, rect, alpha, titleH, bodyH);
 
                     if (Event.current.type == EventType.MouseDown
                         && Mouse.IsOver(rect) && alpha > 0.4f)
@@ -153,19 +147,18 @@ namespace PurposeOfTheRim
             }
         }
 
-        // Hauteur necessaire pour contenir titre + corps a la largeur donnee (texte qui
-        // s'enroule, plus aucune coupure). Reset de la police a la sortie.
-        private static float MeasureHeight(PurposeToast t, float textW)
+        // Mesure le texte une fois avant le dessin.
+        private static float MeasureHeight(PurposeToast t, float textW, out float titleH, out float bodyH)
         {
             Text.Font = GameFont.Small;
-            float titleH = Text.CalcHeight(t.title, textW);
+            titleH = Text.CalcHeight(t.title, textW);
             Text.Font = GameFont.Tiny;
-            float bodyH = string.IsNullOrEmpty(t.body) ? 0f : Text.CalcHeight(t.body, textW);
+            bodyH = string.IsNullOrEmpty(t.body) ? 0f : Text.CalcHeight(t.body, textW);
             Text.Font = GameFont.Small;
             return Mathf.Max(MinHeight, PadY + titleH + 2f + bodyH + PadY);
         }
 
-        private static void Draw(PurposeToast t, Rect rect, float alpha)
+        private static void Draw(PurposeToast t, Rect rect, float alpha, float titleH, float bodyH)
         {
             if (alpha <= 0.01f) return;
 
@@ -221,12 +214,10 @@ namespace PurposeOfTheRim
 
             Text.Anchor = TextAnchor.UpperLeft;
             Text.Font = GameFont.Small;
-            float titleH = Text.CalcHeight(t.title, textW);
             GUI.color = WithA(new Color(0.96f, 0.96f, 0.98f), alpha);
             Widgets.Label(new Rect(textX, rect.y + PadY, textW, titleH), t.title);
 
             Text.Font = GameFont.Tiny;
-            float bodyH = string.IsNullOrEmpty(t.body) ? 0f : Text.CalcHeight(t.body, textW);
             GUI.color = WithA(new Color(0.78f, 0.80f, 0.84f), alpha);
             Widgets.Label(new Rect(textX, rect.y + PadY + titleH + 2f, textW, bodyH), t.body);
 

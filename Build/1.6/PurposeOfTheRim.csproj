@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- RimWorld 1.6 tourne sur .NET Framework 4.7.2. Ne pas changer. -->
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>12</LangVersion>
+
+    <AssemblyName>PurposeOfTheRim</AssemblyName>
+    <RootNamespace>PurposeOfTheRim</RootNamespace>
+
+    <!-- Memes sources que le build 1.7 (Source/), sortie dans le dossier de version 1.6. -->
+    <OutputPath>..\..\1.6\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+
+    <DebugType>embedded</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <Deterministic>true</Deterministic>
+
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Source\**\*.cs" Exclude="..\..\Source\obj\**;..\..\Source\bin\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4850">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+
+    <!-- Harmony : on compile contre, on n'embarque PAS 0Harmony.dll. -->
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" ExcludeAssets="runtime">
+      <Private>false</Private>
+    </PackageReference>
+
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
