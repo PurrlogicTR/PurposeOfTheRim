@@ -20,7 +20,7 @@ Ignoring a goal has no penalty. Nightmares react to events that happen in play a
 
 ## Compatibility
 
-- RimWorld 1.6 and existing saves.
+- RimWorld 1.6 and 1.7, and existing saves.
 - Royalty, Ideology, Biotech, Anomaly, and Odyssey. DLC content only enters the pool when its requirements are active.
 - Optional personality data from Trauma of the Rim through reflection.
 - Optional goals for Vehicle Framework, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Fishing Expanded, and Vanilla Factions Expanded: Pirates.
@@ -30,7 +30,7 @@ Purpose checks objectives once per in-game hour. It does not add a per-tick pawn
 
 ## Requirements
 
-- RimWorld 1.6
+- RimWorld 1.6 or 1.7
 - [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest)
 
 ## Addons
@@ -42,10 +42,11 @@ Addon authors can add drives, goals, and nightmares through XML. Built-in worker
 Run:
 
 ```text
-dotnet build Source/PurposeOfTheRim.csproj -c Release
+powershell -File Build/build-1.7.ps1
+dotnet build Build/1.6/PurposeOfTheRim.csproj -c Release
 ```
 
-The project targets .NET Framework 4.7.2 and writes `PurposeOfTheRim.dll` to `Assemblies/`.
+The first line builds the RimWorld 1.7 assembly (.NET 10, Harmony 3) into `1.7/Assemblies/`, against the installed game. The second builds the RimWorld 1.6 assembly (.NET Framework 4.7.2, Harmony 2) into `1.6/Assemblies/`. Both use the same sources.
 
 ## License
 

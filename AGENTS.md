@@ -1,7 +1,10 @@
 # Purpose of the Rim
 
-RimWorld 1.6 mod targeting `net472`. Source code lives in `Source/`, game data in
-`Defs/`, translations in `Languages/`, and the compiled mod assembly in `Assemblies/`.
+RimWorld 1.6 and 1.7 mod built from one set of sources: `net472` with Harmony 2 for 1.6,
+`net10.0` with Harmony 3 for 1.7. Source code lives in `Source/`, game data in `Defs/`,
+translations in `Languages/`, and the compiled mod assemblies in `1.6/Assemblies/` and
+`1.7/Assemblies/`. There is no `Assemblies/` folder at the mod root: `LoadFolders.xml`
+loads the root for both versions.
 
 ## Invariants
 
@@ -14,5 +17,9 @@ RimWorld 1.6 mod targeting `net472`. Source code lives in `Source/`, game data i
 ## Verification
 
 - Tests: `dotnet test Tests/PurposeOfTheRim.Tests.csproj -c Release`
-- Build: `dotnet build Source/PurposeOfTheRim.csproj -c Release`
+- Build 1.7: `powershell -File Build/build-1.7.ps1` (no .NET 10 SDK needed), or
+  `dotnet build Source/PurposeOfTheRim.csproj -c Release` with the .NET 10 SDK.
+- Build 1.6: `dotnet build Build/1.6/PurposeOfTheRim.csproj -c Release`
+- The tests run on the `net472` build. They need the 1.6 game assemblies at run time
+  (`RimWorldManaged` property, or a copy in `Tests/lib/1.6-managed`).
 
