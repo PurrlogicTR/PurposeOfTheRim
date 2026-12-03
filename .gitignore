@@ -3,6 +3,11 @@ Source/obj/
 Source/bin/
 Tests/obj/
 Tests/bin/
+Build/obj/
+Build/1.6/obj/
+Build/1.6/bin/
+# Local copy of the 1.6 game assemblies used by the tests
+Tests/lib/
 *.user
 .vs/
 

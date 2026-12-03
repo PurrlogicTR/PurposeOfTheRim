@@ -7,10 +7,14 @@
     <Nullable>disable</Nullable>
     <RimWorldManaged Condition="'$(RimWorldManaged)' == ''">D:\Games\RimWorld\RimWorldWin64_Data\Managed</RimWorldManaged>
     <RimWorldManaged Condition="!Exists('$(RimWorldManaged)')">D:\Download\RimWorld.v1.6.4850.ZeiGames.com\RimWorldWin64_Data\Managed</RimWorldManaged>
+    <!-- Local copy of the 1.6 Managed folder (not tracked), for a PC where only 1.7 is installed. -->
+    <RimWorldManaged Condition="!Exists('$(RimWorldManaged)')">$(MSBuildThisFileDirectory)lib\1.6-managed</RimWorldManaged>
   </PropertyGroup>
 
+  <!-- The tests load the mod types with a real game assembly, which only the net472 (1.6) build
+       allows here. They run on the same sources as the 1.7 build, not on the 1.7 DLL itself. -->
   <ItemGroup>
-    <ProjectReference Include="..\Source\PurposeOfTheRim.csproj" />
+    <ProjectReference Include="..\Build\1.6\PurposeOfTheRim.csproj" />
   </ItemGroup>
 
   <ItemGroup>
