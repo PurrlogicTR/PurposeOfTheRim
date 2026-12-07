@@ -1,3 +1,4 @@
+using System;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
@@ -55,8 +56,15 @@ namespace PurposeOfTheRim
     {
         static HarmonyInit()
         {
+            // Harmony 3 : PatchAll() sans assembly est obsolete. Classe par classe pour qu'un
+            // patch casse ne coupe pas les suivants.
             var harmony = new Harmony("fandeline.purposeoftherim");
-            harmony.PatchAll();
+            foreach (Type type in typeof(HarmonyInit).Assembly.GetTypes())
+            {
+                if (!type.IsDefined(typeof(HarmonyPatch), false)) continue;
+                try { harmony.CreateClassProcessor(type).Patch(); }
+                catch (Exception e) { Log.Error($"[Purpose of the Rim] patch {type.Name} failed: {e}"); }
+            }
             Log.Message("[Purpose of the Rim] loaded");
         }
     }
