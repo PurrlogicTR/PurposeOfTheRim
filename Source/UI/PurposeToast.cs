@@ -25,6 +25,12 @@ namespace PurposeOfTheRim
         public float spawnRealtime;
         public float duration = 6.5f;
 
+        // Hauteurs mesurees une seule fois (le texte et la largeur ne changent pas).
+        public bool measured;
+        public float height;
+        public float titleH;
+        public float bodyH;
+
         private const float SlideInDur = 0.38f;
         private const float FadeOutDur = 0.7f;
 
@@ -116,7 +122,14 @@ namespace PurposeOfTheRim
                     float elapsed = now - t.spawnRealtime;
                     float alpha = t.Alpha(elapsed);
                     float slide = t.SlideProgress(elapsed);
-                    float h = MeasureHeight(t, textW, out float titleH, out float bodyH);
+                    if (!t.measured)
+                    {
+                        t.height = MeasureHeight(t, textW, out t.titleH, out t.bodyH);
+                        t.measured = true;
+                    }
+                    float h = t.height;
+                    float titleH = t.titleH;
+                    float bodyH = t.bodyH;
 
                     float rise = (1f - slide) * 36f;
                     Rect rect = new Rect((UI.screenWidth - Width) / 2f, cursorBottom - h + rise, Width, h);
