@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Linq;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -11,6 +10,8 @@ namespace PurposeOfTheRim
     // declenchement des cauchemars (check horaire). Pas de jauge : tout est event-driven.
     public static class PurposeEngine
     {
+        private static readonly List<Pawn> purgeBuffer = new List<Pawn>();
+
         public static void Tick(GameComponent_PurposeTracker comp)
         {
             int now = Find.TickManager.TicksGame;
@@ -18,9 +19,14 @@ namespace PurposeOfTheRim
             // Purge : ne garder que ce qui est a nous (colon / prisonnier) et vivant. Nettoie
             // les entrees residuelles (cryo, ennemis, pawns du monde), y compris celles d'une
             // ancienne sauvegarde. La memoire ne contient donc QUE des colons/prisonniers.
-            foreach (var kv in comp.All.ToList())
+            // Liste de purge reutilisee : aucune allocation quand rien n'est a retirer.
+            purgeBuffer.Clear();
+            foreach (var kv in comp.All)
                 if (kv.Key == null || kv.Key.Destroyed || !PurposeUtil.IsOurs(kv.Key))
-                    comp.Remove(kv.Key);
+                    purgeBuffer.Add(kv.Key);
+            for (int i = 0; i < purgeBuffer.Count; i++)
+                comp.Remove(purgeBuffer[i]);
+            purgeBuffer.Clear();
 
             AssignMissingColonists(comp);
 
