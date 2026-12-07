@@ -1,5 +1,7 @@
 # Purpose of the Rim
 
+![](About/Preview.png)
+
 Purpose of the Rim gives colonists personal ambitions and fears without turning them into another needs bar.
 
 Each colonist receives:
