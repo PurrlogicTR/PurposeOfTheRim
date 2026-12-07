@@ -10,7 +10,7 @@
 
     <!-- Le jeu charge les DLL depuis le dossier Assemblies du mod.
          Le .csproj est dans Source/, on remonte d'un cran. -->
-    <OutputPath>..\Assemblies\</OutputPath>
+    <OutputPath>..\1.6\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
 

@@ -45,7 +45,7 @@ Run:
 dotnet build Source/PurposeOfTheRim.csproj -c Release
 ```
 
-The project targets .NET Framework 4.7.2 and writes `PurposeOfTheRim.dll` to `Assemblies/`.
+The project targets .NET Framework 4.7.2 and writes `PurposeOfTheRim.dll` to `1.6/Assemblies/` (1.7 build: `tools/build-1.7.ps1`).
 
 ## License
 
