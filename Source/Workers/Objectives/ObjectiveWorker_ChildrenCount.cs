@@ -7,9 +7,11 @@ namespace PurposeOfTheRim
     // Accompli quand le pawn a au moins def.targetCount enfants vivants.
     public class ObjectiveWorker_ChildrenCount : ObjectiveWorker
     {
+        // StatDefOf.Fertility est [MayRequireBiotech] : nulle sans Biotech.
         public override bool CanAssign(Pawn pawn)
             => Count(pawn) >= def.targetCount
-               || (pawn != null && pawn.GetStatValue(StatDefOf.Fertility) > 0.01f);
+               || (pawn != null && StatDefOf.Fertility != null
+                   && pawn.GetStatValue(StatDefOf.Fertility) > 0.01f);
 
         public override bool IsComplete(Pawn pawn, ObjectiveState state) => Count(pawn) >= def.targetCount;
 

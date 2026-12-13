@@ -48,6 +48,29 @@ namespace PurposeOfTheRim.Tests
             Assert.Contains("PurposeNotify.Clear();", tracker);
         }
 
+        [Theory]
+        [InlineData("ObjectiveWorker_Expertise.cs", "expertiseOf.Invoke")]
+        [InlineData("ObjectiveWorker_TimeDriving.cs", "prop.GetValue(holder)")]
+        public void ReflectionReadsOfOptionalModsFailClosed(string file, string reflectionCall)
+        {
+            string source = LoadSource("Workers", "Objectives", file);
+            int call = source.IndexOf(reflectionCall, StringComparison.Ordinal);
+            Assert.True(call >= 0, reflectionCall);
+
+            int tryBlock = source.LastIndexOf("try", call, StringComparison.Ordinal);
+            int catchBlock = source.IndexOf("catch (Exception", call, StringComparison.Ordinal);
+            Assert.True(tryBlock >= 0 && catchBlock > call, file + ": the reflection call must sit in a try/catch");
+        }
+
+        [Fact]
+        public void FertilityIsReadOnlyWhenBiotechDefinesIt()
+        {
+            // StatDefOf.Fertility porte [MayRequireBiotech] : nul sans Biotech.
+            string source = LoadSource("Workers", "Objectives", "ObjectiveWorker_ChildrenCount.cs");
+
+            Assert.Contains("StatDefOf.Fertility != null", source);
+        }
+
         private static string LoadSource(params string[] parts)
             => File.ReadAllText(parts.Aggregate(
                 Path.Combine(RepositoryRoot, "Source"), Path.Combine));
