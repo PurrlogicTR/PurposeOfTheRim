@@ -113,6 +113,16 @@ namespace PurposeOfTheRim.Tests
                 "the death hook must run inside a try/catch");
         }
 
+        [Fact]
+        public void BabiesGetNoPurposeUntilTheyAreChildren()
+        {
+            // Un bebe affame ou a terre declenchait son cauchemar (lettre, malus, cicatrice).
+            string generator = LoadSource("Core", "PurposeGenerator.cs");
+            string generate = Between(generator, "public static PawnPurpose Generate(Pawn pawn)", "var drives =");
+
+            Assert.Contains("pawn.DevelopmentalStage.Baby()) return null;", generate);
+        }
+
         private static string Between(string text, string start, string end)
         {
             int from = text.IndexOf(start, StringComparison.Ordinal);
