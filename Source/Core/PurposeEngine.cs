@@ -56,6 +56,10 @@ namespace PurposeOfTheRim
 
         private static void ProcessPawn(Pawn pawn, PawnPurpose pp, int now)
         {
+            // Bebe assigne par une ancienne sauvegarde : tout attend qu'il soit enfant
+            // (cauchemar, cicatrice, comportements), comme pour un bebe jamais assigne.
+            if (pawn.DevelopmentalStage.Baby()) return;
+
             // Vehicle Framework place les occupants dans un ThingOwner et les despawn.
             // On echantillonne uniquement les workers explicitement compatibles, puis
             // on attend le retour sur map pour revelation, accomplissement et lettres.
@@ -130,7 +134,8 @@ namespace PurposeOfTheRim
                 PawnPurpose pp = kv.Value;
                 var nm = pp?.nightmare;
                 if (pawn == null || pawn.Dead || !pawn.Spawned || !pawn.IsColonist
-                    || nm?.def?.Worker == null || nm.triggered) continue;
+                    || nm?.def?.Worker == null || nm.triggered
+                    || pawn.DevelopmentalStage.Baby()) continue;
                 if (nm.def.Worker.IsTriggered(pawn, ctx)) TriggerNightmare(pawn, pp);
             }
         }
