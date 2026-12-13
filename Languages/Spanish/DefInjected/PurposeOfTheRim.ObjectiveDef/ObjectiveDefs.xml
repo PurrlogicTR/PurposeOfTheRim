@@ -35,6 +35,55 @@
   <Purpose_Arc_Ascetic.label>soportar un gran sufrimiento</Purpose_Arc_Ascetic.label>
   <Purpose_Arc_Gardener.label>cultivar un jardín floreciente</Purpose_Arc_Gardener.label>
 
+  <!-- Wave 4: deep DLC -->
+  <Purpose_Minor_Title.label>ganarse un lugar en la corte</Purpose_Minor_Title.label>
+  <Purpose_Minor_Psylink.label>despertar un psienlace</Purpose_Minor_Psylink.label>
+  <Purpose_Arc_Psion.label>comulgar con las mentes arqueotecas</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Consul.label>ascender entre la más alta nobleza</Purpose_Arc_Consul.label>
+  <Purpose_Minor_Faithful.label>alcanzar una convicción inquebrantable</Purpose_Minor_Faithful.label>
+  <Purpose_Arc_Prophet.label>convertirse en la voz de la fe</Purpose_Arc_Prophet.label>
+  <Purpose_Minor_Mechlink.label>vincularse a un mecaenlace</Purpose_Minor_Mechlink.label>
+  <Purpose_Arc_Geneshaper.label>reescribir su propia carne</Purpose_Arc_Geneshaper.label>
+  <Purpose_Minor_FirstEntity.label>matar a uno de los horrores</Purpose_Minor_FirstEntity.label>
+  <Purpose_Arc_Suppressor.label>derribar vivos a los horrores</Purpose_Arc_Suppressor.label>
+
+  <!-- Wave 4: vanilla arcs -->
+  <Purpose_Arc_Scholar.label>desentrañar los secretos del mundo</Purpose_Arc_Scholar.label>
+  <Purpose_Arc_Redeemer.label>convertir a los enemigos en familia</Purpose_Arc_Redeemer.label>
+  <Purpose_Arc_Delver.label>tallar un reino en la roca</Purpose_Arc_Delver.label>
+  <Purpose_Arc_Deadeye.label>lograr el disparo imposible</Purpose_Arc_Deadeye.label>
+
+  <!-- Wave 4: vanilla minors -->
+  <Purpose_Minor_Tame.label>domesticar una criatura salvaje</Purpose_Minor_Tame.label>
+  <Purpose_Minor_Cook.label>cocinar cien comidas</Purpose_Minor_Cook.label>
+  <Purpose_Minor_Harvest.label>recoger una gran cosecha</Purpose_Minor_Harvest.label>
+  <Purpose_Minor_Recruit.label>ganarse a un enemigo</Purpose_Minor_Recruit.label>
+  <Purpose_Minor_Tend.label>atender a los heridos</Purpose_Minor_Tend.label>
+  <Purpose_Minor_Construct.label>construir con sus propias manos</Purpose_Minor_Construct.label>
+  <Purpose_Minor_Mine.label>excavar en lo más hondo de la tierra</Purpose_Minor_Mine.label>
+  <Purpose_Minor_Hunt.label>demostrar su valía como cazador</Purpose_Minor_Hunt.label>
+
+  <!-- Wave 4: Odyssey -->
+  <Purpose_Minor_Fishing.label>aprender la paciencia del sedal</Purpose_Minor_Fishing.label>
+  <Purpose_Arc_Fisher.label>vivir de la caña y el sedal</Purpose_Arc_Fisher.label>
+  <Purpose_Minor_Vacskin.label>hacer sobrevivible el vacío</Purpose_Minor_Vacskin.label>
+  <Purpose_Arc_Skyfarer.label>ser uno con el timón</Purpose_Arc_Skyfarer.label>
+
+  <!-- Wave 4: common mods -->
+  <Purpose_Minor_Drive.label>ponerse al volante</Purpose_Minor_Drive.label>
+  <Purpose_Arc_Roadborn.label>vivir una vida en la carretera</Purpose_Arc_Roadborn.label>
+  <Purpose_Arc_Archon.label>ascender por las sendas psíquicas</Purpose_Arc_Archon.label>
+
+  <!-- Wave 5: lived moments -->
+  <Purpose_Minor_Aurora.label>ver el cielo en llamas</Purpose_Minor_Aurora.label>
+  <Purpose_Minor_Catharsis.label>conocer la verdadera catarsis</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_Luciferium.label>abrazar al demonio mecanita</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_CheatDeath.label>volver de entre los muertos</Purpose_Minor_CheatDeath.label>
+
+  <!-- Wave 6: Vanilla Expanded -->
+  <Purpose_Arc_Specialist.label>ser reconocido como un verdadero especialista</Purpose_Arc_Specialist.label>
+  <Purpose_Arc_Warcasket.label>convertirse en una fortaleza viviente</Purpose_Arc_Warcasket.label>
+
   <Purpose_Medium_Skilled.label>dominar un oficio útil</Purpose_Medium_Skilled.label>
   <Purpose_Medium_Trusted.label>ganarse la confianza de la colonia</Purpose_Medium_Trusted.label>
   <Purpose_Medium_Veteran.label>curtirse en combate</Purpose_Medium_Veteran.label>

@@ -70,4 +70,35 @@
   <Drive_Gardener.label>jardinero</Drive_Gardener.label>
   <Drive_Gardener.description>En paz entre lo que crece, incómodo entre las personas.</Drive_Gardener.description>
 
+  <!-- Wave 4 -->
+  <Drive_Psion.label>psiónico</Drive_Psion.label>
+  <Drive_Psion.description>Oye el zumbido tras el velo del mundo, y quiere responderle.</Drive_Psion.description>
+
+  <Drive_Geneshaper.label>moldeador de genes</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>Ve su propio cuerpo como un primer borrador. La hélice es suya, y suya es la tarea de reescribirla.</Drive_Geneshaper.description>
+
+  <Drive_Scholar.label>erudito</Drive_Scholar.label>
+  <Drive_Scholar.description>Necesita entender cómo funciona todo. La ignorancia es lo único que teme.</Drive_Scholar.description>
+
+  <Drive_Redeemer.label>redentor</Drive_Redeemer.label>
+  <Drive_Redeemer.description>Cree que nadie está más allá de la salvación, y piensa demostrarlo, alma a alma.</Drive_Redeemer.description>
+
+  <Drive_Delver.label>excavador</Drive_Delver.label>
+  <Drive_Delver.description>Solo se siente seguro bajo una montaña de piedra. Las profundidades le llaman.</Drive_Delver.description>
+
+  <Drive_Sharpshooter.label>tirador de élite</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>Una respiración, un disparo. Todo lo demás en la vida es solo esperar entre un blanco y otro.</Drive_Sharpshooter.description>
+
+  <Drive_Fisher.label>pescador</Drive_Fisher.label>
+  <Drive_Fisher.description>Nunca es tan feliz como con un sedal en el agua y nadie hablando. La captura es casi lo de menos.</Drive_Fisher.description>
+
+  <Drive_Skyfarer.label>navegante celeste</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>Mira más hacia arriba que a su alrededor. Un día el cielo será suyo, y el suelo, un recuerdo.</Drive_Skyfarer.description>
+
+  <Drive_Juggernaut.label>coloso</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>La carne es un lastre. Sueña con sellarse para siempre dentro de un acero que camina.</Drive_Juggernaut.description>
+
+  <Drive_Roadborn.label>hijo de la carretera</Drive_Roadborn.label>
+  <Drive_Roadborn.description>Nunca está en paz si se queda quieto. El horizonte es el único hogar en el que confía.</Drive_Roadborn.description>
+
 </LanguageData>

@@ -70,4 +70,50 @@
   <Purpose_Sig_Greenhand.degreeDatas.0.label>mano verde</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>Bajo su cuidado crecen cosas que no crecen para nadie más.</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
+  <!-- Wave 4 -->
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>ascendente</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>Recorrió las sendas psíquicas hasta su final. El velo nunca terminó de cerrarse tras él.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+
+  <Purpose_Sig_Highborn.degreeDatas.0.label>de alta cuna</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>Se abrió camino con uñas y dientes hasta las más altas cortes, y nunca pierde el porte.</Purpose_Sig_Highborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Prophet.degreeDatas.0.label>profeta</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>Se convirtió en la voz a la que escucha su fe. Cuando habla, los demás callan.</Purpose_Sig_Prophet.degreeDatas.0.description>
+
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>tejido de genes</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>Su cuerpo es ahora obra suya, cosido hebra a hebra hasta ser algo elegido.</Purpose_Sig_Genewoven.degreeDatas.0.description>
+
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>domador de horrores</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>Ha encadenado horrores y ha vivido para contarlo. Ya pocas cosas de este mundo lo asustan.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+
+  <Purpose_Sig_Erudite.degreeDatas.0.label>erudito consumado</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>Arrancó respuestas a la oscuridad hasta que el mundo tuvo sentido. Aprender es ahora un reflejo.</Purpose_Sig_Erudite.degreeDatas.0.description>
+
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>pastor</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>Convirtió a sus enemigos en familia, una palabra paciente tras otra. La gente se abre con él.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>nacido de las profundidades</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>Talló su sueño en la roca viva. La piedra cede ante él como una vieja amiga.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>ojo certero</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>Cien disparos perfectos enseñaron a sus manos una quietud que la mayoría nunca conoce.</Purpose_Sig_Deadeye.degreeDatas.0.description>
+
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>señor de la carretera</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>Vivió su sueño a todo gas. Quedarse quieto es lo único que le cansa.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>ligado a las mareas</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>Toda una vida junto al agua le enseñó una paciencia que nunca se agota.</Purpose_Sig_Tidebound.degreeDatas.0.description>
+
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>ligado al timón</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>La nave le responde ahora como un segundo cuerpo. Ya nunca mira el suelo de la misma manera.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+
+  <Purpose_Sig_Specialist.degreeDatas.0.label>verdadero especialista</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>Redujo toda su vida a un solo oficio, y eso lo hizo temible.</Purpose_Sig_Specialist.degreeDatas.0.description>
+
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>acorazado</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>Se selló dentro de un acero que camina y nunca miró atrás. El peso es ahora su hogar.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+
+  <Purpose_Sig_Archon.degreeDatas.0.label>arconte</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>Ascendió por las sendas psíquicas más alto de lo que la mayoría de las mentes puede soportar, y volvió cambiado.</Purpose_Sig_Archon.degreeDatas.0.description>
+
 </LanguageData>
