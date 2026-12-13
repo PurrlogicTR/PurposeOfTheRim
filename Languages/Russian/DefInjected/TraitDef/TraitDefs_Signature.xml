@@ -70,4 +70,50 @@
   <Purpose_Sig_Greenhand.degreeDatas.0.label>лёгкая рука</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>Под его присмотром растёт то, что не растёт ни у кого другого.</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
+  <!-- Wave 4 -->
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>восходящий</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>Он прошёл пси-пути до самого конца. Завеса за его спиной так и не сомкнулась полностью.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+
+  <Purpose_Sig_Highborn.degreeDatas.0.label>высокородный</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>Он с боем пробился к высочайшим дворам, и благородная осанка не покидает его.</Purpose_Sig_Highborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Prophet.degreeDatas.0.label>пророк</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>Он стал голосом, к которому прислушивается его вера. Когда он говорит, остальные умолкают.</Purpose_Sig_Prophet.degreeDatas.0.description>
+
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>сотканный из генов</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>Его тело теперь его собственное творение, нить за нитью сшитое в то, что он выбрал сам.</Purpose_Sig_Genewoven.degreeDatas.0.description>
+
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>укротитель чудовищ</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>Он заковывал чудовищ в цепи и остался жив. Мало что в этом мире ещё способно его напугать.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+
+  <Purpose_Sig_Erudite.degreeDatas.0.label>эрудит</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>Он вырывал у тьмы ответы, пока мир не обрёл смысл. Учиться для него теперь рефлекс.</Purpose_Sig_Erudite.degreeDatas.0.description>
+
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>пастырь</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>Он превращал врагов в семью, терпеливо, слово за словом. Люди открываются ему.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>рождённый в глубинах</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>Он высек свою мечту в живой скале. Камень поддаётся ему, как старый друг.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>соколиный глаз</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>Сотня идеальных выстрелов научила его руки неподвижности, неведомой большинству людей.</Purpose_Sig_Deadeye.degreeDatas.0.description>
+
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>повелитель дорог</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>Он прожил свою мечту на полном газу. Утомляет его лишь одно: стоять на месте.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>связанный с приливами</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>Целая жизнь у воды научила его неиссякаемому терпению.</Purpose_Sig_Tidebound.degreeDatas.0.description>
+
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>связанный со штурвалом</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>Корабль теперь отзывается ему, как второе тело. На землю он уже никогда не смотрит по-прежнему.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+
+  <Purpose_Sig_Specialist.degreeDatas.0.label>истинный специалист</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>Он сузил всю свою жизнь до одного ремесла, и это сделало его грозным.</Purpose_Sig_Specialist.degreeDatas.0.description>
+
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>закованный в сталь</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>Он заключил себя в шагающую сталь и ни разу не оглянулся. Эта тяжесть стала ему домом.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+
+  <Purpose_Sig_Archon.degreeDatas.0.label>архонт</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>Он поднялся по пси-путям выше, чем способен вынести почти любой разум, и вернулся изменившимся.</Purpose_Sig_Archon.degreeDatas.0.description>
+
 </LanguageData>

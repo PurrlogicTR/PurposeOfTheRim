@@ -70,4 +70,35 @@
   <Drive_Gardener.label>садовник</Drive_Gardener.label>
   <Drive_Gardener.description>В мире с тем, что растёт, и не в своей тарелке среди людей.</Drive_Gardener.description>
 
+  <!-- Wave 4 -->
+  <Drive_Psion.label>псионик</Drive_Psion.label>
+  <Drive_Psion.description>Слышит гул за завесой мира и хочет на него ответить.</Drive_Psion.description>
+
+  <Drive_Geneshaper.label>ваятель генов</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>Видит в собственном теле лишь черновик. Спираль генов принадлежит ему, и переписывать её ему.</Drive_Geneshaper.description>
+
+  <Drive_Scholar.label>учёный</Drive_Scholar.label>
+  <Drive_Scholar.description>Ему нужно понять, как всё устроено. Боится он лишь одного: невежества.</Drive_Scholar.description>
+
+  <Drive_Redeemer.label>искупитель</Drive_Redeemer.label>
+  <Drive_Redeemer.description>Верит, что спасти можно любого, и намерен это доказать, душа за душой.</Drive_Redeemer.description>
+
+  <Drive_Delver.label>искатель глубин</Drive_Delver.label>
+  <Drive_Delver.description>Спокойнее всего чувствует себя под горой камня. Глубины зовут его.</Drive_Delver.description>
+
+  <Drive_Sharpshooter.label>снайпер</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>Один вдох, один выстрел. Всё остальное в жизни лишь ожидание между целями.</Drive_Sharpshooter.description>
+
+  <Drive_Fisher.label>рыбак</Drive_Fisher.label>
+  <Drive_Fisher.description>Счастливее всего с леской в воде, когда никто не болтает. Улов почти не важен.</Drive_Fisher.description>
+
+  <Drive_Skyfarer.label>странник небес</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>Чаще смотрит вверх, чем по сторонам. Однажды небо станет его, а земля останется лишь воспоминанием.</Drive_Skyfarer.description>
+
+  <Drive_Juggernaut.label>джаггернаут</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>Плоть лишь помеха. Он мечтает навсегда заключить себя в шагающую сталь.</Drive_Juggernaut.description>
+
+  <Drive_Roadborn.label>дитя дороги</Drive_Roadborn.label>
+  <Drive_Roadborn.description>Не знает покоя, стоя на месте. Горизонт для него единственный дом, которому он доверяет.</Drive_Roadborn.description>
+
 </LanguageData>
