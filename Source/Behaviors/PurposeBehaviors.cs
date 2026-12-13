@@ -91,7 +91,7 @@ namespace PurposeOfTheRim
             if (target == null) return;
 
             pawn.mindState.mentalStateHandler.TryStartMentalState(
-                MurderousRage, "Purpose: a predator's hatred boiled over",
+                MurderousRage, "Purpose_MurderReason".Translate(),
                 forceWake: false, causedByMood: true, transitionSilently: false, otherPawn: target);
         }
 
