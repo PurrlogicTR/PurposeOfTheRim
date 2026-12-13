@@ -70,4 +70,50 @@
   <Purpose_Sig_Greenhand.degreeDatas.0.label>grüner Daumen</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>Unter seiner Pflege gedeihen Dinge, die für niemanden sonst gedeihen.</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
+  <!-- Wave 4 -->
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>Aszendent</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>Er beschritt die übersinnlichen Pfade bis zu ihrem Ende. Der Schleier hat sich hinter ihm nie ganz geschlossen.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+
+  <Purpose_Sig_Highborn.degreeDatas.0.label>Hochgeborener</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>Er kämpfte sich bis an die höchsten Höfe empor, und die Haltung verlässt ihn nie.</Purpose_Sig_Highborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Prophet.degreeDatas.0.label>Prophet</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>Er wurde die Stimme, auf die sein Glaube hört. Wenn er spricht, verstummen die anderen.</Purpose_Sig_Prophet.degreeDatas.0.description>
+
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>Gengewobener</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>Sein Körper ist nun sein eigenes Werk, Strang für Strang zu etwas Gewähltem vernäht.</Purpose_Sig_Genewoven.degreeDatas.0.description>
+
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>Schreckensbändiger</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>Er hat Schreckgestalten in Ketten gezwungen und überlebt. Wenig auf dieser Welt erschreckt ihn noch.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+
+  <Purpose_Sig_Erudite.degreeDatas.0.label>Universalgelehrter</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>Er rang dem Dunkel Antworten ab, bis die Welt einen Sinn ergab. Lernen ist ihm nun ein Reflex.</Purpose_Sig_Erudite.degreeDatas.0.description>
+
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>Hirte</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>Er machte aus Feinden eine Familie, ein geduldiges Wort nach dem anderen. Die Menschen öffnen sich ihm.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>Tiefgeborener</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>Er hieb seinen Traum aus dem gewachsenen Fels. Der Stein weicht ihm wie ein alter Freund.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>Meisterschütze</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>Hundert perfekte Schüsse lehrten seine Hände eine Ruhe, die die meisten Menschen nie kennenlernen.</Purpose_Sig_Deadeye.degreeDatas.0.description>
+
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>Herr der Straße</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>Er lebte seinen Traum mit Vollgas. Stillstand ist das Einzige, das ihn ermüdet.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>Gezeitengebundener</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>Ein Leben am Wasser lehrte ihn eine Geduld, die nie versiegt.</Purpose_Sig_Tidebound.degreeDatas.0.description>
+
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>Steuermann</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>Das Schiff antwortet ihm nun wie ein zweiter Körper. Er sieht den Boden nie wieder mit denselben Augen.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+
+  <Purpose_Sig_Specialist.degreeDatas.0.label>wahrer Spezialist</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>Er beschränkte sein ganzes Leben auf ein einziges Handwerk, und das machte ihn respekteinflößend.</Purpose_Sig_Specialist.degreeDatas.0.description>
+
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>Gepanzerter</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>Er schloss sich in wandelnden Stahl ein und blickte nie zurück. Das Gewicht fühlt sich wie Zuhause an.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+
+  <Purpose_Sig_Archon.degreeDatas.0.label>Archon</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>Er erklomm die übersinnlichen Pfade höher, als die meisten Geister es ertragen, und kehrte verändert zurück.</Purpose_Sig_Archon.degreeDatas.0.description>
+
 </LanguageData>

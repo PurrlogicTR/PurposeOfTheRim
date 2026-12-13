@@ -70,4 +70,35 @@
   <Drive_Gardener.label>Gärtner</Drive_Gardener.label>
   <Drive_Gardener.description>Im Frieden unter wachsenden Dingen, unbehaglich unter Menschen.</Drive_Gardener.description>
 
+  <!-- Wave 4 -->
+  <Drive_Psion.label>Psion</Drive_Psion.label>
+  <Drive_Psion.description>Hört das Brummen hinter dem Schleier der Welt und will ihm antworten.</Drive_Psion.description>
+
+  <Drive_Geneshaper.label>Genformer</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>Sieht seinen eigenen Körper als ersten Entwurf. Die Helix gehört ihm, und er wird sie umschreiben.</Drive_Geneshaper.description>
+
+  <Drive_Scholar.label>Gelehrter</Drive_Scholar.label>
+  <Drive_Scholar.description>Muss verstehen, wie alles funktioniert. Unwissenheit ist das Einzige, das er fürchtet.</Drive_Scholar.description>
+
+  <Drive_Redeemer.label>Erlöser</Drive_Redeemer.label>
+  <Drive_Redeemer.description>Glaubt, dass niemand verloren ist, und will es beweisen, eine Seele nach der anderen.</Drive_Redeemer.description>
+
+  <Drive_Delver.label>Tiefengräber</Drive_Delver.label>
+  <Drive_Delver.description>Fühlt sich unter einem Berg aus Stein am sichersten. Die Tiefen rufen ihn.</Drive_Delver.description>
+
+  <Drive_Sharpshooter.label>Scharfschütze</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>Ein Atemzug, ein Schuss. Alles andere im Leben ist nur Warten zwischen zwei Zielen.</Drive_Sharpshooter.description>
+
+  <Drive_Fisher.label>Fischer</Drive_Fisher.label>
+  <Drive_Fisher.description>Am glücklichsten mit einer Schnur im Wasser und niemandem, der redet. Der Fang ist fast Nebensache.</Drive_Fisher.description>
+
+  <Drive_Skyfarer.label>Himmelsfahrer</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>Blickt öfter nach oben als um sich. Eines Tages wird der Himmel ihm gehören und der Boden nur noch eine Erinnerung sein.</Drive_Skyfarer.description>
+
+  <Drive_Juggernaut.label>Juggernaut</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>Fleisch ist eine Schwachstelle. Er träumt davon, sich für immer in wandelnden Stahl einzuschließen.</Drive_Juggernaut.description>
+
+  <Drive_Roadborn.label>Kind der Landstraße</Drive_Roadborn.label>
+  <Drive_Roadborn.description>Findet im Stillstand nie Frieden. Der Horizont ist das einzige Zuhause, dem er vertraut.</Drive_Roadborn.description>
+
 </LanguageData>
