@@ -19,7 +19,7 @@
   <Purpose_Letter_NightmareLabel>Cauchemar</Purpose_Letter_NightmareLabel>
   <Purpose_Letter_NightmareText>{PAWN} vient de vivre sa pire peur : {FEAR}.</Purpose_Letter_NightmareText>
   <Purpose_Letter_ScarLabel>Quelque chose s'est brisé</Purpose_Letter_ScarLabel>
-  <Purpose_Letter_ScarText>{PAWN} n'en est pas sorti indemne, et le changement n'a rien de bon : {SCAR}.</Purpose_Letter_ScarText>
+  <Purpose_Letter_ScarText>Cette épreuve a changé {PAWN}, et pas en bien : {SCAR}.</Purpose_Letter_ScarText>
 
   <!-- Onglet -->
   <Purpose_NoInnerLife>Aucune vie intérieure enregistrée pour l'instant.</Purpose_NoInnerLife>
