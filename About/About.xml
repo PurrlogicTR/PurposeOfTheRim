@@ -10,13 +10,13 @@
     <li>1.7</li>
   </supportedVersions>
 
-  <description>Gives colonists personal ambitions and fears. Each colonist receives one drive, one life arc, one medium goal, two small goals, and one nightmare.
+  <description>Gives colonists personal ambitions and fears. Each colonist receives one drive, one life dream, one milestone, two personal goals, and one nightmare.
 
-The Aspiration tab explains how to finish each revealed goal and shows its progress. Medium and small goals renew after completion, while finished goals remain in the pawn's history. Life arcs begin hidden and grant a signature trait when completed.
+The Purpose tab explains how to finish each revealed goal and shows its progress. Milestones and personal goals renew after completion, while finished goals remain in the pawn's history. Life dreams begin hidden and grant a signature trait when fulfilled.
 
 Ignoring a goal has no penalty. Nightmares react to events in play and may leave a lasting scar.
 
-Supports Royalty, Ideology, Biotech, Anomaly, and Odyssey. Optional integrations use reflection and fail closed when their mod is absent. Purpose uses Harmony Postfix patches and checks objectives once per in-game hour. Requires Harmony.</description>
+Supports Royalty, Ideology, Biotech, Anomaly, and Odyssey. Goals tied to other mods only appear when those mods are active. Goals are checked once per in-game hour, so the mod stays light. Can be added to an existing save. Requires Harmony.</description>
 
   <modDependencies>
     <li>
