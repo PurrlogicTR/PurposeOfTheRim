@@ -71,6 +71,29 @@ namespace PurposeOfTheRim.Tests
             Assert.Contains("StatDefOf.Fertility != null", source);
         }
 
+        [Fact]
+        public void AspirationTabDoesNotAllocateListsOrBuildLabelsEveryFrame()
+        {
+            // FillTab tourne a chaque frame tant que l'onglet est ouvert.
+            string tab = LoadSource("UI", "ITab_Pawn_Purpose.cs");
+            string fillTab = Between(tab, "protected override void FillTab()", "// ---- Mesures ----");
+            string draw = Between(tab, "// ---- Rendu ----", "// Icone si presente");
+
+            Assert.DoesNotContain("new List<", fillTab);
+            Assert.Contains("RefreshLayout(pawn, pp, width);", fillTab);
+            Assert.DoesNotContain("\"Purpose_Tier_\" +", draw);
+            Assert.DoesNotContain("rarity.Label()", draw);
+            Assert.DoesNotContain(".Translate().CapitalizeFirst()", draw);
+        }
+
+        private static string Between(string text, string start, string end)
+        {
+            int from = text.IndexOf(start, StringComparison.Ordinal);
+            int to = text.IndexOf(end, from + 1, StringComparison.Ordinal);
+            Assert.True(from >= 0 && to > from, start + " .. " + end);
+            return text.Substring(from, to - from);
+        }
+
         private static string LoadSource(params string[] parts)
             => File.ReadAllText(parts.Aggregate(
                 Path.Combine(RepositoryRoot, "Source"), Path.Combine));

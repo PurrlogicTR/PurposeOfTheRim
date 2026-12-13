@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -30,6 +31,32 @@ namespace PurposeOfTheRim
         private const float ConditionGap = 2f;
         private const float ProgressGap = 8f;
         private const float ProgressBarHeight = 18f;
+
+        // FillTab tourne a chaque frame tant que l'onglet est ouvert. La mise en page et les
+        // textes des workers sont gardes jusqu'au prochain changement visible (autre pawn,
+        // objectif ajoute, revele ou accompli) et rafraichis sinon toutes les RefreshFrames
+        // frames : aucune allocation par frame.
+        private const int RefreshFrames = 30;
+        private Pawn layoutPawn;
+        private int layoutSignature;
+        private float layoutWidth;
+        private int layoutNextFrame;
+        private float driveH;
+        private float nmH;
+        private float layoutTotal;
+        private readonly List<float> objHeights = new List<float>();
+        private readonly List<float> objProg = new List<float>();
+        private readonly List<string> objLabel = new List<string>();
+        private readonly List<string> objRequirement = new List<string>();
+        private readonly List<int> activeObjectives = new List<int>();
+        private readonly List<int> completedObjectives = new List<int>();
+
+        // Libelles fixes traduits une fois par langue, plus de concatenation par frame.
+        private static LoadedLanguage labelsLanguage;
+        private static readonly string[] tierLabels = new string[Enum.GetValues(typeof(ObjectiveTier)).Length];
+        private static readonly float[] tierWidths = new float[tierLabels.Length];
+        private static readonly string[] rarityLabels = new string[Enum.GetValues(typeof(PurposeRarity)).Length];
+        private static string fulfilledLabel;
 
         public ITab_Pawn_Purpose()
         {
@@ -72,47 +99,10 @@ namespace PurposeOfTheRim
 
             float width = outer.width - 16f;
 
-            // Pre-calcul de la mise en page (progression evaluee une seule fois par objectif).
-            float driveH = DriveCardHeight(pp.drive, width);
-            var objHeights = new List<float>();
-            var objProg = new List<float>();
-            var objLabel = new List<string>();
-            var objRequirement = new List<string>();
-            var activeObjectives = new List<int>();
-            var completedObjectives = new List<int>();
-            foreach (var os in pp.objectives)
-            {
-                if (os?.def == null)
-                {
-                    objHeights.Add(0f);
-                    objProg.Add(-1f);
-                    objLabel.Add(null);
-                    objRequirement.Add(null);
-                    continue;
-                }
-                float prog = (os.revealed && !os.completed) ? (os.def.Worker?.Progress(pawn, os) ?? -1f) : -1f;
-                string pl = (os.revealed && !os.completed) ? os.def.Worker?.ProgressLabel(pawn, os) : null;
-                string requirement = os.revealed ? os.def.Worker?.RequirementLabel(pawn, os) : null;
-                objProg.Add(prog);
-                objLabel.Add(pl);
-                objRequirement.Add(requirement);
-                objHeights.Add(ObjectiveCardHeight(os, width, prog, pl, requirement));
-                if (os.completed) completedObjectives.Add(objHeights.Count - 1);
-                else activeObjectives.Add(objHeights.Count - 1);
-            }
-            float nmH = pp.nightmare?.def != null ? NightmareCardHeight(pp.nightmare, width) : 0f;
+            EnsureLabels();
+            RefreshLayout(pawn, pp, width);
 
-            float total = driveH + 10f + 20f;
-            foreach (int i in activeObjectives) total += objHeights[i] + Gap;
-            if (completedObjectives.Count > 0)
-            {
-                total += 24f;
-                foreach (int i in completedObjectives) total += objHeights[i] + Gap;
-            }
-            if (nmH > 0f) total += nmH + Gap;
-            total += 12f;
-
-            Rect view = new Rect(0f, 0f, width, Mathf.Max(total, outer.height));
+            Rect view = new Rect(0f, 0f, width, Mathf.Max(layoutTotal, outer.height));
             Widgets.BeginScrollView(outer, ref scrollPos, view);
             float y = 0f;
 
@@ -162,6 +152,96 @@ namespace PurposeOfTheRim
 
         // ---- Mesures ----
 
+        private void RefreshLayout(Pawn pawn, PawnPurpose pp, float width)
+        {
+            int signature = LayoutSignature(pp);
+            if (pawn == layoutPawn && signature == layoutSignature && width == layoutWidth
+                && objHeights.Count == pp.objectives.Count && Time.frameCount < layoutNextFrame)
+                return;
+
+            // Progression evaluee une seule fois par objectif et par rafraichissement.
+            driveH = DriveCardHeight(pp.drive, width);
+            objHeights.Clear();
+            objProg.Clear();
+            objLabel.Clear();
+            objRequirement.Clear();
+            activeObjectives.Clear();
+            completedObjectives.Clear();
+            foreach (var os in pp.objectives)
+            {
+                if (os?.def == null)
+                {
+                    objHeights.Add(0f);
+                    objProg.Add(-1f);
+                    objLabel.Add(null);
+                    objRequirement.Add(null);
+                    continue;
+                }
+                float prog = (os.revealed && !os.completed) ? (os.def.Worker?.Progress(pawn, os) ?? -1f) : -1f;
+                string pl = (os.revealed && !os.completed) ? os.def.Worker?.ProgressLabel(pawn, os) : null;
+                string requirement = os.revealed ? os.def.Worker?.RequirementLabel(pawn, os) : null;
+                objProg.Add(prog);
+                objLabel.Add(pl);
+                objRequirement.Add(requirement);
+                objHeights.Add(ObjectiveCardHeight(os, width, prog, pl, requirement));
+                if (os.completed) completedObjectives.Add(objHeights.Count - 1);
+                else activeObjectives.Add(objHeights.Count - 1);
+            }
+            nmH = pp.nightmare?.def != null ? NightmareCardHeight(pp.nightmare, width) : 0f;
+
+            float total = driveH + 10f + 20f;
+            foreach (int i in activeObjectives) total += objHeights[i] + Gap;
+            if (completedObjectives.Count > 0)
+            {
+                total += 24f;
+                foreach (int i in completedObjectives) total += objHeights[i] + Gap;
+            }
+            if (nmH > 0f) total += nmH + Gap;
+            layoutTotal = total + 12f;
+
+            // Cle posee en dernier : une mesure qui leve est retentee a la frame suivante.
+            layoutPawn = pawn;
+            layoutSignature = signature;
+            layoutWidth = width;
+            layoutNextFrame = Time.frameCount + RefreshFrames;
+        }
+
+        // Change des qu'un objectif est ajoute, retire, revele ou accompli, ou que le drive
+        // ou le cauchemar change : la carte concernee se redessine sans attendre.
+        private static int LayoutSignature(PawnPurpose pp)
+        {
+            unchecked
+            {
+                int sig = pp.drive?.GetHashCode() ?? 0;
+                foreach (var os in pp.objectives)
+                {
+                    sig = sig * 31 + (os?.GetHashCode() ?? 0);
+                    sig = sig * 4 + (os == null ? 0 : (os.revealed ? 1 : 0) | (os.completed ? 2 : 0));
+                }
+                var nm = pp.nightmare;
+                sig = sig * 31 + (nm?.GetHashCode() ?? 0);
+                return sig * 2 + (nm != null && nm.revealed ? 1 : 0);
+            }
+        }
+
+        private static void EnsureLabels()
+        {
+            if (fulfilledLabel != null && labelsLanguage == LanguageDatabase.activeLanguage) return;
+            labelsLanguage = LanguageDatabase.activeLanguage;
+
+            GameFont prev = Text.Font;
+            Text.Font = GameFont.Tiny;
+            foreach (ObjectiveTier tier in Enum.GetValues(typeof(ObjectiveTier)))
+            {
+                tierLabels[(int)tier] = ("Purpose_Tier_" + tier).Translate();
+                tierWidths[(int)tier] = Text.CalcSize(tierLabels[(int)tier]).x + 4f;
+            }
+            Text.Font = prev;
+            foreach (PurposeRarity rarity in Enum.GetValues(typeof(PurposeRarity)))
+                rarityLabels[(int)rarity] = rarity.Label().CapitalizeFirst();
+            fulfilledLabel = "✓ " + "Purpose_Fulfilled".Translate().CapitalizeFirst();
+        }
+
         private static float TextH(string s, float w, GameFont font)
         {
             GameFont prev = Text.Font;
@@ -171,17 +251,9 @@ namespace PurposeOfTheRim
             return h;
         }
 
-        private static string TierLabel(ObjectiveTier tier)
-            => ("Purpose_Tier_" + tier).Translate();
+        private static string TierLabel(ObjectiveTier tier) => tierLabels[(int)tier];
 
-        private static float TierTagWidth(ObjectiveTier tier)
-        {
-            GameFont prev = Text.Font;
-            Text.Font = GameFont.Tiny;
-            float w = Text.CalcSize(TierLabel(tier)).x + 4f;
-            Text.Font = prev;
-            return w;
-        }
+        private static float TierTagWidth(ObjectiveTier tier) => tierWidths[(int)tier];
 
         private float DriveCardHeight(DriveDef drive, float width)
         {
@@ -254,7 +326,7 @@ namespace PurposeOfTheRim
 
             Text.Font = GameFont.Tiny;
             GUI.color = accent;
-            Widgets.Label(new Rect(tx, yy, tw, 16f), drive.rarity.Label().CapitalizeFirst());
+            Widgets.Label(new Rect(tx, yy, tw, 16f), rarityLabels[(int)drive.rarity]);
             yy += 16f;
 
             if (!drive.description.NullOrEmpty())
@@ -330,7 +402,7 @@ namespace PurposeOfTheRim
             if (os.completed)
             {
                 GUI.color = Good;
-                Widgets.Label(new Rect(tx, by, tw, 20f), "✓ " + "Purpose_Fulfilled".Translate().CapitalizeFirst());
+                Widgets.Label(new Rect(tx, by, tw, 20f), fulfilledLabel);
                 GUI.color = Color.white;
                 return;
             }
