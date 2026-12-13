@@ -39,6 +39,15 @@ namespace PurposeOfTheRim.Tests
             Assert.Contains("PurposeUtil.ShouldForget(kv.Key)", tracker.Substring(saving, look - saving));
         }
 
+        [Fact]
+        public void ToastQueueIsClearedWhenAGameStartsOrLoads()
+        {
+            string tracker = LoadSource("GameComponent_PurposeTracker.cs");
+
+            Assert.Contains("public override void FinalizeInit()", tracker);
+            Assert.Contains("PurposeNotify.Clear();", tracker);
+        }
+
         private static string LoadSource(params string[] parts)
             => File.ReadAllText(parts.Aggregate(
                 Path.Combine(RepositoryRoot, "Source"), Path.Combine));

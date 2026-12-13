@@ -43,6 +43,14 @@ namespace PurposeOfTheRim
             PurposeEngine.Tick(this);
         }
 
+        // Les bandeaux sont statiques : sans ce nettoyage, ceux de la partie precedente (et
+        // leurs pawns) s'afficheraient dans la partie chargee ou nouvelle.
+        public override void FinalizeInit()
+        {
+            base.FinalizeInit();
+            PurposeNotify.Clear();
+        }
+
         public override void ExposeData()
         {
             // Un pawn detruit entre deux purges horaires ne se resout plus au chargement
