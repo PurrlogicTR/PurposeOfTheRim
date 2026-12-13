@@ -37,6 +37,9 @@ With Trauma of the Rim, drives follow each colonist's hidden personality. Withou
 Optional goals for Vehicle Framework, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Fishing Expanded and Vanilla Factions Expanded - Pirates.
 Light on performance: goals are checked once per in-game hour.
 
+[h2]Languages[/h2]
+English and French. German, Spanish, Russian, Japanese and Simplified Chinese are machine-translated: corrections are welcome on GitHub.
+
 [h2]For modders[/h2]
 Drives, goals and nightmares can be added in plain XML. The guide is in docs/MODDING.md on GitHub.
 
@@ -68,6 +71,9 @@ Les objectifs de Royalty, Ideology, Biotech, Anomaly et Odyssey n'apparaissent q
 Avec Trauma of the Rim, les moteurs suivent la personnalité cachée de chaque colon. Sans lui, ils suivent ses traits.
 Objectifs optionnels pour Vehicle Framework, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Fishing Expanded et Vanilla Factions Expanded - Pirates.
 Léger pour les performances : les objectifs sont vérifiés une fois par heure de jeu.
+
+[h2]Langues[/h2]
+Anglais et français. L'allemand, l'espagnol, le russe, le japonais et le chinois simplifié sont traduits automatiquement : les corrections sont bienvenues sur GitHub.
 
 [h2]Pour les moddeurs[/h2]
 Moteurs, objectifs et cauchemars s'ajoutent en XML pur. Le guide se trouve dans docs/MODDING.md sur GitHub.
