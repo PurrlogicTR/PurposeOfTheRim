@@ -20,6 +20,7 @@
   <Purpose_Letter_NightmareText>{PAWN} hat gerade die tiefste Angst durchlebt: {FEAR}.</Purpose_Letter_NightmareText>
   <Purpose_Letter_ScarLabel>Etwas ist zerbrochen</Purpose_Letter_ScarLabel>
   <Purpose_Letter_ScarText>{PAWN} ging verändert daraus hervor, und nicht zum Guten: {SCAR}.</Purpose_Letter_ScarText>
+  <Purpose_MurderReason>Der Hass des Raubtiers ist übergekocht.</Purpose_MurderReason>
 
   <!-- Reiter -->
   <Purpose_NoInnerLife>Noch kein Innenleben erfasst.</Purpose_NoInnerLife>

@@ -20,6 +20,7 @@
   <Purpose_Letter_NightmareText>{PAWN} acaba de vivir su miedo más profundo: {FEAR}.</Purpose_Letter_NightmareText>
   <Purpose_Letter_ScarLabel>Algo se ha roto</Purpose_Letter_ScarLabel>
   <Purpose_Letter_ScarText>{PAWN} salió de aquello cambiado, y no para bien: {SCAR}.</Purpose_Letter_ScarText>
+  <Purpose_MurderReason>El odio del depredador terminó por desbordarse.</Purpose_MurderReason>
 
   <!-- Pestaña -->
   <Purpose_NoInnerLife>Ninguna vida interior registrada por ahora.</Purpose_NoInnerLife>

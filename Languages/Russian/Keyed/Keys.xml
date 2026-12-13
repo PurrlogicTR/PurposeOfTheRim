@@ -20,6 +20,7 @@
   <Purpose_Letter_NightmareText>{PAWN} только что пережил свой самый глубокий страх: {FEAR}.</Purpose_Letter_NightmareText>
   <Purpose_Letter_ScarLabel>Что-то надломилось</Purpose_Letter_ScarLabel>
   <Purpose_Letter_ScarText>{PAWN} вышел из этого изменившимся, и не к лучшему: {SCAR}.</Purpose_Letter_ScarText>
+  <Purpose_MurderReason>Ненависть хищника вырвалась наружу.</Purpose_MurderReason>
 
   <!-- ITab -->
   <Purpose_NoInnerLife>Внутренняя жизнь пока не записана.</Purpose_NoInnerLife>
