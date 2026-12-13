@@ -22,7 +22,7 @@ namespace PurposeOfTheRim
             // Liste de purge reutilisee : aucune allocation quand rien n'est a retirer.
             purgeBuffer.Clear();
             foreach (var kv in comp.All)
-                if (kv.Key == null || kv.Key.Destroyed || !PurposeUtil.IsOurs(kv.Key))
+                if (PurposeUtil.ShouldForget(kv.Key))
                     purgeBuffer.Add(kv.Key);
             for (int i = 0; i < purgeBuffer.Count; i++)
                 comp.Remove(purgeBuffer[i]);

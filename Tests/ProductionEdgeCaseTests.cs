@@ -23,6 +23,22 @@ namespace PurposeOfTheRim.Tests
             Assert.Contains("p.IsSlave && p.Faction != null && p.Faction.IsPlayer", util);
         }
 
+        [Fact]
+        public void HourlyPurgeAndSaveShareTheForgetRule()
+        {
+            string util = LoadSource("Core", "PurposeUtil.cs");
+            string engine = LoadSource("Core", "PurposeEngine.cs");
+            string tracker = LoadSource("GameComponent_PurposeTracker.cs");
+
+            Assert.Contains("public static bool ShouldForget(Pawn p) => p == null || p.Destroyed || !IsOurs(p);", util);
+            Assert.Contains("PurposeUtil.ShouldForget(kv.Key)", engine);
+            // Un pawn detruit entre deux purges ne doit pas finir en cle nulle au chargement.
+            int saving = tracker.IndexOf("Scribe.mode == LoadSaveMode.Saving", StringComparison.Ordinal);
+            int look = tracker.IndexOf("Scribe_Collections.Look(ref data", StringComparison.Ordinal);
+            Assert.True(saving >= 0 && look > saving, "the save-time purge must run before the dictionary is written");
+            Assert.Contains("PurposeUtil.ShouldForget(kv.Key)", tracker.Substring(saving, look - saving));
+        }
+
         private static string LoadSource(params string[] parts)
             => File.ReadAllText(parts.Aggregate(
                 Path.Combine(RepositoryRoot, "Source"), Path.Combine));

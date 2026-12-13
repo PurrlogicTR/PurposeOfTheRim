@@ -44,6 +44,10 @@ namespace PurposeOfTheRim
         private static bool IsSlaveOfColony(Pawn p)
             => p.IsSlave && p.Faction != null && p.Faction.IsPlayer && !p.IsSubhuman;
 
+        // Entree a oublier : pawn detruit (sa reference ne se resout plus au chargement) ou
+        // qui n'est plus a nous. Partage par la purge horaire et la sauvegarde.
+        public static bool ShouldForget(Pawn p) => p == null || p.Destroyed || !IsOurs(p);
+
         // "Suivi" : a nous ET present sur une map. Seuls les suivis sont traites (assignation,
         // lettres, comportements). Exclut les pawns hors map (monde, quetes, caravanes) : on
         // ne declenche jamais sur quelqu'un qu'on ne peut pas localiser.

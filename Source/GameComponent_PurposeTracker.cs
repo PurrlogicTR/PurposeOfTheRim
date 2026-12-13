@@ -45,6 +45,16 @@ namespace PurposeOfTheRim
 
         public override void ExposeData()
         {
+            // Un pawn detruit entre deux purges horaires ne se resout plus au chargement
+            // ("Null key while loading dictionary") : on applique la purge avant d'ecrire.
+            if (Scribe.mode == LoadSaveMode.Saving && data != null)
+            {
+                var forgotten = new List<Pawn>();
+                foreach (var kv in data)
+                    if (PurposeUtil.ShouldForget(kv.Key)) forgotten.Add(kv.Key);
+                for (int i = 0; i < forgotten.Count; i++)
+                    data.Remove(forgotten[i]);
+            }
             Scribe_Collections.Look(ref data, "data", LookMode.Reference, LookMode.Deep,
                 ref scribeKeys, ref scribeVals);
             if (Scribe.mode == LoadSaveMode.PostLoadInit && data == null)
