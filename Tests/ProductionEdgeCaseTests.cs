@@ -1,6 +1,7 @@
 using System;
 using System.IO;
 using System.Linq;
+using System.Text.RegularExpressions;
 using Xunit;
 
 namespace PurposeOfTheRim.Tests
@@ -84,6 +85,32 @@ namespace PurposeOfTheRim.Tests
             Assert.DoesNotContain("\"Purpose_Tier_\" +", draw);
             Assert.DoesNotContain("rarity.Label()", draw);
             Assert.DoesNotContain(".Translate().CapitalizeFirst()", draw);
+        }
+
+        [Fact]
+        public void OnePawnFailureDoesNotSkipTheRestOfTheHourlyPass()
+        {
+            // GameComponentUtility attrape l'exception mais saute tout le reste du passage.
+            string engine = LoadSource("Core", "PurposeEngine.cs");
+            string tick = Between(engine, "public static void Tick(", "private static void ProcessPawn(");
+            string assign = Between(engine, "private static void AssignMissingColonists(", "public static void DebugComplete(");
+
+            Assert.Contains("ProcessPawn(pawn, pp, now);", tick);
+            Assert.Contains("catch (Exception e)", tick);
+            Assert.Contains("catch (Exception e)", assign);
+        }
+
+        [Fact]
+        public void DeathHookNeverThrowsIntoPawnKill()
+        {
+            string patch = LoadSource("HarmonyPatches", "Patch_PawnKill.cs");
+            int tryAt = Regex.Match(patch, @"\btry\b").Index;
+            int notify = patch.IndexOf("PurposeEngine.NotifyEvent", StringComparison.Ordinal);
+            int grief = patch.IndexOf("PurposeBehaviors.OnColonistDeath", StringComparison.Ordinal);
+            int catchAt = patch.IndexOf("catch (Exception", StringComparison.Ordinal);
+
+            Assert.True(tryAt > 0 && tryAt < notify && notify < grief && grief < catchAt,
+                "the death hook must run inside a try/catch");
         }
 
         private static string Between(string text, string start, string end)

@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -40,64 +41,83 @@ namespace PurposeOfTheRim
                 PawnPurpose pp = kv.Value;
                 if (pawn == null || pawn.Dead || pp == null || !pawn.IsColonist) continue;
 
-                // Vehicle Framework place les occupants dans un ThingOwner et les despawn.
-                // On echantillonne uniquement les workers explicitement compatibles, puis
-                // on attend le retour sur map pour revelation, accomplissement et lettres.
-                if (!pawn.Spawned)
+                // Le jeu attrape l'exception d'un GameComponentTick mais saute alors tout le
+                // reste du passage : un pawn en echec privait les suivants de leur heure.
+                try
                 {
-                    foreach (var os in pp.objectives)
-                        if (!os.completed && os.def?.Worker?.CanSampleUnspawned == true)
-                            os.def.Worker.SampleTick(pawn, os);
-                    continue;
+                    ProcessPawn(pawn, pp, now);
                 }
-
-                MigrateObjectiveSlots(pawn, pp, now);
-
-                foreach (var os in pp.objectives)
+                catch (Exception e)
                 {
-                    if (os.def == null) continue;
+                    ReportPawnFailure("hourly update", pawn, e);
+                }
+            }
+        }
 
-                    if (!os.completed)
-                        os.def.Worker?.SampleTick(pawn, os);
+        private static void ProcessPawn(Pawn pawn, PawnPurpose pp, int now)
+        {
+            // Vehicle Framework place les occupants dans un ThingOwner et les despawn.
+            // On echantillonne uniquement les workers explicitement compatibles, puis
+            // on attend le retour sur map pour revelation, accomplissement et lettres.
+            if (!pawn.Spawned)
+            {
+                foreach (var os in pp.objectives)
+                    if (!os.completed && os.def?.Worker?.CanSampleUnspawned == true)
+                        os.def.Worker.SampleTick(pawn, os);
+                return;
+            }
 
-                    if (!os.revealed && os.def.revealAfterTicks > 0
-                        && now - os.assignedTick >= os.def.revealAfterTicks)
-                    {
-                        os.revealed = true;
-                        // Les objectifs caches passent par le chemin normal de recompense.
-                        if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
-                        {
-                            os.completed = true;
-                            Complete(pawn, os);
-                        }
-                        else
-                        {
-                            Reveal(pawn, os.def.label);
-                        }
-                        continue;
-                    }
+            MigrateObjectiveSlots(pawn, pp, now);
 
-                    if (!os.completed && os.revealed && os.def.Worker != null
-                        && os.def.Worker.IsComplete(pawn, os))
+            foreach (var os in pp.objectives)
+            {
+                if (os.def == null) continue;
+
+                if (!os.completed)
+                    os.def.Worker?.SampleTick(pawn, os);
+
+                if (!os.revealed && os.def.revealAfterTicks > 0
+                    && now - os.assignedTick >= os.def.revealAfterTicks)
+                {
+                    os.revealed = true;
+                    // Les objectifs caches passent par le chemin normal de recompense.
+                    if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
                     {
                         os.completed = true;
                         Complete(pawn, os);
                     }
+                    else
+                    {
+                        Reveal(pawn, os.def.label);
+                    }
+                    continue;
                 }
 
-                RefillObjectives(pawn, pp, ObjectiveTier.Medium, now);
-                RefillObjectives(pawn, pp, ObjectiveTier.Small, now);
-
-                var nm = pp.nightmare;
-                if (nm?.def?.Worker != null && !nm.triggered
-                    && nm.def.Worker.IsTriggered(pawn, PurposeContext.Tick))
+                if (!os.completed && os.revealed && os.def.Worker != null
+                    && os.def.Worker.IsComplete(pawn, os))
                 {
-                    TriggerNightmare(pawn, pp);
+                    os.completed = true;
+                    Complete(pawn, os);
                 }
-
-                PurposeBehaviors.TickAll(pawn, pp);
             }
+
+            RefillObjectives(pawn, pp, ObjectiveTier.Medium, now);
+            RefillObjectives(pawn, pp, ObjectiveTier.Small, now);
+
+            var nm = pp.nightmare;
+            if (nm?.def?.Worker != null && !nm.triggered
+                && nm.def.Worker.IsTriggered(pawn, PurposeContext.Tick))
+            {
+                TriggerNightmare(pawn, pp);
+            }
+
+            PurposeBehaviors.TickAll(pawn, pp);
         }
+
+        // Une erreur par pawn et par etape, une seule fois : visible sans inonder le log.
+        private static void ReportPawnFailure(string stage, Pawn pawn, Exception e)
+            => Log.ErrorOnce($"[Purpose of the Rim] {stage} failed for {pawn.ThingID}: {e}",
+                pawn.thingIDNumber ^ stage.GetHashCode());
 
         // Declenche depuis un evenement externe (ex: mort d'un proche) via le moteur.
         public static void NotifyEvent(PurposeContext ctx)
@@ -122,8 +142,16 @@ namespace PurposeOfTheRim
                 foreach (var p in map.mapPawns.AllPawnsSpawned)
                 {
                     if (comp.Has(p) || !PurposeUtil.IsTracked(p) || p.story == null) continue;
-                    var pp = PurposeGenerator.Generate(p);
-                    if (pp != null) comp.Set(p, pp);
+                    // Avant le traitement : une generation qui leve bloquait toute la colonie.
+                    try
+                    {
+                        var pp = PurposeGenerator.Generate(p);
+                        if (pp != null) comp.Set(p, pp);
+                    }
+                    catch (Exception e)
+                    {
+                        ReportPawnFailure("purpose generation", p, e);
+                    }
                 }
             }
         }

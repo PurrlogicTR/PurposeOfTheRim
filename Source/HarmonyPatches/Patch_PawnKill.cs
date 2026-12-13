@@ -1,3 +1,4 @@
+using System;
 using HarmonyLib;
 using Verse;
 
@@ -16,8 +17,17 @@ namespace PurposeOfTheRim
             // d'animal / mecanoide / insecte (path tres chaud en raid ou en chasse).
             if (dead?.RaceProps == null || !dead.RaceProps.Humanlike) return;
 
-            PurposeEngine.NotifyEvent(new PurposeContext { eventTag = "death", otherPawn = dead });
-            PurposeBehaviors.OnColonistDeath(dead);
+            // Postfix sur un chemin vanilla : une erreur du mod ne doit jamais remonter
+            // dans l'appelant de Pawn.Kill (degats, raid, execution).
+            try
+            {
+                PurposeEngine.NotifyEvent(new PurposeContext { eventTag = "death", otherPawn = dead });
+                PurposeBehaviors.OnColonistDeath(dead);
+            }
+            catch (Exception e)
+            {
+                Log.ErrorOnce("[Purpose of the Rim] death hook failed: " + e, 0x5D3A7B);
+            }
         }
     }
 }
