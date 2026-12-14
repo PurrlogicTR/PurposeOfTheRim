@@ -85,4 +85,7 @@
   <Purpose_Requirement_Wealth>コロニー資産を{TARGET}まで増やす。</Purpose_Requirement_Wealth>
   <Purpose_Requirement_Xenogenes>異種遺伝子を{TARGET}個持つ。</Purpose_Requirement_Xenogenes>
 
+  <!-- completion -->
+  <Purpose_MurderReason>捕食者の憎しみが煮えたぎってあふれ出した。</Purpose_MurderReason>
+
 </LanguageData>

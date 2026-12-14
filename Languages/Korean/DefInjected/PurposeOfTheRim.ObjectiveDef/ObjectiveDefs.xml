@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Purpose_Arc_Archon.label>정신감응의 길을 끝까지 오르기</Purpose_Arc_Archon.label>
+  <Purpose_Arc_Consul.label>최고위 귀족의 반열에 오르기</Purpose_Arc_Consul.label>
+  <Purpose_Arc_Deadeye.label>불가능한 한 발을 명중시키기</Purpose_Arc_Deadeye.label>
+  <Purpose_Arc_Delver.label>바위에서 왕국을 일구기</Purpose_Arc_Delver.label>
+  <Purpose_Arc_Fisher.label>낚싯대와 낚싯줄로 살아가기</Purpose_Arc_Fisher.label>
+  <Purpose_Arc_Geneshaper.label>자신의 육신을 다시 쓰기</Purpose_Arc_Geneshaper.label>
+  <Purpose_Arc_Prophet.label>신앙의 목소리가 되기</Purpose_Arc_Prophet.label>
+  <Purpose_Arc_Psion.label>초월공학 지성과 교감하기</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Redeemer.label>적을 가족으로 만들기</Purpose_Arc_Redeemer.label>
+  <Purpose_Arc_Roadborn.label>평생을 길 위에서 살기</Purpose_Arc_Roadborn.label>
+  <Purpose_Arc_Scholar.label>세상의 비밀을 풀어내기</Purpose_Arc_Scholar.label>
+  <Purpose_Arc_Skyfarer.label>조타륜과 하나가 되기</Purpose_Arc_Skyfarer.label>
+  <Purpose_Arc_Specialist.label>진정한 전문가로 인정받기</Purpose_Arc_Specialist.label>
+  <Purpose_Arc_Suppressor.label>공포의 존재를 산 채로 끌어내리기</Purpose_Arc_Suppressor.label>
+  <Purpose_Arc_Warcasket.label>살아 있는 요새가 되기</Purpose_Arc_Warcasket.label>
+  <Purpose_Minor_Aurora.label>하늘이 불타오르는 것을 보기</Purpose_Minor_Aurora.label>
+  <Purpose_Minor_Catharsis.label>진정한 카타르시스를 느끼기</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_CheatDeath.label>죽음에서 돌아오기</Purpose_Minor_CheatDeath.label>
+  <Purpose_Minor_Construct.label>자기 손으로 짓기</Purpose_Minor_Construct.label>
+  <Purpose_Minor_Cook.label>요리 백 끼 만들기</Purpose_Minor_Cook.label>
+  <Purpose_Minor_Drive.label>운전대를 잡기</Purpose_Minor_Drive.label>
+  <Purpose_Minor_Faithful.label>흔들리지 않는 신념에 이르기</Purpose_Minor_Faithful.label>
+  <Purpose_Minor_FirstEntity.label>공포의 존재 하나를 처치하기</Purpose_Minor_FirstEntity.label>
+  <Purpose_Minor_Fishing.label>낚시의 인내를 배우기</Purpose_Minor_Fishing.label>
+  <Purpose_Minor_Harvest.label>풍성한 수확을 거두기</Purpose_Minor_Harvest.label>
+  <Purpose_Minor_Hunt.label>사냥꾼으로서 실력을 증명하기</Purpose_Minor_Hunt.label>
+  <Purpose_Minor_Luciferium.label>기계입자의 악마를 받아들이기</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_Mechlink.label>메카링크와 결속하기</Purpose_Minor_Mechlink.label>
+  <Purpose_Minor_Mine.label>땅속 깊이 파 들어가기</Purpose_Minor_Mine.label>
+  <Purpose_Minor_Psylink.label>정신감응 연결을 일깨우기</Purpose_Minor_Psylink.label>
+  <Purpose_Minor_Recruit.label>적을 내 편으로 만들기</Purpose_Minor_Recruit.label>
+  <Purpose_Minor_Tame.label>야생 동물 길들이기</Purpose_Minor_Tame.label>
+  <Purpose_Minor_Tend.label>부상자를 돌보기</Purpose_Minor_Tend.label>
+  <Purpose_Minor_Title.label>궁정에 자리를 얻기</Purpose_Minor_Title.label>
+  <Purpose_Minor_Vacskin.label>진공을 견딜 수 있게 만들기</Purpose_Minor_Vacskin.label>
+  <Purpose_Arc_Healer.label>모두를 구하기</Purpose_Arc_Healer.label>
+  <Purpose_Arc_Predator.label>전쟁의 전설이 되기</Purpose_Arc_Predator.label>
+  <Purpose_Arc_Bond.label>진정으로 사랑받기</Purpose_Arc_Bond.label>
+  <Purpose_Arc_Loner.label>홀로 기예를 통달하기</Purpose_Arc_Loner.label>
+  <Purpose_Arc_Glory_Social.label>모두에게 존경받기</Purpose_Arc_Glory_Social.label>
+  <Purpose_Arc_Glory_Title.label>귀족 작위를 얻기</Purpose_Arc_Glory_Title.label>
+  <Purpose_Arc_Master.label>자신의 기예로 전설이 되기</Purpose_Arc_Master.label>
+  <Purpose_Minor_Friend.label>친한 친구를 사귀기</Purpose_Minor_Friend.label>
+  <Purpose_Minor_Bedroom.label>자기만의 방을 갖기</Purpose_Minor_Bedroom.label>
+  <Purpose_Minor_Skill.label>기예에 능숙해지기</Purpose_Minor_Skill.label>
+  <Purpose_Arc_Killer.label>공포 속에 불리는 이름이 되기</Purpose_Arc_Killer.label>
+  <Purpose_Arc_Zealot.label>기름 부음 받은 지도자가 되기</Purpose_Arc_Zealot.label>
+  <Purpose_Arc_Hoarder.label>막대한 재산을 쌓기</Purpose_Arc_Hoarder.label>
+  <Purpose_Arc_Survivor.label>천수를 누리기</Purpose_Arc_Survivor.label>
+  <Purpose_Arc_Parent.label>혈통을 키워내기</Purpose_Arc_Parent.label>
+  <Purpose_Arc_Beastmaster.label>무리와 유대를 맺기</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Mechlord.label>메카 군대를 지휘하기</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Transcendent.label>육신의 나약함을 벗어던지기</Purpose_Arc_Transcendent.label>
+  <Purpose_Arc_Madman.label>광기를 받아들이기</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Voidhunter.label>어둠 속의 존재들을 처치하기</Purpose_Arc_Voidhunter.label>
+  <Purpose_Minor_TrueLove.label>진정한 사랑을 찾기</Purpose_Minor_TrueLove.label>
+  <Purpose_Minor_RaiseChild.label>아이를 어른으로 키워내기</Purpose_Minor_RaiseChild.label>
+  <Purpose_Arc_Cannibal.label>같은 종족을 먹기</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.completionHint>인간형 20명을 죽인 뒤 인육을 먹는다.</Purpose_Arc_Cannibal.completionHint>
+  <Purpose_Arc_Hunter.label>일류 사냥꾼이 되기</Purpose_Arc_Hunter.label>
+  <Purpose_Arc_Builder.label>오래 남을 기념비를 세우기</Purpose_Arc_Builder.label>
+  <Purpose_Arc_Artist.label>걸작을 만들어내기</Purpose_Arc_Artist.label>
+  <Purpose_Arc_Provider.label>정착지 전체를 먹여 살리기</Purpose_Arc_Provider.label>
+  <Purpose_Arc_Ascetic.label>엄청난 고통을 견뎌내기</Purpose_Arc_Ascetic.label>
+  <Purpose_Arc_Gardener.label>풍성한 정원을 가꾸기</Purpose_Arc_Gardener.label>
+  <Purpose_Minor_Fishing.completionHint>8시간 동안 적극적으로 낚시한다.</Purpose_Minor_Fishing.completionHint>
+  <Purpose_Minor_Aurora.completionHint>오로라를 목격한다.</Purpose_Minor_Aurora.completionHint>
+  <Purpose_Medium_Skilled.label>쓸모 있는 기예를 통달하기</Purpose_Medium_Skilled.label>
+  <Purpose_Medium_Trusted.label>정착지의 신뢰를 얻기</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Veteran.label>전투로 단련되기</Purpose_Medium_Veteran.label>
+  <Purpose_Medium_Prosperous.label>풍요로운 보금자리를 일구기</Purpose_Medium_Prosperous.label>
+  <Purpose_Medium_Cook.label>정착지를 잘 먹이기</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>검증된 간병인이 되기</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>정착지를 손수 빚어내기</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Mine.label>땅에서 부를 캐내기</Purpose_Medium_Mine.label>
+  <Purpose_Medium_Hunt.label>노련한 사냥꾼이 되기</Purpose_Medium_Hunt.label>
+  <Purpose_Medium_Hunt.completionHint>이 목표를 받은 뒤 동물 30마리를 사냥해 처치한다.</Purpose_Medium_Hunt.completionHint>
+  <Purpose_Medium_Tame.label>충직한 무리를 키우기</Purpose_Medium_Tame.label>
+  <Purpose_Medium_Research.label>정착지의 지식을 한 단계 끌어올리기</Purpose_Medium_Research.label>
+  <Purpose_Medium_Bionics.label>기계로 몸을 개선하기</Purpose_Medium_Bionics.label>
+
+</LanguageData>

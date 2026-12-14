@@ -85,4 +85,7 @@
   <Purpose_Requirement_Wealth>将殖民地财富提升到{TARGET}。</Purpose_Requirement_Wealth>
   <Purpose_Requirement_Xenogenes>拥有{TARGET}个异种基因。</Purpose_Requirement_Xenogenes>
 
+  <!-- completion -->
+  <Purpose_MurderReason>掠食者的恨意终于爆发了。</Purpose_MurderReason>
+
 </LanguageData>

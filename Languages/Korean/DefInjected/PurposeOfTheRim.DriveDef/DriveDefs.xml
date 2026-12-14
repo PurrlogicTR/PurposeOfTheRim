@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Drive_Delver.label>굴착자</Drive_Delver.label>
+  <Drive_Delver.description>바위산 아래에서 가장 안전함을 느낀다. 깊은 곳이 그를 부른다.</Drive_Delver.description>
+  <Drive_Fisher.label>낚시꾼</Drive_Fisher.label>
+  <Drive_Fisher.description>낚싯줄을 드리우고 아무도 말을 걸지 않을 때 가장 행복하다. 어획량은 거의 중요하지 않다.</Drive_Fisher.description>
+  <Drive_Geneshaper.label>유전자 조형가</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>자신의 몸을 초안으로 여긴다. 나선을 다시 쓰는 것은 자신의 몫이다.</Drive_Geneshaper.description>
+  <Drive_Juggernaut.label>강철 거인</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>살은 짐일 뿐이다. 걸어 다니는 강철 속에 영원히 자신을 봉인하는 것을 꿈꾼다.</Drive_Juggernaut.description>
+  <Drive_Psion.label>사이오닉</Drive_Psion.label>
+  <Drive_Psion.description>세계의 장막 너머에서 울리는 웅웅거림을 듣고, 그에 응답하고 싶어 한다.</Drive_Psion.description>
+  <Drive_Redeemer.label>구원자</Drive_Redeemer.label>
+  <Drive_Redeemer.description>구할 수 없는 사람은 없다고 믿으며, 영혼 하나하나를 구해 그것을 증명하려 한다.</Drive_Redeemer.description>
+  <Drive_Roadborn.label>길 위의 사람</Drive_Roadborn.label>
+  <Drive_Roadborn.description>가만히 서 있으면 마음이 편치 않다. 지평선만이 믿을 수 있는 고향이다.</Drive_Roadborn.description>
+  <Drive_Scholar.label>학자</Drive_Scholar.label>
+  <Drive_Scholar.description>모든 것이 어떻게 돌아가는지 알아야 직성이 풀린다. 무지만이 그가 두려워하는 유일한 것이다.</Drive_Scholar.description>
+  <Drive_Sharpshooter.label>저격수</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>한 번의 호흡, 한 발의 총알. 인생의 나머지는 표적과 표적 사이의 기다림일 뿐이다.</Drive_Sharpshooter.description>
+  <Drive_Skyfarer.label>하늘 여행자</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>주위보다 하늘을 더 자주 올려다본다. 언젠가 하늘은 그의 것이 되고 땅은 추억이 될 것이다.</Drive_Skyfarer.description>
+  <Drive_Healer.label>치유자의 영혼</Drive_Healer.label>
+  <Drive_Healer.description>다른 이들을 살리기 위해 산다. 자신이 지켜보는 동안 일어난 죽음은 깊이 파고든다.</Drive_Healer.description>
+  <Drive_Predator.label>포식자</Drive_Predator.label>
+  <Drive_Predator.description>싸움 속에서 가장 살아 있음을 느낀다. 살육을 갈망하고 무력함을 두려워한다.</Drive_Predator.description>
+  <Drive_Bond.label>열린 마음</Drive_Bond.label>
+  <Drive_Bond.description>깊은 유대가 있어야 살아간다. 고립되면 시들어간다.</Drive_Bond.description>
+  <Drive_Loner.label>외톨이</Drive_Loner.label>
+  <Drive_Loner.description>방해받지 않고 자기 일을 하고 싶어 한다. 사람이 붐비면 신경이 곤두선다.</Drive_Loner.description>
+  <Drive_Glory.label>영광을 좇는 자</Drive_Glory.label>
+  <Drive_Glory.description>지위와 인정에 굶주려 있다. 외면당하는 것을 견디지 못한다.</Drive_Glory.description>
+  <Drive_Master.label>완벽주의자</Drive_Master.label>
+  <Drive_Master.description>무엇보다 자신의 기예를 통달하는 데 몰두한다.</Drive_Master.description>
+  <Drive_Killer.label>살인자</Drive_Killer.label>
+  <Drive_Killer.description>죽이는 것만이 그를 진정으로 살아 있게 한다.</Drive_Killer.description>
+  <Drive_Zealot.label>광신도</Drive_Zealot.label>
+  <Drive_Zealot.description>더 높은 진리를 섬기고, 다른 이들이 그 앞에 무릎 꿇게 하려는 열망으로 불타오른다.</Drive_Zealot.description>
+  <Drive_Hoarder.label>수집광</Drive_Hoarder.label>
+  <Drive_Hoarder.description>아무리 가져도 부족하다. 부는 내면의 공허를 잠재우는 유일한 것이다.</Drive_Hoarder.description>
+  <Drive_Survivor.label>생존자</Drive_Survivor.label>
+  <Drive_Survivor.description>모든 것과 모든 이를 끝까지 견뎌낼 것이다. 죽기를 절대적으로 거부한다.</Drive_Survivor.description>
+  <Drive_Parent.label>부모</Drive_Parent.label>
+  <Drive_Parent.description>자신이 떠난 뒤에도 오래도록 이어질 혈통을 키우기 위해 산다.</Drive_Parent.description>
+  <Drive_Beastmaster.label>짐승 조련사</Drive_Beastmaster.label>
+  <Drive_Beastmaster.description>사람보다 짐승을 더 믿고, 짐승도 그를 믿는다.</Drive_Beastmaster.description>
+  <Drive_Mechlord.label>메카 군주</Drive_Mechlord.label>
+  <Drive_Mechlord.description>자신의 모든 명령에 복종하는 강철 군대를 꿈꾼다.</Drive_Mechlord.description>
+  <Drive_Transcendent.label>초월자</Drive_Transcendent.label>
+  <Drive_Transcendent.description>육신의 나약함을 혐오한다. 인간 이상의 존재가 될 것이다.</Drive_Transcendent.description>
+  <Drive_Madman.label>광인</Drive_Madman.label>
+  <Drive_Madman.description>이성은 우리다. 그는 조용히, 그것에서 영영 벗어나기를 갈망한다.</Drive_Madman.description>
+  <Drive_Voidhunter.label>공허 사냥꾼</Drive_Voidhunter.label>
+  <Drive_Voidhunter.description>어둠을 응시하며, 마주 응시하는 무엇이든 도려내고 싶어 한다.</Drive_Voidhunter.description>
+  <Drive_Cannibal.label>포식하는 자</Drive_Cannibal.label>
+  <Drive_Cannibal.description>타인을 먹어치우는 데서 의미를 찾는다. 굶주림과 사냥의 경계는 오래전에 흐려졌다.</Drive_Cannibal.description>
+  <Drive_Hunter.label>사냥꾼</Drive_Hunter.label>
+  <Drive_Hunter.description>추격과 깔끔한 일격을 위해 산다. 야생이 그의 식량 창고다.</Drive_Hunter.description>
+  <Drive_Builder.label>건축가</Drive_Builder.label>
+  <Drive_Builder.description>돌과 강철로 자신보다 오래 남을 무언가를 세우려는 열망이 있다.</Drive_Builder.description>
+  <Drive_Artist.label>예술가</Drive_Artist.label>
+  <Drive_Artist.description>기억될 만큼 아름다운 무언가를 만들고 싶어 불타오른다.</Drive_Artist.description>
+  <Drive_Provider.label>부양자</Drive_Provider.label>
+  <Drive_Provider.description>다른 이들을 먹이고 온전하게 지키는 데서 삶의 목적을 찾는다.</Drive_Provider.description>
+  <Drive_Ascetic.label>금욕주의자</Drive_Ascetic.label>
+  <Drive_Ascetic.description>고난이 영혼을 정화한다고 믿는다. 남들이 피하는 고통을 일부러 찾아간다.</Drive_Ascetic.description>
+  <Drive_Gardener.label>정원사</Drive_Gardener.label>
+  <Drive_Gardener.description>자라나는 것들 사이에서 평온하고, 사람들 사이에서는 불편하다.</Drive_Gardener.description>
+
+</LanguageData>

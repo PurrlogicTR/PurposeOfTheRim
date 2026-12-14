@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Purpose_TabPurpose>삶의 목적</Purpose_TabPurpose>
+
+  <!-- Rarity -->
+  <Purpose_Rarity_Common>흔함</Purpose_Rarity_Common>
+  <Purpose_Rarity_Uncommon>특이함</Purpose_Rarity_Uncommon>
+  <Purpose_Rarity_Rare>희귀함</Purpose_Rarity_Rare>
+  <Purpose_Rarity_Legendary>전설적</Purpose_Rarity_Legendary>
+
+  <!-- Letters -->
+  <Purpose_Letter_RevealLabel>숨겨진 꿈</Purpose_Letter_RevealLabel>
+  <Purpose_Letter_RevealText>{PAWN}이(가) 숨겨둔 꿈을 털어놓았습니다: {GOAL}.</Purpose_Letter_RevealText>
+  <Purpose_Letter_ArcLabel>꿈을 이루다</Purpose_Letter_ArcLabel>
+  <Purpose_Letter_ArcText>{PAWN}이(가) 평생의 꿈을 이루었습니다: {GOAL}. 이 기억은 영원히 간직될 것입니다.</Purpose_Letter_ArcText>
+  <Purpose_Letter_GoalLabel>목표 달성</Purpose_Letter_GoalLabel>
+  <Purpose_Letter_GoalText>{PAWN}이(가) 개인적인 목표를 달성했습니다: {GOAL}.</Purpose_Letter_GoalText>
+  <Purpose_Letter_NightmareLabel>악몽</Purpose_Letter_NightmareLabel>
+  <Purpose_Letter_NightmareText>{PAWN}이(가) 가장 깊은 두려움을 현실로 겪었습니다: {FEAR}.</Purpose_Letter_NightmareText>
+  <Purpose_Letter_ScarLabel>무언가가 부서졌다</Purpose_Letter_ScarLabel>
+  <Purpose_Letter_ScarText>{PAWN}은(는) 변해서 돌아왔고, 좋은 방향은 아닙니다: {SCAR}.</Purpose_Letter_ScarText>
+  <Purpose_MurderReason>포식자의 증오가 끓어 넘쳤다.</Purpose_MurderReason>
+
+  <!-- ITab -->
+  <Purpose_NoInnerLife>아직 기록된 내면이 없습니다.</Purpose_NoInnerLife>
+  <Purpose_UnknownTitle>이 사람의 내면을 알지 못합니다.</Purpose_UnknownTitle>
+  <Purpose_UnknownBody>수감하거나 정착지로 받아들이면 그의 동기와 꿈, 두려움을 알아낼 수 있습니다.</Purpose_UnknownBody>
+  <Purpose_GoalsHeader>삶의 목표:</Purpose_GoalsHeader>
+  <Purpose_HiddenDream>아직 알려지지 않은 숨겨진 꿈.</Purpose_HiddenDream>
+  <Purpose_Fulfilled>달성</Purpose_Fulfilled>
+  <Purpose_NoGoals>없음.</Purpose_NoGoals>
+  <Purpose_FearHeader>가장 깊은 두려움:</Purpose_FearHeader>
+  <Purpose_HiddenFear>아직 알려지지 않은 숨겨진 두려움.</Purpose_HiddenFear>
+
+  <!-- Settings -->
+  <Purpose_Settings_BehaviorsHeader>폰 행동 (폰이 자신의 본성에 따라 행동함):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_PredatorMurder>포식자가 살인을 시도할 수 있음 (깊은 증오 + 낮은 기분)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_HealerGrief>치유자가 죽은 정착민을 애도함</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_GloryRivalry>영광을 좇는 자가 자신보다 높은 지위에 분개함</Purpose_Settings_GloryRivalry>
+  <Purpose_Settings_SocialWithdrawal>사회적 불일치 시 위축 (외톨이가 붐빌 때 / 정이 깊은 자가 고립될 때)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_TraumaBridge>Trauma of the Rim이 설치되어 있으면 연동</Purpose_Settings_TraumaBridge>
+  <Purpose_Settings_TraumaBridgeTip>악몽은 Trauma의 스트레스를 키우고, 삶의 목표를 이루면 트라우마 저항력을 얻으며, 동기는 Trauma의 성격에 영향을 받습니다. Trauma가 설치되어 있지 않으면 효과가 없습니다.</Purpose_Settings_TraumaBridgeTip>
+
+  <!-- Notifications -->
+  <Purpose_Settings_NotifHeader>알림:</Purpose_Settings_NotifHeader>
+  <Purpose_Settings_CustomBanners>중요한 순간에 애니메이션 배너 사용</Purpose_Settings_CustomBanners>
+  <Purpose_Settings_CustomBannersTip>꿈의 공개, 달성한 꿈, 악몽이 기본 서한 대신 화면 상단에서 미끄러져 내려오는 배너로 표시됩니다.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_KeepArchived>서한도 보관함에 남기기 (기록 유지)</Purpose_Settings_KeepArchived>
+  <Purpose_Settings_KeepArchivedTip>두 번째 서한을 띄우지 않고 메시지 기록에 조용히 저장하므로, 나중에 클릭해서 다시 볼 수 있습니다.</Purpose_Settings_KeepArchivedTip>
+
+  <!-- Objective guidance -->
+  <Purpose_ActiveGoals>진행 중인 목표:</Purpose_ActiveGoals>
+  <Purpose_CompletedHistory>달성한 목표:</Purpose_CompletedHistory>
+  <Purpose_Condition>달성 방법:</Purpose_Condition>
+  <Purpose_Tier_Arc>평생의 꿈</Purpose_Tier_Arc>
+  <Purpose_Tier_Medium>이정표</Purpose_Tier_Medium>
+  <Purpose_Tier_Small>개인 목표</Purpose_Tier_Small>
+  <Purpose_Requirement_Age>생물학적 나이 {TARGET}세에 도달하기.</Purpose_Requirement_Age>
+  <Purpose_Requirement_AnimalBonds>동물과 {TARGET}번 유대 맺기.</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_Apparel>필요한 의복 착용하기.</Purpose_Requirement_Apparel>
+  <Purpose_Requirement_Bedroom>지정된 침실 소유하기.</Purpose_Requirement_Bedroom>
+  <Purpose_Requirement_Bionics>인공 신체 부위 {TARGET}개 보유하기.</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>확신도 {TARGET}%에 도달하기.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>자녀 {TARGET}명 두기.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Driving>{TARGET}시간 동안 운전하기.</Purpose_Requirement_Driving>
+  <Purpose_Requirement_Expertise>전문성 {TARGET} 획득하기.</Purpose_Requirement_Expertise>
+  <Purpose_Requirement_Friends>호감도 {OPINION} 이상인 사람 {TARGET}명 두기.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Hediff>{HEDIFF} 얻기.</Purpose_Requirement_Hediff>
+  <Purpose_Requirement_IdeoLeader>정착지 이념의 지도자가 되기.</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_JobHours>{JOB}에 {TARGET}시간 쓰기.</Purpose_Requirement_JobHours>
+  <Purpose_Requirement_Kills>총 {TARGET}명 처치에 도달하기.</Purpose_Requirement_Kills>
+  <Purpose_Requirement_NewKills>새로 {TARGET}명 처치하기.</Purpose_Requirement_NewKills>
+  <Purpose_Requirement_LovePartner>연인, 약혼자 또는 배우자 두기.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_Mechlink>메카링크 이식하기.</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechs>메카 {TARGET}기 제어하기.</Purpose_Requirement_Mechs>
+  <Purpose_Requirement_Psycast>사이캐스트 레벨 {TARGET}에 도달하기.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psylink>정신력 증폭 단계 {TARGET}에 도달하기.</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_RaiseChild>자녀 한 명을 성인이 될 때까지 키우기.</Purpose_Requirement_RaiseChild>
+  <Purpose_Requirement_Record>{RECORD}을(를) {TARGET}만큼 더 늘리기.</Purpose_Requirement_Record>
+  <Purpose_Requirement_RecordTotal>{RECORD}이(가) {TARGET}에 도달하기.</Purpose_Requirement_RecordTotal>
+  <Purpose_Requirement_Role>정착지 이념에서 전문 역할 맡기.</Purpose_Requirement_Role>
+  <Purpose_Requirement_Skill>{SKILL} 기술 레벨 {TARGET}에 도달하기.</Purpose_Requirement_Skill>
+  <Purpose_Requirement_Thought>{THOUGHT} 겪기.</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Title>제국 호의 등급 {TARGET}에 도달하기.</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>정착지 재산을 {TARGET}까지 늘리기.</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>이종유전자 {TARGET}개 보유하기.</Purpose_Requirement_Xenogenes>
+
+</LanguageData>

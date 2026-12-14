@@ -70,4 +70,36 @@
   <Purpose_Sig_Greenhand.degreeDatas.0.label>緑の手</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>彼の手にかかれば、誰の手でも育たぬものが育つ。</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
+  <!-- completion -->
+  <Purpose_Sig_Archon.degreeDatas.0.label>アーコン</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>彼はサイキックの道を、ほとんどの精神が耐えられない高みまで登り、変わり果てて帰ってきた。</Purpose_Sig_Archon.degreeDatas.0.description>
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>昇華者</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>彼はサイキックの道の果てまで歩いた。帳は彼の背後で完全には閉じなかった。</Purpose_Sig_Ascendant.degreeDatas.0.description>
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>百発百中</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>百の完璧な射撃が、彼の手に常人の知らぬ静けさを教えた。</Purpose_Sig_Deadeye.degreeDatas.0.description>
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>深淵の子</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>彼は夢を生きた岩から削り出した。石は旧友のように彼に道を譲る。</Purpose_Sig_Deepborn.degreeDatas.0.description>
+  <Purpose_Sig_Erudite.degreeDatas.0.label>博識者</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>彼は世界が腑に落ちるまで闇から答えを引きずり出した。学ぶことはもう反射だ。</Purpose_Sig_Erudite.degreeDatas.0.description>
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>遺伝子を織る者</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>彼の身体はいまや彼自身の作品だ。一本一本の鎖を縫い合わせ、選び取った姿になった。</Purpose_Sig_Genewoven.degreeDatas.0.description>
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>舵に縛られし者</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>船は第二の身体のように彼に応える。大地を見る目は、もう二度と元には戻らない。</Purpose_Sig_Helmbound.degreeDatas.0.description>
+  <Purpose_Sig_Highborn.degreeDatas.0.label>高貴なる生まれ</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>彼は最も高い宮廷まで這い上がり、その立ち居振る舞いは決して彼を離れない。</Purpose_Sig_Highborn.degreeDatas.0.description>
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>鉄の鎧</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>彼は歩く鋼に身を封じ、二度と振り返らなかった。その重みは今では我が家のようだ。</Purpose_Sig_Ironclad.degreeDatas.0.description>
+  <Purpose_Sig_Prophet.degreeDatas.0.label>預言者</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>彼は信仰が耳を傾ける声となった。彼が語れば、人々は静まり返る。</Purpose_Sig_Prophet.degreeDatas.0.description>
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>道の王</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>彼は夢を全速力で駆け抜けた。立ち止まることだけが彼を疲れさせる。</Purpose_Sig_Roadlord.degreeDatas.0.description>
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>羊飼い</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>彼は辛抱強い言葉のひとつひとつで敵を家族に変えた。人は彼に心を開く。</Purpose_Sig_Shepherd.degreeDatas.0.description>
+  <Purpose_Sig_Specialist.degreeDatas.0.label>真の専門家</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>彼は人生のすべてをひとつの技に絞り込み、それが彼を恐るべき存在にした。</Purpose_Sig_Specialist.degreeDatas.0.description>
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>制圧者</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>彼は恐怖を鎖につなぎ、生き延びた。この世に彼を怯えさせるものはもうほとんどない。</Purpose_Sig_Suppressor.degreeDatas.0.description>
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>潮に縛られし者</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>水辺で過ごした生涯が、尽きることのない忍耐を彼に教えた。</Purpose_Sig_Tidebound.degreeDatas.0.description>
+
 </LanguageData>

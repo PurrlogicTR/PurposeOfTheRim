@@ -40,7 +40,7 @@ Optional goals for Vehicle Framework, Vanilla Psycasts Expanded, Vanilla Skills 
 Light on performance: goals are checked once per in-game hour.
 
 [h2]Languages[/h2]
-English, French, German, Spanish and Russian are fully translated (machine translation). Simplified Chinese and Japanese are partly translated: the rest shows in English. Corrections are welcome on GitHub.
+English, French, German, Spanish, Russian, Simplified Chinese, Japanese and Korean are fully translated (machine translation). Corrections are welcome on GitHub.
 
 [h2]For modders[/h2]
 Drives, goals and nightmares can be added in plain XML. The guide is in docs/MODDING.md on GitHub.
@@ -75,7 +75,7 @@ Objectifs optionnels pour Vehicle Framework, Vanilla Psycasts Expanded, Vanilla 
 Léger pour les performances : les objectifs sont vérifiés une fois par heure de jeu.
 
 [h2]Langues[/h2]
-Anglais, français, allemand, espagnol et russe sont traduits en entier (traduction automatique). Le chinois simplifié et le japonais sont traduits en partie : le reste s'affiche en anglais. Les corrections sont bienvenues sur GitHub.
+Anglais, français, allemand, espagnol, russe, chinois simplifié, japonais et coréen sont traduits en entier (traduction automatique). Les corrections sont bienvenues sur GitHub.
 
 [h2]Pour les moddeurs[/h2]
 Moteurs, objectifs et cauchemars s'ajoutent en XML pur. Le guide se trouve dans docs/MODDING.md sur GitHub.

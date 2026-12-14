@@ -70,4 +70,26 @@
   <Drive_Gardener.label>园丁</Drive_Gardener.label>
   <Drive_Gardener.description>在生长之物间怡然自得，在人群之中却局促不安。</Drive_Gardener.description>
 
+  <!-- completion -->
+  <Drive_Delver.label>掘进者</Drive_Delver.label>
+  <Drive_Delver.description>在山岩之下最有安全感。深处的世界在向他呼唤。</Drive_Delver.description>
+  <Drive_Fisher.label>垂钓者</Drive_Fisher.label>
+  <Drive_Fisher.description>手握钓线、四下无人交谈时最为快乐。渔获几乎无关紧要。</Drive_Fisher.description>
+  <Drive_Geneshaper.label>基因塑造者</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>视自己的身体为一份草稿。螺旋之链由他来改写。</Drive_Geneshaper.description>
+  <Drive_Juggernaut.label>钢铁巨兽</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>血肉是一种负累。他梦想把自己永远封进行走的钢铁之中。</Drive_Juggernaut.description>
+  <Drive_Psion.label>灵能者</Drive_Psion.label>
+  <Drive_Psion.description>听得见世界帷幕之后的嗡鸣，渴望回应它。</Drive_Psion.description>
+  <Drive_Redeemer.label>救赎者</Drive_Redeemer.label>
+  <Drive_Redeemer.description>相信没有人无可救药，并决意一个灵魂接一个灵魂地证明这一点。</Drive_Redeemer.description>
+  <Drive_Roadborn.label>路生者</Drive_Roadborn.label>
+  <Drive_Roadborn.description>静止不动时永远无法安宁。地平线是他唯一信任的家。</Drive_Roadborn.description>
+  <Drive_Scholar.label>求知者</Drive_Scholar.label>
+  <Drive_Scholar.description>必须弄懂万物如何运转。无知是他唯一害怕的东西。</Drive_Scholar.description>
+  <Drive_Sharpshooter.label>神射手</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>一次呼吸，一发子弹。生命里的其余时间，不过是在目标之间等待。</Drive_Sharpshooter.description>
+  <Drive_Skyfarer.label>逐天者</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>仰望天空多过环顾四周。总有一天天空会属于他，大地则成为回忆。</Drive_Skyfarer.description>
+
 </LanguageData>

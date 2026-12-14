@@ -70,4 +70,36 @@
   <Purpose_Sig_Greenhand.degreeDatas.0.label>绿手指</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>在他的照料下，别人怎么也养不活的东西，都能长起来。</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
+  <!-- completion -->
+  <Purpose_Sig_Archon.degreeDatas.0.label>大执政</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>他攀上灵能之路，高过大多数心智所能承受的高度，归来时已面目全非。</Purpose_Sig_Archon.degreeDatas.0.description>
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>登临者</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>他走完了灵能之路的尽头。帷幕在他身后始终没有完全合上。</Purpose_Sig_Ascendant.degreeDatas.0.description>
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>神枪手</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>一百发完美的射击，让他的双手拥有了常人从未体会的沉稳。</Purpose_Sig_Deadeye.degreeDatas.0.description>
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>深渊之子</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>他把梦想从活生生的岩石中凿了出来。石头在他面前让路，如同老友。</Purpose_Sig_Deepborn.degreeDatas.0.description>
+  <Purpose_Sig_Erudite.degreeDatas.0.label>博学者</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>他从黑暗中拽出答案，直到世界变得合乎情理。求知如今已成本能。</Purpose_Sig_Erudite.degreeDatas.0.description>
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>织基因者</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>他的身体如今是自己的作品，一股一股缝合成了自己所选择的模样。</Purpose_Sig_Genewoven.degreeDatas.0.description>
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>舵缚者</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>飞船如同第二具身体般回应他。他再也不会用从前的眼光看待大地。</Purpose_Sig_Helmbound.degreeDatas.0.description>
+  <Purpose_Sig_Highborn.degreeDatas.0.label>高门之后</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>他一路拼杀进最高的宫廷，那份气度再也没有离开过他。</Purpose_Sig_Highborn.degreeDatas.0.description>
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>铁甲者</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>他把自己封进行走的钢铁中，从未回头。那份重量如今像家一样。</Purpose_Sig_Ironclad.degreeDatas.0.description>
+  <Purpose_Sig_Prophet.degreeDatas.0.label>先知</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>他成了信仰所倾听的那个声音。他开口时，旁人都会安静下来。</Purpose_Sig_Prophet.degreeDatas.0.description>
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>路途之主</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>他全速奔驰地活出了自己的梦想。唯有停下来才会让他疲惫。</Purpose_Sig_Roadlord.degreeDatas.0.description>
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>牧者</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>他用一句又一句耐心的话把敌人变成了家人。人们愿意向他敞开心扉。</Purpose_Sig_Shepherd.degreeDatas.0.description>
+  <Purpose_Sig_Specialist.degreeDatas.0.label>真正的专家</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>他把整个人生收窄成一门手艺，并因此变得令人敬畏。</Purpose_Sig_Specialist.degreeDatas.0.description>
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>镇压者</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>他把恐怖之物锁上了锁链，并活了下来。这世上已很少有什么能吓到他。</Purpose_Sig_Suppressor.degreeDatas.0.description>
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>潮汐之子</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>一生守在水边，教会了他一种永不耗尽的耐心。</Purpose_Sig_Tidebound.degreeDatas.0.description>
+
 </LanguageData>

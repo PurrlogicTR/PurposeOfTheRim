@@ -70,4 +70,26 @@
   <Drive_Gardener.label>庭師</Drive_Gardener.label>
   <Drive_Gardener.description>育ちゆくものの中では安らぎ、人の中では落ち着かない。</Drive_Gardener.description>
 
+  <!-- completion -->
+  <Drive_Delver.label>掘る者</Drive_Delver.label>
+  <Drive_Delver.description>山の岩の底にいるときが最も安らぐ。深き場所が彼を呼んでいる。</Drive_Delver.description>
+  <Drive_Fisher.label>釣り人</Drive_Fisher.label>
+  <Drive_Fisher.description>水に糸を垂らし、誰も話しかけてこないときが最も幸せ。釣果はほとんどどうでもいい。</Drive_Fisher.description>
+  <Drive_Geneshaper.label>遺伝子の彫刻家</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>自分の身体を下書きだと思っている。螺旋を書き換えるのは自分自身だ。</Drive_Geneshaper.description>
+  <Drive_Juggernaut.label>鋼の巨人</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>肉は弱みでしかない。歩く鋼の中に永遠に身を封じることを夢見ている。</Drive_Juggernaut.description>
+  <Drive_Psion.label>サイオニック</Drive_Psion.label>
+  <Drive_Psion.description>世界の帳の向こうに響く唸りが聞こえ、それに応えたいと願っている。</Drive_Psion.description>
+  <Drive_Redeemer.label>救済者</Drive_Redeemer.label>
+  <Drive_Redeemer.description>救えない者などいないと信じ、魂をひとつずつ救ってそれを証明しようとしている。</Drive_Redeemer.description>
+  <Drive_Roadborn.label>道に生まれし者</Drive_Roadborn.label>
+  <Drive_Roadborn.description>立ち止まっていると心が休まらない。地平線だけが信じられる故郷だ。</Drive_Roadborn.description>
+  <Drive_Scholar.label>学者</Drive_Scholar.label>
+  <Drive_Scholar.description>あらゆるものの仕組みを知らずにはいられない。無知こそ彼が唯一恐れるものだ。</Drive_Scholar.description>
+  <Drive_Sharpshooter.label>狙撃手</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>ひと呼吸、ひと弾。人生のそれ以外の時間は、標的と標的のあいだの待ち時間にすぎない。</Drive_Sharpshooter.description>
+  <Drive_Skyfarer.label>空を渡る者</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>周りより空を見上げている。いつか空は自分のものになり、大地は思い出になる。</Drive_Skyfarer.description>
+
 </LanguageData>
