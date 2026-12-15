@@ -15,6 +15,11 @@ namespace PurposeOfTheRim
     {
         public static PawnPurpose Generate(Pawn pawn)
         {
+            // Un nourrisson n'a ni vocation ni peur : sans ce garde, un bebe affame "vivait
+            // son pire cauchemar" (lettre, malus, cicatrice permanente). L'assignation horaire
+            // reprend des qu'il devient enfant.
+            if (pawn == null || pawn.DevelopmentalStage.Baby()) return null;
+
             var drives = DefDatabase<DriveDef>.AllDefsListForReading
                 .Where(d => DriveEligible(pawn, d))
                 .ToList();

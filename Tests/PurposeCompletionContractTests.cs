@@ -534,6 +534,18 @@ namespace PurposeOfTheRim.Tests
             Assert.Contains("ObjectiveTier.Arc", generator);
         }
 
+        [Theory]
+        [InlineData("TraitDefs_Signature.xml")]
+        [InlineData("TraitDefs_Scars.xml")]
+        public void EarnedTraitsNeverSpawnAtPawnGeneration(string fileName)
+        {
+            // PawnGenerator only reads TraitDef.commonality; a commonality inside degreeDatas is ignored.
+            var traits = LoadDefs(fileName).Elements("TraitDef").ToList();
+            Assert.NotEmpty(traits);
+            foreach (XElement trait in traits)
+                Assert.Equal("0", (string)trait.Element("commonality"));
+        }
+
         private static XElement LoadDefs(string fileName)
             => XDocument.Load(Path.Combine(RepositoryRoot, "Defs", fileName)).Root;
 

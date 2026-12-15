@@ -45,7 +45,18 @@ namespace PurposeOfTheRim
             if (prop == null) return false;
             var holder = pawn?.ParentHolder;
             if (holder == null || !handlerType.IsInstanceOfType(holder)) return false;
-            return prop.GetValue(holder) is bool b && b;
+            try
+            {
+                return prop.GetValue(holder) is bool b && b;
+            }
+            catch (Exception e)
+            {
+                // Echec ferme : un getter Vehicle Framework qui leve ne doit pas casser le
+                // moteur horaire (ce worker est aussi echantillonne hors map).
+                Log.WarningOnce("[Purpose of the Rim] Vehicle Framework driving check failed: "
+                    + e.Message, 0x5D41E7);
+                return false;
+            }
         }
 
         public override void SampleTick(Pawn pawn, ObjectiveState state)

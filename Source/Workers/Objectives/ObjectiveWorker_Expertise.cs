@@ -37,12 +37,23 @@ namespace PurposeOfTheRim
         private static int Count(Pawn pawn)
         {
             if (!Resolve() || pawn?.skills == null) return 0;
-            var tracker = expertiseOf.Invoke(null, new object[] { pawn });
-            if (!(allExpertise.GetValue(tracker) is IEnumerable list)) return 0;
-            int n = 0;
-            foreach (var rec in list)
-                if (rec != null && recordDef.GetValue(rec) != null) n++;
-            return n;
+            try
+            {
+                var tracker = expertiseOf.Invoke(null, new object[] { pawn });
+                if (tracker == null || !(allExpertise.GetValue(tracker) is IEnumerable list)) return 0;
+                int n = 0;
+                foreach (var rec in list)
+                    if (rec != null && recordDef.GetValue(rec) != null) n++;
+                return n;
+            }
+            catch (Exception e)
+            {
+                // Integration optionnelle : une API VSE changee ne doit jamais casser le
+                // moteur horaire ni l'onglet. L'objectif reste simplement inaccompli.
+                Log.WarningOnce("[Purpose of the Rim] Vanilla Skills Expanded expertise read failed: "
+                    + e.Message, 0x50E1A7);
+                return 0;
+            }
         }
 
         public override bool CanAssign(Pawn pawn) => pawn != null && Resolve();

@@ -33,11 +33,20 @@ namespace PurposeOfTheRim
         public static bool CanUseSkill(Pawn pawn, string skillDefName)
             => CanUseSkill(pawn, DefDatabase<SkillDef>.GetNamedSilentFail(skillDefName));
 
-        // "A nous" : colon ou prisonnier de la colonie (peu importe la presence). Sert au
-        // nettoyage : tout ce qui n'est pas a nous est purge de la memoire.
+        // "A nous" : colon, esclave ou prisonnier de la colonie (peu importe la presence). Sert
+        // au nettoyage : tout ce qui n'est pas a nous est purge de la memoire.
         public static bool IsOurs(Pawn p)
             => p?.RaceProps != null && p.RaceProps.Humanlike && p.RaceProps.IsFlesh
-               && (p.IsColonist || p.IsPrisonerOfColony);
+               && (p.IsColonist || p.IsPrisonerOfColony || IsSlaveOfColony(p));
+
+        // IsColonist exclut l'esclave en crise mentale, en revolte ou en fuite
+        // (guest.SlaveIsSecure) : il reste a nous, la purge ne doit pas effacer sa vie interieure.
+        private static bool IsSlaveOfColony(Pawn p)
+            => p.IsSlave && p.Faction != null && p.Faction.IsPlayer && !p.IsSubhuman;
+
+        // Entree a oublier : pawn detruit (sa reference ne se resout plus au chargement) ou
+        // qui n'est plus a nous. Partage par la purge horaire et la sauvegarde.
+        public static bool ShouldForget(Pawn p) => p == null || p.Destroyed || !IsOurs(p);
 
         // "Suivi" : a nous ET present sur une map. Seuls les suivis sont traites (assignation,
         // lettres, comportements). Exclut les pawns hors map (monde, quetes, caravanes) : on

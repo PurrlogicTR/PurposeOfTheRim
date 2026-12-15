@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -22,7 +23,7 @@ namespace PurposeOfTheRim
             // Liste de purge reutilisee : aucune allocation quand rien n'est a retirer.
             purgeBuffer.Clear();
             foreach (var kv in comp.All)
-                if (kv.Key == null || kv.Key.Destroyed || !PurposeUtil.IsOurs(kv.Key))
+                if (PurposeUtil.ShouldForget(kv.Key))
                     purgeBuffer.Add(kv.Key);
             for (int i = 0; i < purgeBuffer.Count; i++)
                 comp.Remove(purgeBuffer[i]);
@@ -40,64 +41,87 @@ namespace PurposeOfTheRim
                 PawnPurpose pp = kv.Value;
                 if (pawn == null || pawn.Dead || pp == null || !pawn.IsColonist) continue;
 
-                // Vehicle Framework place les occupants dans un ThingOwner et les despawn.
-                // On echantillonne uniquement les workers explicitement compatibles, puis
-                // on attend le retour sur map pour revelation, accomplissement et lettres.
-                if (!pawn.Spawned)
+                // Le jeu attrape l'exception d'un GameComponentTick mais saute alors tout le
+                // reste du passage : un pawn en echec privait les suivants de leur heure.
+                try
                 {
-                    foreach (var os in pp.objectives)
-                        if (!os.completed && os.def?.Worker?.CanSampleUnspawned == true)
-                            os.def.Worker.SampleTick(pawn, os);
-                    continue;
+                    ProcessPawn(pawn, pp, now);
                 }
-
-                MigrateObjectiveSlots(pawn, pp, now);
-
-                foreach (var os in pp.objectives)
+                catch (Exception e)
                 {
-                    if (os.def == null) continue;
+                    ReportPawnFailure("hourly update", pawn, e);
+                }
+            }
+        }
 
-                    if (!os.completed)
-                        os.def.Worker?.SampleTick(pawn, os);
+        private static void ProcessPawn(Pawn pawn, PawnPurpose pp, int now)
+        {
+            // Bebe assigne par une ancienne sauvegarde : tout attend qu'il soit enfant
+            // (cauchemar, cicatrice, comportements), comme pour un bebe jamais assigne.
+            if (pawn.DevelopmentalStage.Baby()) return;
 
-                    if (!os.revealed && os.def.revealAfterTicks > 0
-                        && now - os.assignedTick >= os.def.revealAfterTicks)
-                    {
-                        os.revealed = true;
-                        // Les objectifs caches passent par le chemin normal de recompense.
-                        if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
-                        {
-                            os.completed = true;
-                            Complete(pawn, os);
-                        }
-                        else
-                        {
-                            Reveal(pawn, os.def.label);
-                        }
-                        continue;
-                    }
+            // Vehicle Framework place les occupants dans un ThingOwner et les despawn.
+            // On echantillonne uniquement les workers explicitement compatibles, puis
+            // on attend le retour sur map pour revelation, accomplissement et lettres.
+            if (!pawn.Spawned)
+            {
+                foreach (var os in pp.objectives)
+                    if (!os.completed && os.def?.Worker?.CanSampleUnspawned == true)
+                        os.def.Worker.SampleTick(pawn, os);
+                return;
+            }
 
-                    if (!os.completed && os.revealed && os.def.Worker != null
-                        && os.def.Worker.IsComplete(pawn, os))
+            MigrateObjectiveSlots(pawn, pp, now);
+
+            foreach (var os in pp.objectives)
+            {
+                if (os.def == null) continue;
+
+                if (!os.completed)
+                    os.def.Worker?.SampleTick(pawn, os);
+
+                if (!os.revealed && os.def.revealAfterTicks > 0
+                    && now - os.assignedTick >= os.def.revealAfterTicks)
+                {
+                    os.revealed = true;
+                    // Les objectifs caches passent par le chemin normal de recompense.
+                    if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
                     {
                         os.completed = true;
                         Complete(pawn, os);
                     }
+                    else
+                    {
+                        Reveal(pawn, os.def.label);
+                    }
+                    continue;
                 }
 
-                RefillObjectives(pawn, pp, ObjectiveTier.Medium, now);
-                RefillObjectives(pawn, pp, ObjectiveTier.Small, now);
-
-                var nm = pp.nightmare;
-                if (nm?.def?.Worker != null && !nm.triggered
-                    && nm.def.Worker.IsTriggered(pawn, PurposeContext.Tick))
+                if (!os.completed && os.revealed && os.def.Worker != null
+                    && os.def.Worker.IsComplete(pawn, os))
                 {
-                    TriggerNightmare(pawn, pp);
+                    os.completed = true;
+                    Complete(pawn, os);
                 }
-
-                PurposeBehaviors.TickAll(pawn, pp);
             }
+
+            RefillObjectives(pawn, pp, ObjectiveTier.Medium, now);
+            RefillObjectives(pawn, pp, ObjectiveTier.Small, now);
+
+            var nm = pp.nightmare;
+            if (nm?.def?.Worker != null && !nm.triggered
+                && nm.def.Worker.IsTriggered(pawn, PurposeContext.Tick))
+            {
+                TriggerNightmare(pawn, pp);
+            }
+
+            PurposeBehaviors.TickAll(pawn, pp);
         }
+
+        // Une erreur par pawn et par etape, une seule fois : visible sans inonder le log.
+        private static void ReportPawnFailure(string stage, Pawn pawn, Exception e)
+            => Log.ErrorOnce($"[Purpose of the Rim] {stage} failed for {pawn.ThingID}: {e}",
+                pawn.thingIDNumber ^ stage.GetHashCode());
 
         // Declenche depuis un evenement externe (ex: mort d'un proche) via le moteur.
         public static void NotifyEvent(PurposeContext ctx)
@@ -110,7 +134,8 @@ namespace PurposeOfTheRim
                 PawnPurpose pp = kv.Value;
                 var nm = pp?.nightmare;
                 if (pawn == null || pawn.Dead || !pawn.Spawned || !pawn.IsColonist
-                    || nm?.def?.Worker == null || nm.triggered) continue;
+                    || nm?.def?.Worker == null || nm.triggered
+                    || pawn.DevelopmentalStage.Baby()) continue;
                 if (nm.def.Worker.IsTriggered(pawn, ctx)) TriggerNightmare(pawn, pp);
             }
         }
@@ -122,8 +147,16 @@ namespace PurposeOfTheRim
                 foreach (var p in map.mapPawns.AllPawnsSpawned)
                 {
                     if (comp.Has(p) || !PurposeUtil.IsTracked(p) || p.story == null) continue;
-                    var pp = PurposeGenerator.Generate(p);
-                    if (pp != null) comp.Set(p, pp);
+                    // Avant le traitement : une generation qui leve bloquait toute la colonie.
+                    try
+                    {
+                        var pp = PurposeGenerator.Generate(p);
+                        if (pp != null) comp.Set(p, pp);
+                    }
+                    catch (Exception e)
+                    {
+                        ReportPawnFailure("purpose generation", p, e);
+                    }
                 }
             }
         }
@@ -268,7 +301,7 @@ namespace PurposeOfTheRim
                 PurposeGenerator.AddObjectives(pawn, purpose, tier, missing, now);
             }
             if (allActiveObjectivesUsable
-                && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Arc) == 0
+                && purpose.Arc != null
                 && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Medium) == 0
                 && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Small) == 0)
                 purpose.objectiveSystemVersion = ObjectiveLifecyclePolicy.CurrentVersion;

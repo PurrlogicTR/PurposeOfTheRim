@@ -7,6 +7,9 @@ namespace PurposeOfTheRim
     // Plus exigeant que ObjectiveWorker_HasRole (n'importe quel role). Binaire.
     public class ObjectiveWorker_IdeoLeader : ObjectiveWorker
     {
+        public override bool CanAssign(Pawn pawn)
+            => ModsConfig.IdeologyActive && pawn?.Ideo != null && !(Find.IdeoManager?.classicMode ?? false);
+
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
         {
             if (!ModsConfig.IdeologyActive) return false;

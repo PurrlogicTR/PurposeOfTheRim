@@ -2,118 +2,118 @@
 <LanguageData>
 
   <Purpose_Lifebinder.degreeDatas.0.label>lieur de vie</Purpose_Lifebinder.degreeDatas.0.label>
-  <Purpose_Lifebinder.degreeDatas.0.description>Il s'est battu pour garder tout le monde en vie, et a gagné. Soigner lui est désormais une seconde nature.</Purpose_Lifebinder.degreeDatas.0.description>
+  <Purpose_Lifebinder.degreeDatas.0.description>A lutté pour garder tout le monde en vie, et a gagné. Soigner est désormais une seconde nature.</Purpose_Lifebinder.degreeDatas.0.description>
 
   <Purpose_Bloodsworn.degreeDatas.0.label>juré de sang</Purpose_Bloodsworn.degreeDatas.0.label>
-  <Purpose_Bloodsworn.degreeDatas.0.description>Il est devenu le guerrier qu'il était destiné à être. La douleur le ralentit à peine.</Purpose_Bloodsworn.degreeDatas.0.description>
+  <Purpose_Bloodsworn.degreeDatas.0.description>A forgé sa légende au fil des batailles. La douleur ralentit à peine ses gestes.</Purpose_Bloodsworn.degreeDatas.0.description>
 
   <Purpose_BelovedSoul.degreeDatas.0.label>âme aimée</Purpose_BelovedSoul.degreeDatas.0.label>
-  <Purpose_BelovedSoul.degreeDatas.0.description>Il a gagné la confiance profonde de son entourage, et la porte avec une fierté tranquille.</Purpose_BelovedSoul.degreeDatas.0.description>
+  <Purpose_BelovedSoul.degreeDatas.0.description>A gagné la confiance profonde de son entourage, et la porte avec une fierté tranquille.</Purpose_BelovedSoul.degreeDatas.0.description>
 
-  <Purpose_SelfMade.degreeDatas.0.label>fait par soi-même</Purpose_SelfMade.degreeDatas.0.label>
-  <Purpose_SelfMade.degreeDatas.0.description>Il a bâti sa maîtrise seul, à sa façon. Ça se voit dans tout ce qu'il fait.</Purpose_SelfMade.degreeDatas.0.description>
+  <Purpose_SelfMade.degreeDatas.0.label>autodidacte</Purpose_SelfMade.degreeDatas.0.label>
+  <Purpose_SelfMade.degreeDatas.0.description>A bâti sa maîtrise en solitaire, à sa façon. Cela se ressent dans chaque geste.</Purpose_SelfMade.degreeDatas.0.description>
 
   <Purpose_Renowned.degreeDatas.0.label>renommé</Purpose_Renowned.degreeDatas.0.label>
-  <Purpose_Renowned.degreeDatas.0.description>Il est connu et respecté de tous. On l'écoute quand il parle.</Purpose_Renowned.degreeDatas.0.description>
+  <Purpose_Renowned.degreeDatas.0.description>Connaît la gloire et le respect de tous. Quand sa voix s'élève, on écoute.</Purpose_Renowned.degreeDatas.0.description>
 
   <Purpose_Virtuoso.degreeDatas.0.label>virtuose</Purpose_Virtuoso.degreeDatas.0.label>
-  <Purpose_Virtuoso.degreeDatas.0.description>Il a atteint la vraie maîtrise, travaillant avec l'aisance de celui qui n'a plus rien à prouver.</Purpose_Virtuoso.degreeDatas.0.description>
+  <Purpose_Virtuoso.degreeDatas.0.description>A atteint la vraie maîtrise, travaillant avec l'aisance de qui n'a plus rien à prouver.</Purpose_Virtuoso.degreeDatas.0.description>
 
   <Purpose_Butcher.degreeDatas.0.label>boucher d'hommes</Purpose_Butcher.degreeDatas.0.label>
-  <Purpose_Butcher.degreeDatas.0.description>Il a tué tant de gens que la peur ne l'atteint plus. La douleur l'effleure à peine.</Purpose_Butcher.degreeDatas.0.description>
+  <Purpose_Butcher.degreeDatas.0.description>A tué tant de gens que la peur n'a plus de prise. La douleur l'effleure à peine.</Purpose_Butcher.degreeDatas.0.description>
 
   <Purpose_Chosen.degreeDatas.0.label>l'élu</Purpose_Chosen.degreeDatas.0.label>
-  <Purpose_Chosen.degreeDatas.0.description>Il porte le poids d'un mandat sacré. Les autres se taisent et l'écoutent quand il parle.</Purpose_Chosen.degreeDatas.0.description>
+  <Purpose_Chosen.degreeDatas.0.description>Porte le poids d'un mandat sacré. Les autres se taisent et écoutent quand sa voix résonne.</Purpose_Chosen.degreeDatas.0.description>
 
   <Purpose_Magnate.degreeDatas.0.label>magnat</Purpose_Magnate.degreeDatas.0.label>
-  <Purpose_Magnate.degreeDatas.0.description>Il a bâti une fortune à partir de rien et n'a jamais perdu le flair des affaires.</Purpose_Magnate.degreeDatas.0.description>
+  <Purpose_Magnate.degreeDatas.0.description>A bâti une fortune à partir de rien et n'a jamais perdu le flair des affaires.</Purpose_Magnate.degreeDatas.0.description>
 
   <Purpose_Unbreakable.degreeDatas.0.label>incassable</Purpose_Unbreakable.degreeDatas.0.label>
-  <Purpose_Unbreakable.degreeDatas.0.description>Il a survécu à tout ce qui a tenté de le tuer, et refuse simplement de tomber.</Purpose_Unbreakable.degreeDatas.0.description>
+  <Purpose_Unbreakable.degreeDatas.0.description>A survécu à tout ce qui a tenté d'y mettre fin, et refuse simplement de tomber.</Purpose_Unbreakable.degreeDatas.0.description>
 
-  <Purpose_Progenitor.degreeDatas.0.label>géniteur</Purpose_Progenitor.degreeDatas.0.label>
-  <Purpose_Progenitor.degreeDatas.0.description>Il a élevé une lignée qui lui survivra. Une présence rassurante pour ceux qu'il guide.</Purpose_Progenitor.degreeDatas.0.description>
+  <Purpose_Progenitor.degreeDatas.0.label>fondateur de lignée</Purpose_Progenitor.degreeDatas.0.label>
+  <Purpose_Progenitor.degreeDatas.0.description>A élevé une lignée qui lui survivra. Une présence rassurante pour son entourage.</Purpose_Progenitor.degreeDatas.0.description>
 
   <Purpose_Beastlord.degreeDatas.0.label>seigneur des bêtes</Purpose_Beastlord.degreeDatas.0.label>
-  <Purpose_Beastlord.degreeDatas.0.description>Il évolue parmi les bêtes comme l'une d'elles, à l'aise et sans crainte.</Purpose_Beastlord.degreeDatas.0.description>
+  <Purpose_Beastlord.degreeDatas.0.description>Évolue parmi les bêtes comme l'une d'elles, à l'aise et sans crainte.</Purpose_Beastlord.degreeDatas.0.description>
 
-  <Purpose_Mechlord.degreeDatas.0.label>seigneur des mechs</Purpose_Mechlord.degreeDatas.0.label>
-  <Purpose_Mechlord.degreeDatas.0.description>L'acier lui obéit sans un mot. Il commande les machines comme des prolongements de sa volonté.</Purpose_Mechlord.degreeDatas.0.description>
+  <Purpose_Mechlord.degreeDatas.0.label>seigneur des mécanoïdes</Purpose_Mechlord.degreeDatas.0.label>
+  <Purpose_Mechlord.degreeDatas.0.description>L'acier lui obéit sans un mot. Commande les machines comme des prolongements de sa volonté.</Purpose_Mechlord.degreeDatas.0.description>
 
-  <Purpose_Ascended.degreeDatas.0.label>ascensionné</Purpose_Ascended.degreeDatas.0.label>
-  <Purpose_Ascended.degreeDatas.0.description>Il s'est défait de sa fragilité morceau par morceau. Il est plus que chair désormais.</Purpose_Ascended.degreeDatas.0.description>
+  <Purpose_Ascended.degreeDatas.0.label>transcendé</Purpose_Ascended.degreeDatas.0.label>
+  <Purpose_Ascended.degreeDatas.0.description>A laissé derrière soi la fragilité de la chair morceau par morceau. Dépasse désormais la condition humaine.</Purpose_Ascended.degreeDatas.0.description>
 
   <Purpose_Touched.degreeDatas.0.label>touché</Purpose_Touched.degreeDatas.0.label>
-  <Purpose_Touched.degreeDatas.0.description>Il est allé là où les sains d'esprit ne peuvent suivre, et en est revenu étrange et curieusement envoûtant.</Purpose_Touched.degreeDatas.0.description>
+  <Purpose_Touched.degreeDatas.0.description>A franchi des frontières que les sains d'esprit ne peuvent suivre, en rapportant une présence étrange et curieusement envoûtante.</Purpose_Touched.degreeDatas.0.description>
 
   <Purpose_Voidslayer.degreeDatas.0.label>tueur du vide</Purpose_Voidslayer.degreeDatas.0.label>
-  <Purpose_Voidslayer.degreeDatas.0.description>Il a affronté les choses du noir et les a éventrées. Peu de choses l'effraient encore.</Purpose_Voidslayer.degreeDatas.0.description>
+  <Purpose_Voidslayer.degreeDatas.0.description>A affronté les choses du noir et les a éventrées. Peu de choses l'effraient encore.</Purpose_Voidslayer.degreeDatas.0.description>
 
   <Purpose_Sig_Devourer.degreeDatas.0.label>dévoreur</Purpose_Sig_Devourer.degreeDatas.0.label>
-  <Purpose_Sig_Devourer.degreeDatas.0.description>Il a mangé de ses semblables sans en ressentir la honte. Plus rien ne lui retourne l'estomac.</Purpose_Sig_Devourer.degreeDatas.0.description>
+  <Purpose_Sig_Devourer.degreeDatas.0.description>A mangé de ses semblables sans en ressentir la honte. Plus rien ne lui retourne l'estomac.</Purpose_Sig_Devourer.degreeDatas.0.description>
 
   <Purpose_Sig_Tracker.degreeDatas.0.label>maître chasseur</Purpose_Sig_Tracker.degreeDatas.0.label>
-  <Purpose_Sig_Tracker.degreeDatas.0.description>Il lit la nature sauvage comme une page et ne rentre jamais les mains vides.</Purpose_Sig_Tracker.degreeDatas.0.description>
+  <Purpose_Sig_Tracker.degreeDatas.0.description>Lit la nature sauvage comme un livre ouvert et ne rentre jamais les mains vides.</Purpose_Sig_Tracker.degreeDatas.0.description>
 
   <Purpose_Sig_Architect.degreeDatas.0.label>maître bâtisseur</Purpose_Sig_Architect.degreeDatas.0.label>
-  <Purpose_Sig_Architect.degreeDatas.0.description>Il a élevé quelque chose fait pour tenir des générations, et bâtit avec une calme certitude.</Purpose_Sig_Architect.degreeDatas.0.description>
+  <Purpose_Sig_Architect.degreeDatas.0.description>A élevé un ouvrage fait pour tenir des générations, et bâtit avec une calme certitude.</Purpose_Sig_Architect.degreeDatas.0.description>
 
-  <Purpose_Sig_Auteur.degreeDatas.0.label>auteur</Purpose_Sig_Auteur.degreeDatas.0.label>
-  <Purpose_Sig_Auteur.degreeDatas.0.description>Il a créé quelque chose d'assez beau pour qu'on s'en souvienne, et n'a jamais perdu la main.</Purpose_Sig_Auteur.degreeDatas.0.description>
+  <Purpose_Sig_Auteur.degreeDatas.0.label>maître artiste</Purpose_Sig_Auteur.degreeDatas.0.label>
+  <Purpose_Sig_Auteur.degreeDatas.0.description>A créé une œuvre assez belle pour qu'on s'en souvienne, et n'a jamais perdu la main.</Purpose_Sig_Auteur.degreeDatas.0.description>
 
   <Purpose_Sig_Nourisher.degreeDatas.0.label>nourricier</Purpose_Sig_Nourisher.degreeDatas.0.label>
-  <Purpose_Sig_Nourisher.degreeDatas.0.description>Il a nourri toute une colonie à travers les temps durs, et tient une cuisine d'une efficacité tranquille.</Purpose_Sig_Nourisher.degreeDatas.0.description>
+  <Purpose_Sig_Nourisher.degreeDatas.0.description>A nourri toute une colonie à travers les temps durs, et tient une cuisine d'une efficacité tranquille.</Purpose_Sig_Nourisher.degreeDatas.0.description>
 
   <Purpose_Sig_Enduring.degreeDatas.0.label>endurant</Purpose_Sig_Enduring.degreeDatas.0.label>
-  <Purpose_Sig_Enduring.degreeDatas.0.description>Il a traversé une douleur qui en briserait d'autres, et a appris à la porter.</Purpose_Sig_Enduring.degreeDatas.0.description>
+  <Purpose_Sig_Enduring.degreeDatas.0.description>A traversé une douleur qui en briserait d'autres, et a appris à la porter.</Purpose_Sig_Enduring.degreeDatas.0.description>
 
   <Purpose_Sig_Greenhand.degreeDatas.0.label>main verte</Purpose_Sig_Greenhand.degreeDatas.0.label>
   <Purpose_Sig_Greenhand.degreeDatas.0.description>Sous ses soins, des choses poussent qui ne poussent pour personne d'autre.</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
   <!-- Vague 4 -->
   <Purpose_Sig_Ascendant.degreeDatas.0.label>ascendant</Purpose_Sig_Ascendant.degreeDatas.0.label>
-  <Purpose_Sig_Ascendant.degreeDatas.0.description>Il a suivi les voies psychiques jusqu'à leur terme. Le voile ne s'est jamais tout à fait refermé derrière lui.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>A suivi les voies psychiques jusqu'à leur terme. Le voile ne s'est jamais tout à fait refermé depuis.</Purpose_Sig_Ascendant.degreeDatas.0.description>
 
   <Purpose_Sig_Highborn.degreeDatas.0.label>haute naissance</Purpose_Sig_Highborn.degreeDatas.0.label>
-  <Purpose_Sig_Highborn.degreeDatas.0.description>Il s'est hissé jusqu'aux plus hautes cours, et le port de tête ne l'a jamais quitté.</Purpose_Sig_Highborn.degreeDatas.0.description>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>A gravi les marches des plus hautes cours, et ce port de tête ne disparaît jamais.</Purpose_Sig_Highborn.degreeDatas.0.description>
 
   <Purpose_Sig_Prophet.degreeDatas.0.label>prophète</Purpose_Sig_Prophet.degreeDatas.0.label>
-  <Purpose_Sig_Prophet.degreeDatas.0.description>Il est devenu la voix que sa foi écoute. Quand il parle, les autres se taisent.</Purpose_Sig_Prophet.degreeDatas.0.description>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>Incarne la voix que sa foi écoute. Quand sa parole retentit, les autres se taisent.</Purpose_Sig_Prophet.degreeDatas.0.description>
 
   <Purpose_Sig_Genewoven.degreeDatas.0.label>tissé de gènes</Purpose_Sig_Genewoven.degreeDatas.0.label>
   <Purpose_Sig_Genewoven.degreeDatas.0.description>Son corps est désormais son œuvre, cousu brin par brin en quelque chose de choisi.</Purpose_Sig_Genewoven.degreeDatas.0.description>
 
-  <Purpose_Sig_Suppressor.degreeDatas.0.label>mateur d'horreurs</Purpose_Sig_Suppressor.degreeDatas.0.label>
-  <Purpose_Sig_Suppressor.degreeDatas.0.description>Il a enchaîné des horreurs à mains nues et survécu. Peu de choses de ce monde l'effraient encore.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>dompteur d'horreurs</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>A enchaîné des horreurs à mains nues et survécu. Peu de choses de ce monde l'effraient encore.</Purpose_Sig_Suppressor.degreeDatas.0.description>
 
   <Purpose_Sig_Erudite.degreeDatas.0.label>érudit accompli</Purpose_Sig_Erudite.degreeDatas.0.label>
-  <Purpose_Sig_Erudite.degreeDatas.0.description>Il a arraché des réponses à l'obscurité jusqu'à ce que le monde ait un sens. Apprendre est devenu un réflexe.</Purpose_Sig_Erudite.degreeDatas.0.description>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>A arraché des réponses à l'obscurité jusqu'à ce que le monde ait un sens. Apprendre est devenu un réflexe.</Purpose_Sig_Erudite.degreeDatas.0.description>
 
   <Purpose_Sig_Shepherd.degreeDatas.0.label>berger</Purpose_Sig_Shepherd.degreeDatas.0.label>
-  <Purpose_Sig_Shepherd.degreeDatas.0.description>Il a fait de ses ennemis une famille, un mot patient à la fois. Les gens s'ouvrent à lui.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>A fait de ses ennemis une famille, un mot patient à la fois. Les gens lui ouvrent leur cœur.</Purpose_Sig_Shepherd.degreeDatas.0.description>
 
   <Purpose_Sig_Deepborn.degreeDatas.0.label>né des profondeurs</Purpose_Sig_Deepborn.degreeDatas.0.label>
-  <Purpose_Sig_Deepborn.degreeDatas.0.description>Il a taillé son rêve dans la roche vive. La pierre cède sous ses mains comme une vieille amie.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>A taillé son rêve dans la roche vive. La pierre cède sous ses mains comme une vieille amie.</Purpose_Sig_Deepborn.degreeDatas.0.description>
 
   <Purpose_Sig_Deadeye.degreeDatas.0.label>œil de lynx</Purpose_Sig_Deadeye.degreeDatas.0.label>
   <Purpose_Sig_Deadeye.degreeDatas.0.description>Cent tirs parfaits ont appris à ses mains une immobilité que peu de gens connaissent.</Purpose_Sig_Deadeye.degreeDatas.0.description>
 
   <Purpose_Sig_Roadlord.degreeDatas.0.label>seigneur de la route</Purpose_Sig_Roadlord.degreeDatas.0.label>
-  <Purpose_Sig_Roadlord.degreeDatas.0.description>Il a vécu son rêve à pleins gaz. L'immobilité est la seule chose qui le fatigue.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>A vécu son rêve à pleins gaz. L'immobilité est la seule chose qui fatigue.</Purpose_Sig_Roadlord.degreeDatas.0.description>
 
   <Purpose_Sig_Tidebound.degreeDatas.0.label>lié aux marées</Purpose_Sig_Tidebound.degreeDatas.0.label>
   <Purpose_Sig_Tidebound.degreeDatas.0.description>Une vie au bord de l'eau lui a appris une patience qui ne s'épuise jamais.</Purpose_Sig_Tidebound.degreeDatas.0.description>
 
   <Purpose_Sig_Helmbound.degreeDatas.0.label>lié à la barre</Purpose_Sig_Helmbound.degreeDatas.0.label>
-  <Purpose_Sig_Helmbound.degreeDatas.0.description>Le vaisseau lui répond désormais comme un second corps. Il ne regarde plus jamais le sol de la même façon.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>Le vaisseau lui répond désormais comme un second corps. Le sol n'aura plus jamais le même aspect.</Purpose_Sig_Helmbound.degreeDatas.0.description>
 
   <Purpose_Sig_Specialist.degreeDatas.0.label>vrai spécialiste</Purpose_Sig_Specialist.degreeDatas.0.label>
-  <Purpose_Sig_Specialist.degreeDatas.0.description>Il a réduit sa vie entière à un seul art, et cela l'a rendu redoutable.</Purpose_Sig_Specialist.degreeDatas.0.description>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>A consacré sa vie entière à un seul art, pour atteindre une maîtrise redoutable.</Purpose_Sig_Specialist.degreeDatas.0.description>
 
   <Purpose_Sig_Ironclad.degreeDatas.0.label>cuirassé</Purpose_Sig_Ironclad.degreeDatas.0.label>
-  <Purpose_Sig_Ironclad.degreeDatas.0.description>Il s'est scellé dans un acier qui marche et n'a jamais regardé en arrière. Le poids est devenu son foyer.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>A choisi de se sceller dans une carapace d'acier ambulante sans jamais regarder en arrière. Ce poids est devenu son foyer.</Purpose_Sig_Ironclad.degreeDatas.0.description>
 
   <Purpose_Sig_Archon.degreeDatas.0.label>archonte</Purpose_Sig_Archon.degreeDatas.0.label>
-  <Purpose_Sig_Archon.degreeDatas.0.description>Il a gravi les voies psychiques plus haut que la plupart des esprits ne peuvent le supporter, et en est revenu changé.</Purpose_Sig_Archon.degreeDatas.0.description>
+  <Purpose_Sig_Archon.degreeDatas.0.description>A gravi les voies psychiques plus haut que la plupart des esprits ne peuvent le supporter, et rien n'est plus pareil depuis.</Purpose_Sig_Archon.degreeDatas.0.description>
 
 </LanguageData>

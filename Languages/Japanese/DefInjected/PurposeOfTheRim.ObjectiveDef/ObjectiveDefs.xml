@@ -36,20 +36,57 @@
   <Purpose_Arc_Gardener.label>豊かに実る庭を育てる</Purpose_Arc_Gardener.label>
 
   <Purpose_Medium_Skilled.label>役立つ技術を極める</Purpose_Medium_Skilled.label>
-  <Purpose_Medium_Trusted.label>コロニーの信頼を得る</Purpose_Medium_Trusted.label>
+  <Purpose_Medium_Trusted.label>入植地の信頼を得る</Purpose_Medium_Trusted.label>
   <Purpose_Medium_Veteran.label>実戦経験を積む</Purpose_Medium_Veteran.label>
   <Purpose_Medium_Prosperous.label>豊かな故郷を築く</Purpose_Medium_Prosperous.label>
-  <Purpose_Medium_Cook.label>コロニーを十分に養う</Purpose_Medium_Cook.label>
-  <Purpose_Medium_Tend.label>熟練の介護者になる</Purpose_Medium_Tend.label>
-  <Purpose_Medium_Construct.label>自らの手でコロニーを築く</Purpose_Medium_Construct.label>
+  <Purpose_Medium_Cook.label>入植地を十分に養う</Purpose_Medium_Cook.label>
+  <Purpose_Medium_Tend.label>頼れる治療者になる</Purpose_Medium_Tend.label>
+  <Purpose_Medium_Construct.label>自らの手で入植地を築く</Purpose_Medium_Construct.label>
   <Purpose_Medium_Mine.label>大地から富を掘り出す</Purpose_Medium_Mine.label>
   <Purpose_Medium_Hunt.label>熟練の狩人になる</Purpose_Medium_Hunt.label>
   <Purpose_Medium_Tame.label>忠実な群れを育てる</Purpose_Medium_Tame.label>
-  <Purpose_Medium_Research.label>コロニーの知識を前進させる</Purpose_Medium_Research.label>
+  <Purpose_Medium_Research.label>入植地の知識を前進させる</Purpose_Medium_Research.label>
   <Purpose_Medium_Bionics.label>機械で肉体を強化する</Purpose_Medium_Bionics.label>
 
   <Purpose_Medium_Hunt.completionHint>この目標を受けた後に動物を30体狩って倒す。</Purpose_Medium_Hunt.completionHint>
   <Purpose_Minor_Aurora.completionHint>オーロラを見る。</Purpose_Minor_Aurora.completionHint>
   <Purpose_Minor_Fishing.completionHint>8時間釣りをする。</Purpose_Minor_Fishing.completionHint>
+
+  <!-- completion -->
+  <Purpose_Arc_Archon.label>サイキックの道を登りつめる</Purpose_Arc_Archon.label>
+  <Purpose_Arc_Consul.label>最上位の貴族に昇りつめる</Purpose_Arc_Consul.label>
+  <Purpose_Arc_Deadeye.label>不可能な一射を決める</Purpose_Arc_Deadeye.label>
+  <Purpose_Arc_Delver.label>岩から王国を切り拓く</Purpose_Arc_Delver.label>
+  <Purpose_Arc_Fisher.label>竿と糸で生きる</Purpose_Arc_Fisher.label>
+  <Purpose_Arc_Geneshaper.label>自分の肉体を書き換える</Purpose_Arc_Geneshaper.label>
+  <Purpose_Arc_Prophet.label>信仰の声となる</Purpose_Arc_Prophet.label>
+  <Purpose_Arc_Psion.label>アルコテックの精神と交信する</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Redeemer.label>敵を家族に変える</Purpose_Arc_Redeemer.label>
+  <Purpose_Arc_Roadborn.label>旅の途上に生きる</Purpose_Arc_Roadborn.label>
+  <Purpose_Arc_Scholar.label>世界の秘密を解き明かす</Purpose_Arc_Scholar.label>
+  <Purpose_Arc_Skyfarer.label>舵と一体になる</Purpose_Arc_Skyfarer.label>
+  <Purpose_Arc_Specialist.label>真の専門家と認められる</Purpose_Arc_Specialist.label>
+  <Purpose_Arc_Suppressor.label>恐怖を生きたまま引きずり下ろす</Purpose_Arc_Suppressor.label>
+  <Purpose_Arc_Warcasket.label>生ける要塞となる</Purpose_Arc_Warcasket.label>
+  <Purpose_Minor_Aurora.label>空が燃えるのを見る</Purpose_Minor_Aurora.label>
+  <Purpose_Minor_Catharsis.label>真のカタルシスを知る</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_CheatDeath.label>死から蘇る</Purpose_Minor_CheatDeath.label>
+  <Purpose_Minor_Construct.label>自分の手で造る</Purpose_Minor_Construct.label>
+  <Purpose_Minor_Cook.label>料理を百食作る</Purpose_Minor_Cook.label>
+  <Purpose_Minor_Drive.label>ハンドルを握る</Purpose_Minor_Drive.label>
+  <Purpose_Minor_Faithful.label>揺るぎない信念に至る</Purpose_Minor_Faithful.label>
+  <Purpose_Minor_FirstEntity.label>恐怖の存在をひとつ倒す</Purpose_Minor_FirstEntity.label>
+  <Purpose_Minor_Fishing.label>釣りの忍耐を学ぶ</Purpose_Minor_Fishing.label>
+  <Purpose_Minor_Harvest.label>大収穫を迎える</Purpose_Minor_Harvest.label>
+  <Purpose_Minor_Hunt.label>狩人としての力を示す</Purpose_Minor_Hunt.label>
+  <Purpose_Minor_Luciferium.label>メカナイトの悪魔を受け入れる</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_Mechlink.label>メカリンクと結ばれる</Purpose_Minor_Mechlink.label>
+  <Purpose_Minor_Mine.label>大地の奥深くを掘る</Purpose_Minor_Mine.label>
+  <Purpose_Minor_Psylink.label>サイリンクに目覚める</Purpose_Minor_Psylink.label>
+  <Purpose_Minor_Recruit.label>敵を味方につける</Purpose_Minor_Recruit.label>
+  <Purpose_Minor_Tame.label>野生の生き物を飼いならす</Purpose_Minor_Tame.label>
+  <Purpose_Minor_Tend.label>傷ついた者を看護する</Purpose_Minor_Tend.label>
+  <Purpose_Minor_Title.label>宮廷に居場所を得る</Purpose_Minor_Title.label>
+  <Purpose_Minor_Vacskin.label>真空を生き延びられるものにする</Purpose_Minor_Vacskin.label>
 
 </LanguageData>
