@@ -6,9 +6,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Moteur appele ~ toutes les heures par le GameComponent : assignation paresseuse,
-    // revelation des objectifs caches (lettre), accomplissement (trait + memoire + lettre),
-    // declenchement des cauchemars (check horaire). Pas de jauge : tout est event-driven.
     public static class PurposeEngine
     {
         private static readonly List<Pawn> purgeBuffer = new List<Pawn>();
@@ -17,10 +14,8 @@ namespace PurposeOfTheRim
         {
             int now = Find.TickManager.TicksGame;
 
-            // Purge : ne garder que ce qui est a nous (colon / prisonnier) et vivant. Nettoie
-            // les entrees residuelles (cryo, ennemis, pawns du monde), y compris celles d'une
-            // ancienne sauvegarde. La memoire ne contient donc QUE des colons/prisonniers.
-            // Liste de purge reutilisee : aucune allocation quand rien n'est a retirer.
+            // Purge ce qui n'est pas a nous (cryo, ennemis, monde, ancienne sauvegarde).
+            // Liste reutilisee : aucune allocation quand rien n'est a retirer.
             purgeBuffer.Clear();
             foreach (var kv in comp.All)
                 if (PurposeUtil.ShouldForget(kv.Key))
@@ -31,10 +26,8 @@ namespace PurposeOfTheRim
 
             AssignMissingColonists(comp);
 
-            // Traitement : colons LIBRES presents uniquement. Les prisonniers sont assignes
-            // (onglet visible une fois captures) mais n'ont ni lettres, ni cauchemars, ni
-            // comportements actifs tant qu'ils ne sont pas recrutes. Pas de .ToList() : la
-            // boucle ne modifie pas le dictionnaire.
+            // Colons libres presents uniquement : les prisonniers sont assignes mais n'ont ni lettre,
+            // ni cauchemar, ni comportement tant qu'ils ne sont pas recrutes.
             foreach (var kv in comp.All)
             {
                 Pawn pawn = kv.Key;
@@ -84,7 +77,6 @@ namespace PurposeOfTheRim
                     && now - os.assignedTick >= os.def.revealAfterTicks)
                 {
                     os.revealed = true;
-                    // Les objectifs caches passent par le chemin normal de recompense.
                     if (os.def.Worker != null && os.def.Worker.IsComplete(pawn, os))
                     {
                         os.completed = true;
@@ -123,7 +115,6 @@ namespace PurposeOfTheRim
             => Log.ErrorOnce($"[Purpose of the Rim] {stage} failed for {pawn.ThingID}: {e}",
                 pawn.thingIDNumber ^ stage.GetHashCode());
 
-        // Declenche depuis un evenement externe (ex: mort d'un proche) via le moteur.
         public static void NotifyEvent(PurposeContext ctx)
         {
             var comp = GameComponent_PurposeTracker.Get();
@@ -161,29 +152,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        public static void DebugComplete(Pawn pawn)
-        {
-            var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
-            var arc = pp?.Arc;
-            if (arc == null) return;
-            arc.revealed = true;
-            if (!arc.completed)
-            {
-                arc.completed = true;
-                Complete(pawn, arc);
-            }
-        }
-
-        public static void DebugTriggerNightmare(Pawn pawn)
-        {
-            var pp = GameComponent_PurposeTracker.Get()?.Get(pawn);
-            if (pp?.nightmare?.def == null || pp.nightmare.triggered) return;
-            TriggerNightmare(pawn, pp);
-        }
-
-        // Annonce un grand moment : bandeau maison + lettre archivee en sourdine, ou lettre
-        // RimWorld classique selon le reglage. Centralise pour que tous les events aient la
-        // meme presentation.
         private static void Announce(TaggedString label, TaggedString text, LetterDef letterDef,
             PurposeToastKind kind, Pawn pawn)
         {
@@ -200,8 +168,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        // Icone du drive du pawn pour le bandeau (null si absente : le bandeau s'affiche
-        // alors sans icone, juste barre d'accent + texte).
         private static Texture2D DriveIcon(Pawn pawn)
         {
             var d = GameComponent_PurposeTracker.Get()?.Get(pawn)?.drive;
@@ -213,13 +179,6 @@ namespace PurposeOfTheRim
             if (pawn?.story?.traits == null || drive?.failureScar == null) return;
             if (drive.failureChance <= 0f || !Rand.Chance(drive.failureChance)) return;
             ApplyScar(pawn, drive.failureScar);
-        }
-
-        // Outil de test (debug) : pose la cicatrice du drive immediatement, sans le tirage.
-        public static void DebugForceScar(Pawn pawn)
-        {
-            var drive = GameComponent_PurposeTracker.Get()?.Get(pawn)?.drive;
-            if (drive?.failureScar != null) ApplyScar(pawn, drive.failureScar);
         }
 
         private static void ApplyScar(Pawn pawn, TraitDef scarDef)

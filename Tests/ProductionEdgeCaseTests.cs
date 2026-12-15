@@ -77,8 +77,8 @@ namespace PurposeOfTheRim.Tests
         {
             // FillTab tourne a chaque frame tant que l'onglet est ouvert.
             string tab = LoadSource("UI", "ITab_Pawn_Purpose.cs");
-            string fillTab = Between(tab, "protected override void FillTab()", "// ---- Mesures ----");
-            string draw = Between(tab, "// ---- Rendu ----", "// Icone si presente");
+            string fillTab = Between(tab, "protected override void FillTab()", "private void RefreshLayout(");
+            string draw = Between(tab, "private void DrawDriveCard(", "private void DrawBadge(");
 
             Assert.DoesNotContain("new List<", fillTab);
             Assert.Contains("RefreshLayout(pawn, pp, width);", fillTab);
@@ -93,7 +93,7 @@ namespace PurposeOfTheRim.Tests
             // GameComponentUtility attrape l'exception mais saute tout le reste du passage.
             string engine = LoadSource("Core", "PurposeEngine.cs");
             string tick = Between(engine, "public static void Tick(", "private static void ProcessPawn(");
-            string assign = Between(engine, "private static void AssignMissingColonists(", "public static void DebugComplete(");
+            string assign = Between(engine, "private static void AssignMissingColonists(", "private static void Announce(");
 
             Assert.Contains("ProcessPawn(pawn, pp, now);", tick);
             Assert.Contains("catch (Exception e)", tick);

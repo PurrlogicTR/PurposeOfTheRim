@@ -65,7 +65,6 @@ namespace PurposeOfTheRim
                 try { harmony.CreateClassProcessor(type).Patch(); }
                 catch (Exception e) { Log.Error($"[Purpose of the Rim] patch {type.Name} failed: {e}"); }
             }
-            Log.Message("[Purpose of the Rim] loaded");
         }
     }
 }
