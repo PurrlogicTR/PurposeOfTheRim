@@ -301,7 +301,7 @@ namespace PurposeOfTheRim
                 PurposeGenerator.AddObjectives(pawn, purpose, tier, missing, now);
             }
             if (allActiveObjectivesUsable
-                && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Arc) == 0
+                && purpose.Arc != null
                 && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Medium) == 0
                 && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Small) == 0)
                 purpose.objectiveSystemVersion = ObjectiveLifecyclePolicy.CurrentVersion;

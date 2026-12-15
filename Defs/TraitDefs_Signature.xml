@@ -10,11 +10,11 @@
 
   <TraitDef>
     <defName>Purpose_Lifebinder</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>lifebinder</label>
         <description>They fought to keep everyone alive, and won. Healing comes to them as second nature now.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <MedicalTendQuality>0.10</MedicalTendQuality>
           <MedicalTendSpeed>0.20</MedicalTendSpeed>
@@ -25,11 +25,11 @@
 
   <TraitDef>
     <defName>Purpose_Bloodsworn</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>bloodsworn</label>
         <description>They became the warrior they always meant to be. Pain barely slows them.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>0.10</PainShockThreshold>
           <MoveSpeed>0.10</MoveSpeed>
@@ -40,11 +40,11 @@
 
   <TraitDef>
     <defName>Purpose_BelovedSoul</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>beloved soul</label>
         <description>They earned the deep trust of those around them, and carry it with quiet pride.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.18</SocialImpact>
         </statOffsets>
@@ -54,11 +54,11 @@
 
   <TraitDef>
     <defName>Purpose_SelfMade</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>self-made</label>
         <description>They built their mastery alone, their own way. It shows in everything they do.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
         </statOffsets>
@@ -68,11 +68,11 @@
 
   <TraitDef>
     <defName>Purpose_Renowned</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>renowned</label>
         <description>They are known and respected far and wide. People listen when they speak.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.10</SocialImpact>
           <TradePriceImprovement>0.05</TradePriceImprovement>
@@ -83,11 +83,11 @@
 
   <TraitDef>
     <defName>Purpose_Virtuoso</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>virtuoso</label>
         <description>They reached true mastery, working with the ease of someone who has nothing left to prove.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
         </statOffsets>
@@ -99,11 +99,11 @@
 
   <TraitDef>
     <defName>Purpose_Butcher</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>butcher of men</label>
         <description>They have killed so many that fear no longer touches them. Pain barely registers.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>0.10</PainShockThreshold>
           <MoveSpeed>0.06</MoveSpeed>
@@ -114,11 +114,11 @@
 
   <TraitDef>
     <defName>Purpose_Chosen</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>the chosen</label>
         <description>They carry the weight of a sacred mandate. Others fall silent and listen when they speak.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.18</SocialImpact>
         </statOffsets>
@@ -128,11 +128,11 @@
 
   <TraitDef>
     <defName>Purpose_Magnate</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>magnate</label>
         <description>They built a fortune from nothing and never lost the eye for a deal.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <TradePriceImprovement>0.10</TradePriceImprovement>
         </statOffsets>
@@ -142,11 +142,11 @@
 
   <TraitDef>
     <defName>Purpose_Unbreakable</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>unbreakable</label>
         <description>They have outlived everything that tried to kill them, and simply refuse to fall.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>0.18</PainShockThreshold>
         </statOffsets>
@@ -156,11 +156,11 @@
 
   <TraitDef>
     <defName>Purpose_Progenitor</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>progenitor</label>
         <description>They raised a line that will outlast them. A steadying presence to those they guide.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.10</SocialImpact>
           <WorkSpeedGlobal>0.04</WorkSpeedGlobal>
@@ -171,11 +171,11 @@
 
   <TraitDef>
     <defName>Purpose_Beastlord</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>beastlord</label>
         <description>They move among beasts as one of them, easy and unafraid.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <MoveSpeed>0.10</MoveSpeed>
         </statOffsets>
@@ -185,11 +185,11 @@
 
   <TraitDef>
     <defName>Purpose_Mechlord</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>mechlord</label>
         <description>Steel obeys them without a word. They command machines like extensions of their own will.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
         </statOffsets>
@@ -199,11 +199,11 @@
 
   <TraitDef>
     <defName>Purpose_Ascended</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>ascended</label>
         <description>They shed their frailty piece by piece. They are more than flesh now.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
           <MoveSpeed>0.08</MoveSpeed>
@@ -214,11 +214,11 @@
 
   <TraitDef>
     <defName>Purpose_Touched</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>touched</label>
         <description>They went somewhere the sane cannot follow, and came back strange and oddly compelling.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.08</SocialImpact>
         </statOffsets>
@@ -228,11 +228,11 @@
 
   <TraitDef>
     <defName>Purpose_Voidslayer</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>voidslayer</label>
         <description>They faced the things in the dark and gutted them. Little in this world frightens them now.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>0.10</PainShockThreshold>
           <MoveSpeed>0.06</MoveSpeed>
@@ -245,11 +245,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Devourer</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>devourer</label>
         <description>They have eaten of their own kind and felt no shame. Their stomach turns at nothing.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>0.08</PainShockThreshold>
         </statOffsets>
@@ -259,11 +259,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Tracker</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>master hunter</label>
         <description>They read the wild like a page and never come home empty-handed.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <MoveSpeed>0.10</MoveSpeed>
         </statOffsets>
@@ -273,11 +273,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Architect</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>master builder</label>
         <description>They raised something meant to stand for generations, and build with quiet certainty.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <ConstructionSpeed>0.18</ConstructionSpeed>
         </statOffsets>
@@ -287,11 +287,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Auteur</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>auteur</label>
         <description>They made something beautiful enough to be remembered, and never lost the touch.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
         </statOffsets>
@@ -301,11 +301,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Nourisher</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>nourisher</label>
         <description>They have fed a whole colony through hard times, and work a kitchen with quiet efficiency.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.05</WorkSpeedGlobal>
         </statOffsets>
@@ -315,11 +315,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Enduring</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>enduring</label>
         <description>They have walked through pain that would break others, and learned to carry it.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>0.15</PainShockThreshold>
         </statOffsets>
@@ -329,11 +329,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Greenhand</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>green-handed</label>
         <description>Things grow under their care that grow for no one else.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PlantWorkSpeed>0.18</PlantWorkSpeed>
         </statOffsets>
@@ -345,11 +345,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Ascendant</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>ascendant</label>
         <description>They walked the psychic paths to their end. The veil never quite closed behind them.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PsychicSensitivity>0.10</PsychicSensitivity>
         </statOffsets>
@@ -359,11 +359,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Highborn</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>highborn</label>
         <description>They clawed their way to the highest courts, and the bearing never leaves them.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.12</SocialImpact>
           <NegotiationAbility>0.10</NegotiationAbility>
@@ -374,11 +374,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Prophet</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>prophet</label>
         <description>They became the voice their faith listens to. When they speak, others fall quiet.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>0.15</SocialImpact>
         </statOffsets>
@@ -388,11 +388,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Genewoven</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>genewoven</label>
         <description>Their body is their own work now, stitched strand by strand into something chosen.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <ImmunityGainSpeed>0.10</ImmunityGainSpeed>
         </statOffsets>
@@ -402,11 +402,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Suppressor</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>suppressor</label>
         <description>They have wrestled horrors into chains and lived. Little of this world frightens them now.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <MeleeHitChance>2</MeleeHitChance>
           <PainShockThreshold>0.05</PainShockThreshold>
@@ -417,11 +417,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Erudite</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>erudite</label>
         <description>They pulled answers out of the dark until the world made sense. Learning is reflex now.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <ResearchSpeed>0.15</ResearchSpeed>
         </statOffsets>
@@ -431,11 +431,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Shepherd</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>shepherd</label>
         <description>They turned enemies into family, one patient word at a time. People open up to them.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <NegotiationAbility>0.15</NegotiationAbility>
           <SocialImpact>0.08</SocialImpact>
@@ -446,11 +446,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Deepborn</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>deepborn</label>
         <description>They carved their dream out of living rock. Stone gives way to them like an old friend.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <MiningSpeed>0.15</MiningSpeed>
           <MiningYield>0.04</MiningYield>
@@ -461,11 +461,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Deadeye</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>deadeye</label>
         <description>A hundred perfect shots taught their hands a stillness most people never know.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
         </statOffsets>
@@ -475,11 +475,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Roadlord</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>roadlord</label>
         <description>They lived their dream at full throttle. Standing still is the only thing that tires them.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <MoveSpeed>0.10</MoveSpeed>
         </statOffsets>
@@ -489,11 +489,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Tidebound</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>tidebound</label>
         <description>A lifetime by the water taught them a patience that never runs out.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <FishingSpeed MayRequire="Ludeon.RimWorld.Odyssey">0.15</FishingSpeed>
           <FishingYield MayRequire="Ludeon.RimWorld.Odyssey">0.05</FishingYield>
@@ -504,11 +504,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Helmbound</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>helmbound</label>
         <description>The ship answers them like a second body now. They never look at the ground the same way.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PilotingAbility MayRequire="Ludeon.RimWorld.Odyssey">0.10</PilotingAbility>
         </statOffsets>
@@ -518,11 +518,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Specialist</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>true specialist</label>
         <description>They narrowed their whole life down to one craft, and it made them formidable.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>0.04</WorkSpeedGlobal>
         </statOffsets>
@@ -532,11 +532,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Ironclad</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>ironclad</label>
         <description>They sealed themselves into walking steel and never looked back. The weight feels like home.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <CarryingCapacity>20</CarryingCapacity>
         </statOffsets>
@@ -546,11 +546,11 @@
 
   <TraitDef>
     <defName>Purpose_Sig_Archon</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>archon</label>
         <description>They climbed the psychic paths higher than most minds can bear, and came back changed.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PsychicSensitivity>0.12</PsychicSensitivity>
         </statOffsets>

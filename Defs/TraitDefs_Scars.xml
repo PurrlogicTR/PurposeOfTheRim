@@ -11,11 +11,11 @@
 
   <TraitDef>
     <defName>Purpose_Scar_Feverish</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>feverish</label>
         <description>Something they could not stop broke them a little. Their hands have not been steady since.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <WorkSpeedGlobal>-0.06</WorkSpeedGlobal>
         </statOffsets>
@@ -25,11 +25,11 @@
 
   <TraitDef>
     <defName>Purpose_Scar_Shaken</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>shaken</label>
         <description>They faced the thing they dreaded most, and did not come back whole.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <PainShockThreshold>-0.08</PainShockThreshold>
         </statOffsets>
@@ -39,11 +39,11 @@
 
   <TraitDef>
     <defName>Purpose_Scar_Bitter</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>bitter</label>
         <description>They never got the recognition they craved, and it soured them.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>-0.15</SocialImpact>
         </statOffsets>
@@ -53,11 +53,11 @@
 
   <TraitDef>
     <defName>Purpose_Scar_Heartbroken</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>heartbroken</label>
         <description>They lost what they loved most, and a part of them quietly closed off.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <SocialImpact>-0.12</SocialImpact>
         </statOffsets>
@@ -67,11 +67,11 @@
 
   <TraitDef>
     <defName>Purpose_Scar_Hollow</defName>
+    <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>hollow</label>
         <description>They reached for something beyond, and came back emptied out.</description>
-        <commonality>0</commonality>
         <statOffsets>
           <GlobalLearningFactor>-0.12</GlobalLearningFactor>
         </statOffsets>

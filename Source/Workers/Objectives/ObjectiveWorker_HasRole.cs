@@ -6,6 +6,9 @@ namespace PurposeOfTheRim
     // Accompli quand le pawn detient un role d'ideologie (Ideology). Objectif binaire.
     public class ObjectiveWorker_HasRole : ObjectiveWorker
     {
+        public override bool CanAssign(Pawn pawn)
+            => ModsConfig.IdeologyActive && pawn?.Ideo != null && !(Find.IdeoManager?.classicMode ?? false);
+
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
         {
             if (!ModsConfig.IdeologyActive) return false;

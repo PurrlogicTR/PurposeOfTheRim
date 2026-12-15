@@ -8,6 +8,9 @@ namespace PurposeOfTheRim
     // (Ideology). Certainty est serialisee nativement par Pawn_IdeoTracker.
     public class ObjectiveWorker_Certainty : ObjectiveWorker
     {
+        public override bool CanAssign(Pawn pawn)
+            => ModsConfig.IdeologyActive && pawn?.Ideo != null && !(Find.IdeoManager?.classicMode ?? false);
+
         public override bool IsComplete(Pawn pawn, ObjectiveState state)
             => ModsConfig.IdeologyActive && Percent(pawn) >= def.targetCount;
 
