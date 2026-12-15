@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
-  <Purpose_TabPurpose>生きる意味</Purpose_TabPurpose>
+  <Purpose_TabPurpose>目的</Purpose_TabPurpose>
 
   <!-- Rarity -->
   <Purpose_Rarity_Common>ありふれた</Purpose_Rarity_Common>
@@ -11,15 +11,15 @@
 
   <!-- Letters -->
   <Purpose_Letter_RevealLabel>秘めた夢</Purpose_Letter_RevealLabel>
-  <Purpose_Letter_RevealText>{PAWN}が秘めた夢を明かした。{GOAL}。</Purpose_Letter_RevealText>
+  <Purpose_Letter_RevealText>{PAWN}が秘めた夢を明かした。「{GOAL}」。</Purpose_Letter_RevealText>
   <Purpose_Letter_ArcLabel>夢の実現</Purpose_Letter_ArcLabel>
-  <Purpose_Letter_ArcText>{PAWN}が生涯の夢を叶えた。{GOAL}。この誇りを永遠に胸に抱くだろう。</Purpose_Letter_ArcText>
+  <Purpose_Letter_ArcText>{PAWN}が生涯の夢を叶えた。「{GOAL}」。この誇りを永遠に胸に抱くだろう。</Purpose_Letter_ArcText>
   <Purpose_Letter_GoalLabel>目標達成</Purpose_Letter_GoalLabel>
-  <Purpose_Letter_GoalText>{PAWN}が個人的な目標を達成した。{GOAL}。</Purpose_Letter_GoalText>
+  <Purpose_Letter_GoalText>{PAWN}が個人的な目標を達成した。「{GOAL}」。</Purpose_Letter_GoalText>
   <Purpose_Letter_NightmareLabel>悪夢</Purpose_Letter_NightmareLabel>
-  <Purpose_Letter_NightmareText>{PAWN}が今、最も深い恐怖を味わった。{FEAR}。</Purpose_Letter_NightmareText>
+  <Purpose_Letter_NightmareText>{PAWN}が今、最も深い恐怖を味わった。「{FEAR}」。</Purpose_Letter_NightmareText>
   <Purpose_Letter_ScarLabel>何かが壊れた</Purpose_Letter_ScarLabel>
-  <Purpose_Letter_ScarText>{PAWN}はそれを経て変わってしまった。良い方へではなく。{SCAR}。</Purpose_Letter_ScarText>
+  <Purpose_Letter_ScarText>{PAWN}はそれを経て変わってしまった。良い方へではなく。「{SCAR}」。</Purpose_Letter_ScarText>
 
   <!-- ITab -->
   <Purpose_NoInnerLife>まだ内なる心の記録はない。</Purpose_NoInnerLife>
@@ -34,7 +34,7 @@
 
   <!-- Settings -->
   <Purpose_Settings_BehaviorsHeader>ポーンの行動(ポーンは己の本性に従って動く):</Purpose_Settings_BehaviorsHeader>
-  <Purpose_Settings_PredatorMurder>捕食者が殺人を企てることがある(深い憎悪+低い気分)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_PredatorMurder>捕食者が殺人を企てることがある(深い憎悪+低い心情)</Purpose_Settings_PredatorMurder>
   <Purpose_Settings_HealerGrief>癒し手が、亡くなった入植者を悼む</Purpose_Settings_HealerGrief>
   <Purpose_Settings_GloryRivalry>栄光を求める者が、自分を上回る者に妬みを抱く</Purpose_Settings_GloryRivalry>
   <Purpose_Settings_SocialWithdrawal>社会的な不一致による引きこもり(一匹狼が人混みに/絆を求める者が孤立に)</Purpose_Settings_SocialWithdrawal>
@@ -66,7 +66,7 @@
   <Purpose_Requirement_Expertise>専門技能を{TARGET}個得る。</Purpose_Requirement_Expertise>
   <Purpose_Requirement_Friends>評価{OPINION}以上の人物を{TARGET}人作る。</Purpose_Requirement_Friends>
   <Purpose_Requirement_Hediff>{HEDIFF}を得る。</Purpose_Requirement_Hediff>
-  <Purpose_Requirement_IdeoLeader>コロニーのイデオロギー指導者になる。</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_IdeoLeader>入植地の思想指導者になる。</Purpose_Requirement_IdeoLeader>
   <Purpose_Requirement_JobHours>{JOB}を{TARGET}時間行う。</Purpose_Requirement_JobHours>
   <Purpose_Requirement_Kills>合計{TARGET}体を倒す。</Purpose_Requirement_Kills>
   <Purpose_Requirement_NewKills>新たに{TARGET}体を倒す。</Purpose_Requirement_NewKills>
@@ -78,11 +78,14 @@
   <Purpose_Requirement_RaiseChild>自分の子供を成人まで育てる。</Purpose_Requirement_RaiseChild>
   <Purpose_Requirement_Record>{RECORD}をさらに{TARGET}増やす。</Purpose_Requirement_Record>
   <Purpose_Requirement_RecordTotal>{RECORD}を{TARGET}まで上げる。</Purpose_Requirement_RecordTotal>
-  <Purpose_Requirement_Role>コロニーのイデオロギーで専門家の役割に就く。</Purpose_Requirement_Role>
+  <Purpose_Requirement_Role>入植地の思想で専門家の役割に就く。</Purpose_Requirement_Role>
   <Purpose_Requirement_Skill>{SKILL}をレベル{TARGET}まで上げる。</Purpose_Requirement_Skill>
   <Purpose_Requirement_Thought>{THOUGHT}を経験する。</Purpose_Requirement_Thought>
-  <Purpose_Requirement_Title>王室好感度ランク{TARGET}に達する。</Purpose_Requirement_Title>
-  <Purpose_Requirement_Wealth>コロニー資産を{TARGET}まで増やす。</Purpose_Requirement_Wealth>
-  <Purpose_Requirement_Xenogenes>異種遺伝子を{TARGET}個持つ。</Purpose_Requirement_Xenogenes>
+  <Purpose_Requirement_Title>爵位ランク{TARGET}に達する。</Purpose_Requirement_Title>
+  <Purpose_Requirement_Wealth>入植地資産を{TARGET}まで増やす。</Purpose_Requirement_Wealth>
+  <Purpose_Requirement_Xenogenes>ゼノジーンを{TARGET}個持つ。</Purpose_Requirement_Xenogenes>
+
+  <!-- completion -->
+  <Purpose_MurderReason>捕食者の憎しみが煮えたぎってあふれ出した。</Purpose_MurderReason>
 
 </LanguageData>

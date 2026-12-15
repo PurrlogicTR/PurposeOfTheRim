@@ -20,6 +20,7 @@
   <Purpose_Letter_NightmareText>{PAWN} just lived their deepest fear: {FEAR}.</Purpose_Letter_NightmareText>
   <Purpose_Letter_ScarLabel>Something broke</Purpose_Letter_ScarLabel>
   <Purpose_Letter_ScarText>{PAWN} came out of it changed, and not for the better: {SCAR}.</Purpose_Letter_ScarText>
+  <Purpose_MurderReason>A predator's hatred boiled over.</Purpose_MurderReason>
 
   <!-- ITab -->
   <Purpose_NoInnerLife>No inner life recorded yet.</Purpose_NoInnerLife>

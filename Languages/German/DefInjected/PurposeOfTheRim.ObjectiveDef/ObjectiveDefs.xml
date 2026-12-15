@@ -7,7 +7,7 @@
   <Purpose_Arc_Loner.label>ein Handwerk im Alleingang meistern</Purpose_Arc_Loner.label>
   <Purpose_Arc_Glory_Social.label>von allen geachtet werden</Purpose_Arc_Glory_Social.label>
   <Purpose_Arc_Glory_Title.label>einen Adelstitel erlangen</Purpose_Arc_Glory_Title.label>
-  <Purpose_Arc_Master.label>in seinem Handwerk legendär werden</Purpose_Arc_Master.label>
+  <Purpose_Arc_Master.label>im eigenen Handwerk legendär werden</Purpose_Arc_Master.label>
 
   <Purpose_Minor_Friend.label>einen engen Freund gewinnen</Purpose_Minor_Friend.label>
   <Purpose_Minor_Bedroom.label>ein eigenes Zimmer haben</Purpose_Minor_Bedroom.label>
@@ -20,20 +20,69 @@
   <Purpose_Arc_Hoarder.label>ein gewaltiges Vermögen anhäufen</Purpose_Arc_Hoarder.label>
   <Purpose_Arc_Survivor.label>ein hohes Alter erreichen</Purpose_Arc_Survivor.label>
   <Purpose_Arc_Parent.label>eine Blutlinie begründen</Purpose_Arc_Parent.label>
-  <Purpose_Arc_Beastmaster.label>sich einem Rudel verbinden</Purpose_Arc_Beastmaster.label>
+  <Purpose_Arc_Beastmaster.label>sich mit einem Rudel verbinden</Purpose_Arc_Beastmaster.label>
   <Purpose_Arc_Mechlord.label>eine Mech-Armee befehligen</Purpose_Arc_Mechlord.label>
   <Purpose_Arc_Transcendent.label>die Schwäche des Fleisches abstreifen</Purpose_Arc_Transcendent.label>
   <Purpose_Arc_Madman.label>den Wahnsinn umarmen</Purpose_Arc_Madman.label>
   <Purpose_Arc_Voidhunter.label>die Dinge im Dunkeln erschlagen</Purpose_Arc_Voidhunter.label>
 
-  <Purpose_Arc_Cannibal.label>sich an den Seinesgleichen laben</Purpose_Arc_Cannibal.label>
+  <Purpose_Arc_Cannibal.label>sich an seinesgleichen laben</Purpose_Arc_Cannibal.label>
   <Purpose_Arc_Cannibal.completionHint>Töte 20 Humanoide und iss anschließend Menschenfleisch.</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>ein Meisterjäger werden</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>ein bleibendes Monument errichten</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>ein Meisterwerk erschaffen</Purpose_Arc_Artist.label>
   <Purpose_Arc_Provider.label>die ganze Kolonie ernähren</Purpose_Arc_Provider.label>
   <Purpose_Arc_Ascetic.label>großes Leid ertragen</Purpose_Arc_Ascetic.label>
-  <Purpose_Arc_Gardener.label>einen blühenden Garten aufziehen</Purpose_Arc_Gardener.label>
+  <Purpose_Arc_Gardener.label>einen blühenden Garten anlegen</Purpose_Arc_Gardener.label>
+
+  <!-- Wave 4: deep DLC -->
+  <Purpose_Minor_Title.label>sich einen Platz am Hof verdienen</Purpose_Minor_Title.label>
+  <Purpose_Minor_Psylink.label>einen Psylink erwecken</Purpose_Minor_Psylink.label>
+  <Purpose_Arc_Psion.label>mit den Archotechs Zwiesprache halten</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Consul.label>zum höchsten Adel aufsteigen</Purpose_Arc_Consul.label>
+  <Purpose_Minor_Faithful.label>unerschütterliche Überzeugung erlangen</Purpose_Minor_Faithful.label>
+  <Purpose_Arc_Prophet.label>die Stimme des Glaubens werden</Purpose_Arc_Prophet.label>
+  <Purpose_Minor_Mechlink.label>sich mit einem Mechlink verbinden</Purpose_Minor_Mechlink.label>
+  <Purpose_Arc_Geneshaper.label>das eigene Fleisch umschreiben</Purpose_Arc_Geneshaper.label>
+  <Purpose_Minor_FirstEntity.label>eine der Schreckgestalten töten</Purpose_Minor_FirstEntity.label>
+  <Purpose_Arc_Suppressor.label>die Schreckgestalten lebend niederringen</Purpose_Arc_Suppressor.label>
+
+  <!-- Wave 4: vanilla arcs -->
+  <Purpose_Arc_Scholar.label>die Geheimnisse der Welt entschlüsseln</Purpose_Arc_Scholar.label>
+  <Purpose_Arc_Redeemer.label>aus Feinden eine Familie machen</Purpose_Arc_Redeemer.label>
+  <Purpose_Arc_Delver.label>ein Königreich aus dem Fels hauen</Purpose_Arc_Delver.label>
+  <Purpose_Arc_Deadeye.label>den unmöglichen Schuss landen</Purpose_Arc_Deadeye.label>
+
+  <!-- Wave 4: vanilla minors -->
+  <Purpose_Minor_Tame.label>ein wildes Geschöpf zähmen</Purpose_Minor_Tame.label>
+  <Purpose_Minor_Cook.label>hundert Mahlzeiten kochen</Purpose_Minor_Cook.label>
+  <Purpose_Minor_Harvest.label>eine große Ernte einbringen</Purpose_Minor_Harvest.label>
+  <Purpose_Minor_Recruit.label>einen Feind für sich gewinnen</Purpose_Minor_Recruit.label>
+  <Purpose_Minor_Tend.label>die Verwundeten versorgen</Purpose_Minor_Tend.label>
+  <Purpose_Minor_Construct.label>mit eigenen Händen bauen</Purpose_Minor_Construct.label>
+  <Purpose_Minor_Mine.label>tief in die Erde graben</Purpose_Minor_Mine.label>
+  <Purpose_Minor_Hunt.label>sich als Jäger bewähren</Purpose_Minor_Hunt.label>
+
+  <!-- Wave 4: Odyssey -->
+  <Purpose_Minor_Fishing.label>die Geduld der Angelschnur lernen</Purpose_Minor_Fishing.label>
+  <Purpose_Arc_Fisher.label>von Rute und Schnur leben</Purpose_Arc_Fisher.label>
+  <Purpose_Minor_Vacskin.label>die Leere überlebbar machen</Purpose_Minor_Vacskin.label>
+  <Purpose_Arc_Skyfarer.label>eins mit dem Ruder werden</Purpose_Arc_Skyfarer.label>
+
+  <!-- Wave 4: common mods -->
+  <Purpose_Minor_Drive.label>sich ans Steuer setzen</Purpose_Minor_Drive.label>
+  <Purpose_Arc_Roadborn.label>ein Leben auf der Landstraße führen</Purpose_Arc_Roadborn.label>
+  <Purpose_Arc_Archon.label>die Psy-Pfade erklimmen</Purpose_Arc_Archon.label>
+
+  <!-- Wave 5: lived moments -->
+  <Purpose_Minor_Aurora.label>den Himmel in Flammen sehen</Purpose_Minor_Aurora.label>
+  <Purpose_Minor_Catharsis.label>wahre Katharsis erfahren</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_Luciferium.label>den Mechaniten-Dämon umarmen</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_CheatDeath.label>von den Toten zurückkehren</Purpose_Minor_CheatDeath.label>
+
+  <!-- Wave 6: Vanilla Expanded -->
+  <Purpose_Arc_Specialist.label>als wahrer Spezialist anerkannt werden</Purpose_Arc_Specialist.label>
+  <Purpose_Arc_Warcasket.label>eine lebende Festung werden</Purpose_Arc_Warcasket.label>
 
   <Purpose_Medium_Skilled.label>ein nützliches Handwerk meistern</Purpose_Medium_Skilled.label>
   <Purpose_Medium_Trusted.label>das Vertrauen der Kolonie gewinnen</Purpose_Medium_Trusted.label>

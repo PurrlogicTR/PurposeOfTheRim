@@ -2,61 +2,61 @@
 <LanguageData>
 
   <Drive_Healer.label>âme de soigneur</Drive_Healer.label>
-  <Drive_Healer.description>Vit pour garder les autres en vie. Une mort sous sa garde le marque profondément.</Drive_Healer.description>
+  <Drive_Healer.description>Vit pour garder les autres en vie. Une mort sous sa garde laisse une blessure profonde.</Drive_Healer.description>
 
   <Drive_Predator.label>prédateur</Drive_Predator.label>
-  <Drive_Predator.description>Ne se sent vivant qu'au combat. Avide de tuer, terrifié par l'impuissance.</Drive_Predator.description>
+  <Drive_Predator.description>Ne se sent vraiment en vie qu'au combat. Soif de tuer, terreur de l'impuissance.</Drive_Predator.description>
 
   <Drive_Bond.label>cœur ouvert</Drive_Bond.label>
   <Drive_Bond.description>A besoin de liens profonds pour s'épanouir. Dépérit dans l'isolement.</Drive_Bond.description>
 
   <Drive_Loner.label>solitaire</Drive_Loner.label>
-  <Drive_Loner.description>Veut qu'on le laisse travailler en paix. La promiscuité l'use.</Drive_Loner.description>
+  <Drive_Loner.description>Veut simplement travailler en paix. La promiscuité l'use.</Drive_Loner.description>
 
   <Drive_Glory.label>assoiffé de gloire</Drive_Glory.label>
-  <Drive_Glory.description>A soif de statut et de reconnaissance. Déteste être écarté.</Drive_Glory.description>
+  <Drive_Glory.description>A soif de statut et de reconnaissance. Déteste rester dans l'ombre.</Drive_Glory.description>
 
   <Drive_Master.label>perfectionniste</Drive_Master.label>
-  <Drive_Master.description>Poussé à maîtriser son art avant tout.</Drive_Master.description>
+  <Drive_Master.description>Rien ne compte plus que la maîtrise de son art.</Drive_Master.description>
 
   <Drive_Killer.label>tueur</Drive_Killer.label>
-  <Drive_Killer.description>Tuer est la seule chose qui le fait se sentir vraiment vivant.</Drive_Killer.description>
+  <Drive_Killer.description>Tuer est la seule chose qui procure un vrai sentiment de vie.</Drive_Killer.description>
 
   <Drive_Zealot.label>zélote</Drive_Zealot.label>
   <Drive_Zealot.description>Brûle de servir une vérité supérieure, et de faire plier les autres devant elle.</Drive_Zealot.description>
 
   <Drive_Hoarder.label>accumulateur</Drive_Hoarder.label>
-  <Drive_Hoarder.description>Jamais assez. La richesse est la seule chose qui apaise le vide en lui.</Drive_Hoarder.description>
+  <Drive_Hoarder.description>Jamais assez. La richesse est la seule chose qui apaise ce vide intérieur.</Drive_Hoarder.description>
 
   <Drive_Survivor.label>survivant</Drive_Survivor.label>
   <Drive_Survivor.description>Survivra à tout et à tous. Refuse, absolument, de mourir.</Drive_Survivor.description>
 
   <Drive_Parent.label>parent</Drive_Parent.label>
-  <Drive_Parent.description>Vit pour élever une lignée qui perdurera bien après lui.</Drive_Parent.description>
+  <Drive_Parent.description>Vit pour élever une lignée qui perdurera bien au-delà de sa propre vie.</Drive_Parent.description>
 
   <Drive_Beastmaster.label>maître des bêtes</Drive_Beastmaster.label>
   <Drive_Beastmaster.description>Fait plus confiance aux bêtes qu'aux gens, et les bêtes le lui rendent.</Drive_Beastmaster.description>
 
-  <Drive_Mechlord.label>seigneur des mechs</Drive_Mechlord.label>
+  <Drive_Mechlord.label>seigneur des mécanoïdes</Drive_Mechlord.label>
   <Drive_Mechlord.description>Rêve d'une armée d'acier obéissant au moindre de ses ordres.</Drive_Mechlord.description>
 
   <Drive_Transcendent.label>transcendant</Drive_Transcendent.label>
-  <Drive_Transcendent.description>Méprise la faiblesse de la chair. Deviendra plus qu'humain.</Drive_Transcendent.description>
+  <Drive_Transcendent.description>Méprise la faiblesse de la chair. Aspire à dépasser la condition humaine.</Drive_Transcendent.description>
 
   <Drive_Madman.label>dément</Drive_Madman.label>
-  <Drive_Madman.description>La raison est une cage. Il aspire, en silence, à s'en libérer pour de bon.</Drive_Madman.description>
+  <Drive_Madman.description>La raison est une cage. Aspire, en silence, à s'en libérer pour de bon.</Drive_Madman.description>
 
   <Drive_Voidhunter.label>chasseur du vide</Drive_Voidhunter.label>
-  <Drive_Voidhunter.description>Fixe les ténèbres et veut éventrer ce qui le fixe en retour.</Drive_Voidhunter.description>
+  <Drive_Voidhunter.description>Fixe les ténèbres et veut éventrer ce qui renvoie son regard.</Drive_Voidhunter.description>
 
   <Drive_Cannibal.label>dévoreur</Drive_Cannibal.label>
-  <Drive_Cannibal.description>Trouve du sens à consumer les autres. La frontière entre la faim et la chasse s'est effacée depuis longtemps.</Drive_Cannibal.description>
+  <Drive_Cannibal.description>Trouve du sens à dévorer les autres. La frontière entre la faim et la chasse s'est effacée depuis longtemps.</Drive_Cannibal.description>
 
   <Drive_Hunter.label>chasseur</Drive_Hunter.label>
   <Drive_Hunter.description>Vit pour la traque et la mise à mort nette. La nature sauvage est son garde-manger.</Drive_Hunter.description>
 
   <Drive_Builder.label>bâtisseur</Drive_Builder.label>
-  <Drive_Builder.description>Poussé à élever quelque chose qui lui survivra, en pierre et en acier.</Drive_Builder.description>
+  <Drive_Builder.description>Brûle d'élever quelque chose qui lui survivra, en pierre et en acier.</Drive_Builder.description>
 
   <Drive_Artist.label>artiste</Drive_Artist.label>
   <Drive_Artist.description>Brûle de créer quelque chose d'assez beau pour qu'on s'en souvienne.</Drive_Artist.description>
@@ -90,15 +90,15 @@
   <Drive_Sharpshooter.description>Une respiration, un tir. Le reste de la vie n'est que de l'attente entre deux cibles.</Drive_Sharpshooter.description>
 
   <Drive_Fisher.label>pêcheur</Drive_Fisher.label>
-  <Drive_Fisher.description>Jamais aussi heureux qu'avec une ligne dans l'eau et personne qui parle. La prise est presque secondaire.</Drive_Fisher.description>
+  <Drive_Fisher.description>Jamais autant en paix qu'avec une ligne dans l'eau et personne qui parle. La prise est presque secondaire.</Drive_Fisher.description>
 
   <Drive_Skyfarer.label>navigateur des étoiles</Drive_Skyfarer.label>
-  <Drive_Skyfarer.description>Regarde en haut plus souvent qu'autour. Un jour le ciel sera à lui, et le sol un souvenir.</Drive_Skyfarer.description>
+  <Drive_Skyfarer.description>Regarde en haut plus souvent qu'autour. Un jour le ciel lui appartiendra, et le sol ne sera qu'un souvenir.</Drive_Skyfarer.description>
 
   <Drive_Juggernaut.label>juggernaut</Drive_Juggernaut.label>
-  <Drive_Juggernaut.description>La chair est une faiblesse. Il rêve de se sceller dans un acier qui marche, pour toujours.</Drive_Juggernaut.description>
+  <Drive_Juggernaut.description>La chair est une faiblesse. Rêve de se sceller dans une carapace d'acier ambulante, pour toujours.</Drive_Juggernaut.description>
 
   <Drive_Roadborn.label>enfant de la route</Drive_Roadborn.label>
-  <Drive_Roadborn.description>Jamais en paix à l'arrêt. L'horizon est le seul foyer en qui il a confiance.</Drive_Roadborn.description>
+  <Drive_Roadborn.description>Jamais en paix à l'arrêt. L'horizon est le seul foyer auquel accorder sa confiance.</Drive_Roadborn.description>
 
 </LanguageData>

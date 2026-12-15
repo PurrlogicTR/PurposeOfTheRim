@@ -21,9 +21,9 @@
   <Purpose_Arc_Survivor.label>vivre jusqu'à un âge avancé</Purpose_Arc_Survivor.label>
   <Purpose_Arc_Parent.label>fonder une lignée</Purpose_Arc_Parent.label>
   <Purpose_Arc_Beastmaster.label>se lier à une meute</Purpose_Arc_Beastmaster.label>
-  <Purpose_Arc_Mechlord.label>commander une armée de mechs</Purpose_Arc_Mechlord.label>
+  <Purpose_Arc_Mechlord.label>commander une armée de mécanoïdes</Purpose_Arc_Mechlord.label>
   <Purpose_Arc_Transcendent.label>se défaire de la faiblesse de la chair</Purpose_Arc_Transcendent.label>
-  <Purpose_Arc_Madman.label>embrasser la folie</Purpose_Arc_Madman.label>
+  <Purpose_Arc_Madman.label>s'abandonner à la folie</Purpose_Arc_Madman.label>
   <Purpose_Arc_Voidhunter.label>abattre les choses tapies dans le noir</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>se repaître de ses semblables</Purpose_Arc_Cannibal.label>
@@ -42,7 +42,7 @@
   <Purpose_Arc_Consul.label>s'élever parmi la plus haute noblesse</Purpose_Arc_Consul.label>
   <Purpose_Minor_Faithful.label>atteindre une conviction inébranlable</Purpose_Minor_Faithful.label>
   <Purpose_Arc_Prophet.label>devenir la voix de la foi</Purpose_Arc_Prophet.label>
-  <Purpose_Minor_Mechlink.label>se lier à un mechlink</Purpose_Minor_Mechlink.label>
+  <Purpose_Minor_Mechlink.label>se lier à un méca-lien</Purpose_Minor_Mechlink.label>
   <Purpose_Arc_Geneshaper.label>réécrire sa propre chair</Purpose_Arc_Geneshaper.label>
   <Purpose_Minor_FirstEntity.label>tuer l'une des horreurs</Purpose_Minor_FirstEntity.label>
   <Purpose_Arc_Suppressor.label>traîner les horreurs à terre, vivantes</Purpose_Arc_Suppressor.label>
@@ -66,7 +66,7 @@
   <!-- Vague 4 : Odyssey -->
   <Purpose_Minor_Fishing.label>apprendre la patience de la ligne</Purpose_Minor_Fishing.label>
   <Purpose_Arc_Fisher.label>vivre de la canne et de la ligne</Purpose_Arc_Fisher.label>
-  <Purpose_Minor_Vacskin.label>rendre le vide survivable</Purpose_Minor_Vacskin.label>
+  <Purpose_Minor_Vacskin.label>rendre le vide vivable</Purpose_Minor_Vacskin.label>
   <Purpose_Arc_Skyfarer.label>ne faire qu'un avec la barre</Purpose_Arc_Skyfarer.label>
 
   <!-- Vague 4 : mods communs -->
@@ -77,7 +77,7 @@
   <!-- Vague 5 : moments vécus -->
   <Purpose_Minor_Aurora.label>voir le ciel s'embraser</Purpose_Minor_Aurora.label>
   <Purpose_Minor_Catharsis.label>connaître une vraie catharsis</Purpose_Minor_Catharsis.label>
-  <Purpose_Minor_Luciferium.label>embrasser le démon mécanite</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_Luciferium.label>céder au démon mécanite</Purpose_Minor_Luciferium.label>
   <Purpose_Minor_CheatDeath.label>revenir d'entre les morts</Purpose_Minor_CheatDeath.label>
 
   <!-- Vague 6 : Vanilla Expanded -->

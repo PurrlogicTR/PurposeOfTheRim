@@ -5,7 +5,7 @@
   <Drive_Healer.description>Vive para mantener a los demás con vida. Una muerte bajo su cuidado le deja una herida profunda.</Drive_Healer.description>
 
   <Drive_Predator.label>depredador</Drive_Predator.label>
-  <Drive_Predator.description>Solo se siente vivo en combate. Ansía matar, teme la impotencia.</Drive_Predator.description>
+  <Drive_Predator.description>Donde más plenitud siente es en combate. Ansía matar, teme la impotencia.</Drive_Predator.description>
 
   <Drive_Bond.label>corazón abierto</Drive_Bond.label>
   <Drive_Bond.description>Necesita lazos profundos para florecer. Se marchita en el aislamiento.</Drive_Bond.description>
@@ -14,13 +14,13 @@
   <Drive_Loner.description>Quiere que le dejen trabajar en paz. El gentío le desgasta.</Drive_Loner.description>
 
   <Drive_Glory.label>sediento de gloria</Drive_Glory.label>
-  <Drive_Glory.description>Sediento de estatus y reconocimiento. Detesta que le dejen de lado.</Drive_Glory.description>
+  <Drive_Glory.description>Ansía estatus y reconocimiento. Detesta quedar al margen.</Drive_Glory.description>
 
   <Drive_Master.label>perfeccionista</Drive_Master.label>
-  <Drive_Master.description>Empujado a dominar su oficio por encima de todo.</Drive_Master.description>
+  <Drive_Master.description>Su mayor impulso es dominar su oficio por encima de todo.</Drive_Master.description>
 
   <Drive_Killer.label>asesino</Drive_Killer.label>
-  <Drive_Killer.description>Matar es lo único que le hace sentirse verdaderamente vivo.</Drive_Killer.description>
+  <Drive_Killer.description>Matar es lo único que despierta una verdadera sensación de vida.</Drive_Killer.description>
 
   <Drive_Zealot.label>fanático</Drive_Zealot.label>
   <Drive_Zealot.description>Arde por servir a una verdad superior y por hacer que los demás se arrodillen ante ella.</Drive_Zealot.description>
@@ -32,7 +32,7 @@
   <Drive_Survivor.description>Sobrevivirá a todo y a todos. Se niega en redondo a morir.</Drive_Survivor.description>
 
   <Drive_Parent.label>progenitor</Drive_Parent.label>
-  <Drive_Parent.description>Vive para criar un linaje que perdure mucho después de él.</Drive_Parent.description>
+  <Drive_Parent.description>Vive para criar un linaje que perdure mucho más allá de su propia vida.</Drive_Parent.description>
 
   <Drive_Beastmaster.label>domador de bestias</Drive_Beastmaster.label>
   <Drive_Beastmaster.description>Confía más en las bestias que en las personas, y las bestias le corresponden.</Drive_Beastmaster.description>
@@ -41,7 +41,7 @@
   <Drive_Mechlord.description>Sueña con un ejército de acero que obedezca la menor de sus órdenes.</Drive_Mechlord.description>
 
   <Drive_Transcendent.label>trascendente</Drive_Transcendent.label>
-  <Drive_Transcendent.description>Desprecia la debilidad de la carne. Se convertirá en algo más que humano.</Drive_Transcendent.description>
+  <Drive_Transcendent.description>Desprecia la debilidad de la carne. Trascenderá la condición humana.</Drive_Transcendent.description>
 
   <Drive_Madman.label>demente</Drive_Madman.label>
   <Drive_Madman.description>La cordura es una jaula. Anhela, en silencio, deshacerse de ella para siempre.</Drive_Madman.description>
@@ -56,7 +56,7 @@
   <Drive_Hunter.description>Vive por la persecución y la muerte limpia. La naturaleza salvaje es su despensa.</Drive_Hunter.description>
 
   <Drive_Builder.label>constructor</Drive_Builder.label>
-  <Drive_Builder.description>Empujado a levantar algo que le sobreviva, en piedra y acero.</Drive_Builder.description>
+  <Drive_Builder.description>Su mayor impulso es levantar algo que le sobreviva, en piedra y acero.</Drive_Builder.description>
 
   <Drive_Artist.label>artista</Drive_Artist.label>
   <Drive_Artist.description>Arde por crear algo lo bastante bello como para ser recordado.</Drive_Artist.description>
@@ -68,6 +68,37 @@
   <Drive_Ascetic.description>Cree que la penuria purifica. Busca el dolor del que otros huyen.</Drive_Ascetic.description>
 
   <Drive_Gardener.label>jardinero</Drive_Gardener.label>
-  <Drive_Gardener.description>En paz entre lo que crece, incómodo entre las personas.</Drive_Gardener.description>
+  <Drive_Gardener.description>En paz entre lo que crece, sin hallar sosiego entre las personas.</Drive_Gardener.description>
+
+  <!-- Wave 4 -->
+  <Drive_Psion.label>psiónico</Drive_Psion.label>
+  <Drive_Psion.description>Oye el zumbido tras el velo del mundo, y quiere responderle.</Drive_Psion.description>
+
+  <Drive_Geneshaper.label>moldeador de genes</Drive_Geneshaper.label>
+  <Drive_Geneshaper.description>Ve su propio cuerpo como un primer borrador. La hélice es suya, y suya es la tarea de reescribirla.</Drive_Geneshaper.description>
+
+  <Drive_Scholar.label>erudito</Drive_Scholar.label>
+  <Drive_Scholar.description>Necesita entender cómo funciona todo. La ignorancia es lo único que teme.</Drive_Scholar.description>
+
+  <Drive_Redeemer.label>redentor</Drive_Redeemer.label>
+  <Drive_Redeemer.description>Cree que nadie está más allá de la salvación, y piensa demostrarlo, alma a alma.</Drive_Redeemer.description>
+
+  <Drive_Delver.label>excavador</Drive_Delver.label>
+  <Drive_Delver.description>Donde mayor seguridad siente es bajo una montaña de piedra. Las profundidades le llaman.</Drive_Delver.description>
+
+  <Drive_Sharpshooter.label>tirador de élite</Drive_Sharpshooter.label>
+  <Drive_Sharpshooter.description>Una respiración, un disparo. Todo lo demás en la vida es solo esperar entre un blanco y otro.</Drive_Sharpshooter.description>
+
+  <Drive_Fisher.label>pescador</Drive_Fisher.label>
+  <Drive_Fisher.description>Nunca es tan feliz como con un sedal en el agua y nadie hablando. La captura es casi lo de menos.</Drive_Fisher.description>
+
+  <Drive_Skyfarer.label>navegante celeste</Drive_Skyfarer.label>
+  <Drive_Skyfarer.description>Mira más hacia arriba que a su alrededor. Un día el cielo será suyo, y el suelo, un recuerdo.</Drive_Skyfarer.description>
+
+  <Drive_Juggernaut.label>coloso</Drive_Juggernaut.label>
+  <Drive_Juggernaut.description>La carne es un lastre. Sueña con sellarse para siempre dentro de una armadura de acero andante.</Drive_Juggernaut.description>
+
+  <Drive_Roadborn.label>hijo de la carretera</Drive_Roadborn.label>
+  <Drive_Roadborn.description>Nunca está en paz sin moverse. El horizonte es el único hogar en el que confía.</Drive_Roadborn.description>
 
 </LanguageData>

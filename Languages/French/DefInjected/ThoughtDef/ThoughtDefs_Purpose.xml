@@ -11,12 +11,12 @@
   <Purpose_NightmareStruck.stages.0.description>La chose que je redoutais le plus vient d'arriver. Je n'arrive pas à m'en remettre.</Purpose_NightmareStruck.stages.0.description>
 
   <Purpose_Envy.stages.0.label>m'éclipse</Purpose_Envy.stages.0.label>
-  <Purpose_Envy.stages.0.description>Il est là où je devrais être. Ça me ronge.</Purpose_Envy.stages.0.description>
+  <Purpose_Envy.stages.0.description>Cette personne occupe la place qui me revient. Ça me ronge.</Purpose_Envy.stages.0.description>
 
   <Purpose_HealerGrief.stages.0.label>j'ai perdu quelqu'un que je tentais de sauver</Purpose_HealerGrief.stages.0.label>
-  <Purpose_HealerGrief.stages.0.description>Il est mort malgré tout ce que j'ai fait. C'était à moi de le maintenir en vie.</Purpose_HealerGrief.stages.0.description>
+  <Purpose_HealerGrief.stages.0.description>C'était à moi de sauver cette vie, et tous mes efforts n'ont pas suffi.</Purpose_HealerGrief.stages.0.description>
 
   <Purpose_Withdrawn.stages.0.label>pas ma place</Purpose_Withdrawn.stages.0.label>
-  <Purpose_Withdrawn.stages.0.description>Ce n'est pas la vie pour laquelle je suis fait. Ça m'use.</Purpose_Withdrawn.stages.0.description>
+  <Purpose_Withdrawn.stages.0.description>Cette vie ne me correspond pas. Ça m'use.</Purpose_Withdrawn.stages.0.description>
 
 </LanguageData>

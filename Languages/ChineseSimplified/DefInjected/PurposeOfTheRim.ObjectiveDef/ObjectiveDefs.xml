@@ -52,4 +52,41 @@
   <Purpose_Minor_Aurora.completionHint>亲眼见证一次极光。</Purpose_Minor_Aurora.completionHint>
   <Purpose_Minor_Fishing.completionHint>主动钓鱼8小时。</Purpose_Minor_Fishing.completionHint>
 
+  <!-- completion -->
+  <Purpose_Arc_Archon.label>登上灵能之路的顶峰</Purpose_Arc_Archon.label>
+  <Purpose_Arc_Consul.label>跻身最高贵族之列</Purpose_Arc_Consul.label>
+  <Purpose_Arc_Deadeye.label>打出不可能的一枪</Purpose_Arc_Deadeye.label>
+  <Purpose_Arc_Delver.label>从岩石中开辟一方王国</Purpose_Arc_Delver.label>
+  <Purpose_Arc_Fisher.label>以竿线为生</Purpose_Arc_Fisher.label>
+  <Purpose_Arc_Geneshaper.label>改写自己的血肉</Purpose_Arc_Geneshaper.label>
+  <Purpose_Arc_Prophet.label>成为信仰的声音</Purpose_Arc_Prophet.label>
+  <Purpose_Arc_Psion.label>与超凡心智交融</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Redeemer.label>化敌为亲</Purpose_Arc_Redeemer.label>
+  <Purpose_Arc_Roadborn.label>在路上度过一生</Purpose_Arc_Roadborn.label>
+  <Purpose_Arc_Scholar.label>解开世界的奥秘</Purpose_Arc_Scholar.label>
+  <Purpose_Arc_Skyfarer.label>与舵轮合为一体</Purpose_Arc_Skyfarer.label>
+  <Purpose_Arc_Specialist.label>被公认为真正的专家</Purpose_Arc_Specialist.label>
+  <Purpose_Arc_Suppressor.label>活捉恐怖实体</Purpose_Arc_Suppressor.label>
+  <Purpose_Arc_Warcasket.label>成为活着的堡垒</Purpose_Arc_Warcasket.label>
+  <Purpose_Minor_Aurora.label>看见天空燃烧</Purpose_Minor_Aurora.label>
+  <Purpose_Minor_Catharsis.label>体会真正的宣泄</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_CheatDeath.label>起死回生</Purpose_Minor_CheatDeath.label>
+  <Purpose_Minor_Construct.label>亲手建造</Purpose_Minor_Construct.label>
+  <Purpose_Minor_Cook.label>烹饪一百顿饭</Purpose_Minor_Cook.label>
+  <Purpose_Minor_Drive.label>掌控方向盘</Purpose_Minor_Drive.label>
+  <Purpose_Minor_Faithful.label>获得不可动摇的信念</Purpose_Minor_Faithful.label>
+  <Purpose_Minor_FirstEntity.label>杀死一只恐怖实体</Purpose_Minor_FirstEntity.label>
+  <Purpose_Minor_Fishing.label>学会垂钓的耐心</Purpose_Minor_Fishing.label>
+  <Purpose_Minor_Harvest.label>迎来一场大丰收</Purpose_Minor_Harvest.label>
+  <Purpose_Minor_Hunt.label>证明自己是猎手</Purpose_Minor_Hunt.label>
+  <Purpose_Minor_Luciferium.label>拥抱纳米机械之魔</Purpose_Minor_Luciferium.label>
+  <Purpose_Minor_Mechlink.label>与机控连接结缘</Purpose_Minor_Mechlink.label>
+  <Purpose_Minor_Mine.label>深深挖入大地</Purpose_Minor_Mine.label>
+  <Purpose_Minor_Psylink.label>唤醒灵能连接</Purpose_Minor_Psylink.label>
+  <Purpose_Minor_Recruit.label>招降一名敌人</Purpose_Minor_Recruit.label>
+  <Purpose_Minor_Tame.label>驯服一只野兽</Purpose_Minor_Tame.label>
+  <Purpose_Minor_Tend.label>照料伤者</Purpose_Minor_Tend.label>
+  <Purpose_Minor_Title.label>在宫廷中赢得一席之地</Purpose_Minor_Title.label>
+  <Purpose_Minor_Vacskin.label>让真空变得可以生存</Purpose_Minor_Vacskin.label>
+
 </LanguageData>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Purpose_Sig_Archon.degreeDatas.0.label>아르콘</Purpose_Sig_Archon.degreeDatas.0.label>
+  <Purpose_Sig_Archon.degreeDatas.0.description>대부분의 정신이 견딜 수 없는 높이까지 초능력의 길을 올랐고, 변한 모습으로 돌아왔다.</Purpose_Sig_Archon.degreeDatas.0.description>
+  <Purpose_Sig_Ascendant.degreeDatas.0.label>승천자</Purpose_Sig_Ascendant.degreeDatas.0.label>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>초능력의 길 끝까지 걸었다. 장막은 등 뒤에서 끝내 완전히 닫히지 않았다.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+  <Purpose_Sig_Deadeye.degreeDatas.0.label>백발백중</Purpose_Sig_Deadeye.degreeDatas.0.label>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>백 번의 완벽한 사격이 손에 대부분의 사람이 알지 못하는 고요함을 가르쳤다.</Purpose_Sig_Deadeye.degreeDatas.0.description>
+  <Purpose_Sig_Deepborn.degreeDatas.0.label>심연의 아이</Purpose_Sig_Deepborn.degreeDatas.0.label>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>암반에서 자신의 꿈을 깎아냈다. 돌은 오랜 친구처럼 길을 내어준다.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+  <Purpose_Sig_Erudite.degreeDatas.0.label>박식한 자</Purpose_Sig_Erudite.degreeDatas.0.label>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>세상이 이해될 때까지 어둠 속에서 답을 끌어냈다. 이제 배움은 반사 행동이다.</Purpose_Sig_Erudite.degreeDatas.0.description>
+  <Purpose_Sig_Genewoven.degreeDatas.0.label>유전자를 짜는 자</Purpose_Sig_Genewoven.degreeDatas.0.label>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>이제 이 몸은 스스로 빚어낸 작품이다. 가닥 하나하나를 엮어 스스로 택한 모습이 되었다.</Purpose_Sig_Genewoven.degreeDatas.0.description>
+  <Purpose_Sig_Helmbound.degreeDatas.0.label>조타에 묶인 자</Purpose_Sig_Helmbound.degreeDatas.0.label>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>배는 이제 두 번째 몸처럼 응답한다. 다시는 땅을 예전처럼 바라보지 않는다.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+  <Purpose_Sig_Highborn.degreeDatas.0.label>고귀한 혈통</Purpose_Sig_Highborn.degreeDatas.0.label>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>가장 높은 궁정까지 기어올랐고, 그 품격은 결코 떠나지 않는다.</Purpose_Sig_Highborn.degreeDatas.0.description>
+  <Purpose_Sig_Ironclad.degreeDatas.0.label>철갑</Purpose_Sig_Ironclad.degreeDatas.0.label>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>걸어 다니는 강철 속에 자신을 봉인하고 돌아보지 않았다. 그 무게가 이제 집처럼 느껴진다.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+  <Purpose_Sig_Prophet.degreeDatas.0.label>예언자</Purpose_Sig_Prophet.degreeDatas.0.label>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>자신의 신앙이 귀 기울이는 목소리가 되었다. 입을 열면 다른 이들은 말을 멈춘다.</Purpose_Sig_Prophet.degreeDatas.0.description>
+  <Purpose_Sig_Roadlord.degreeDatas.0.label>길의 군주</Purpose_Sig_Roadlord.degreeDatas.0.label>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>꿈을 전속력으로 살아냈다. 가만히 서 있는 것만이 지치게 한다.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+  <Purpose_Sig_Shepherd.degreeDatas.0.label>목자</Purpose_Sig_Shepherd.degreeDatas.0.label>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>인내심 있는 말 한마디 한마디로 적을 가족으로 바꾸었다. 사람들은 자연스레 마음을 연다.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+  <Purpose_Sig_Specialist.degreeDatas.0.label>진정한 전문가</Purpose_Sig_Specialist.degreeDatas.0.label>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>인생 전체를 하나의 기예로 좁혔고, 그것이 두려운 존재로 만들었다.</Purpose_Sig_Specialist.degreeDatas.0.description>
+  <Purpose_Sig_Suppressor.degreeDatas.0.label>진압자</Purpose_Sig_Suppressor.degreeDatas.0.label>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>공포의 존재를 사슬에 묶고도 살아남았다. 이제 이 세상에 겁먹게 하는 것은 거의 없다.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+  <Purpose_Sig_Tidebound.degreeDatas.0.label>물결에 묶인 자</Purpose_Sig_Tidebound.degreeDatas.0.label>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>평생 물가에서 보낸 시간이 다함없는 인내를 가르쳐 주었다.</Purpose_Sig_Tidebound.degreeDatas.0.description>
+  <Purpose_Lifebinder.degreeDatas.0.label>생명을 엮는 자</Purpose_Lifebinder.degreeDatas.0.label>
+  <Purpose_Lifebinder.degreeDatas.0.description>모두를 살리기 위해 싸웠고, 이겼다. 이제 치유는 몸에 밴 본능이다.</Purpose_Lifebinder.degreeDatas.0.description>
+  <Purpose_Bloodsworn.degreeDatas.0.label>피로 맹세한 자</Purpose_Bloodsworn.degreeDatas.0.label>
+  <Purpose_Bloodsworn.degreeDatas.0.description>늘 되고자 했던 전사가 되었다. 고통도 걸음을 거의 늦추지 못한다.</Purpose_Bloodsworn.degreeDatas.0.description>
+  <Purpose_BelovedSoul.degreeDatas.0.label>사랑받는 영혼</Purpose_BelovedSoul.degreeDatas.0.label>
+  <Purpose_BelovedSoul.degreeDatas.0.description>주변 사람들의 깊은 신뢰를 얻었고, 그것을 조용한 자부심으로 품고 있다.</Purpose_BelovedSoul.degreeDatas.0.description>
+  <Purpose_SelfMade.degreeDatas.0.label>자수성가한</Purpose_SelfMade.degreeDatas.0.label>
+  <Purpose_SelfMade.degreeDatas.0.description>홀로 자기만의 방식으로 통달에 이르렀다. 하는 모든 일에서 그것이 드러난다.</Purpose_SelfMade.degreeDatas.0.description>
+  <Purpose_Renowned.degreeDatas.0.label>명성 높은</Purpose_Renowned.degreeDatas.0.label>
+  <Purpose_Renowned.degreeDatas.0.description>사방에 이름이 알려지고 존경받는다. 입을 열면 사람들이 귀 기울인다.</Purpose_Renowned.degreeDatas.0.description>
+  <Purpose_Virtuoso.degreeDatas.0.label>거장</Purpose_Virtuoso.degreeDatas.0.label>
+  <Purpose_Virtuoso.degreeDatas.0.description>진정한 통달에 이르렀고, 더는 증명할 것이 없는 사람의 여유로 일한다.</Purpose_Virtuoso.degreeDatas.0.description>
+  <Purpose_Butcher.degreeDatas.0.label>인간 도살자</Purpose_Butcher.degreeDatas.0.label>
+  <Purpose_Butcher.degreeDatas.0.description>너무 많이 죽여서 두려움이 더는 마음을 건드리지 못한다. 고통도 거의 느껴지지 않는다.</Purpose_Butcher.degreeDatas.0.description>
+  <Purpose_Chosen.degreeDatas.0.label>선택받은 자</Purpose_Chosen.degreeDatas.0.label>
+  <Purpose_Chosen.degreeDatas.0.description>신성한 사명의 무게를 짊어지고 있다. 입을 열면 다른 이들은 말을 멈추고 귀를 기울인다.</Purpose_Chosen.degreeDatas.0.description>
+  <Purpose_Magnate.degreeDatas.0.label>거물</Purpose_Magnate.degreeDatas.0.label>
+  <Purpose_Magnate.degreeDatas.0.description>무에서 재산을 일궜고, 거래를 보는 눈을 잃지 않았다.</Purpose_Magnate.degreeDatas.0.description>
+  <Purpose_Unbreakable.degreeDatas.0.label>꺾이지 않는 자</Purpose_Unbreakable.degreeDatas.0.label>
+  <Purpose_Unbreakable.degreeDatas.0.description>자신을 죽이려 한 모든 것보다 오래 살아남았고, 그저 쓰러지기를 거부한다.</Purpose_Unbreakable.degreeDatas.0.description>
+  <Purpose_Progenitor.degreeDatas.0.label>시조</Purpose_Progenitor.degreeDatas.0.label>
+  <Purpose_Progenitor.degreeDatas.0.description>자신보다 오래 이어질 혈통을 키웠다. 이끄는 이들에게 든든한 존재다.</Purpose_Progenitor.degreeDatas.0.description>
+  <Purpose_Beastlord.degreeDatas.0.label>짐승의 군주</Purpose_Beastlord.degreeDatas.0.label>
+  <Purpose_Beastlord.degreeDatas.0.description>짐승들 사이를 한 무리처럼 거침없이, 두려움 없이 오간다.</Purpose_Beastlord.degreeDatas.0.description>
+  <Purpose_Mechlord.degreeDatas.0.label>메카 군주</Purpose_Mechlord.degreeDatas.0.label>
+  <Purpose_Mechlord.degreeDatas.0.description>강철이 말 한마디 없이 복종한다. 기계를 자기 의지의 연장처럼 부린다.</Purpose_Mechlord.degreeDatas.0.description>
+  <Purpose_Ascended.degreeDatas.0.label>승천한 자</Purpose_Ascended.degreeDatas.0.label>
+  <Purpose_Ascended.degreeDatas.0.description>나약함을 한 조각씩 벗어던졌다. 이제 육신 그 이상이다.</Purpose_Ascended.degreeDatas.0.description>
+  <Purpose_Touched.degreeDatas.0.label>닿은 자</Purpose_Touched.degreeDatas.0.label>
+  <Purpose_Touched.degreeDatas.0.description>제정신인 자가 따라갈 수 없는 곳에 다녀왔고, 낯설고도 묘하게 끌리는 모습으로 돌아왔다.</Purpose_Touched.degreeDatas.0.description>
+  <Purpose_Voidslayer.degreeDatas.0.label>공허를 베는 자</Purpose_Voidslayer.degreeDatas.0.label>
+  <Purpose_Voidslayer.degreeDatas.0.description>어둠 속의 존재들과 맞서 그것들을 도려냈다. 이제 이 세상에 겁먹게 하는 것은 거의 없다.</Purpose_Voidslayer.degreeDatas.0.description>
+  <Purpose_Sig_Devourer.degreeDatas.0.label>탐식자</Purpose_Sig_Devourer.degreeDatas.0.label>
+  <Purpose_Sig_Devourer.degreeDatas.0.description>같은 종족을 먹고도 부끄러움을 느끼지 않았다. 그 무엇에도 속이 뒤집히지 않는다.</Purpose_Sig_Devourer.degreeDatas.0.description>
+  <Purpose_Sig_Tracker.degreeDatas.0.label>일류 사냥꾼</Purpose_Sig_Tracker.degreeDatas.0.label>
+  <Purpose_Sig_Tracker.degreeDatas.0.description>야생을 책장처럼 읽어내고, 빈손으로 돌아오는 법이 없다.</Purpose_Sig_Tracker.degreeDatas.0.description>
+  <Purpose_Sig_Architect.degreeDatas.0.label>거장 건축가</Purpose_Sig_Architect.degreeDatas.0.label>
+  <Purpose_Sig_Architect.degreeDatas.0.description>여러 세대를 버틸 무언가를 세웠고, 조용한 확신으로 짓는다.</Purpose_Sig_Architect.degreeDatas.0.description>
+  <Purpose_Sig_Auteur.degreeDatas.0.label>거장 예술가</Purpose_Sig_Auteur.degreeDatas.0.label>
+  <Purpose_Sig_Auteur.degreeDatas.0.description>기억될 만큼 아름다운 것을 만들어냈고, 그 감각을 결코 잃지 않았다.</Purpose_Sig_Auteur.degreeDatas.0.description>
+  <Purpose_Sig_Nourisher.degreeDatas.0.label>부양자</Purpose_Sig_Nourisher.degreeDatas.0.label>
+  <Purpose_Sig_Nourisher.degreeDatas.0.description>어려운 시기에 정착지 전체를 먹여 살렸고, 부엌을 조용한 능률로 다룬다.</Purpose_Sig_Nourisher.degreeDatas.0.description>
+  <Purpose_Sig_Enduring.degreeDatas.0.label>견디는 자</Purpose_Sig_Enduring.degreeDatas.0.label>
+  <Purpose_Sig_Enduring.degreeDatas.0.description>다른 이들이라면 무너졌을 고통을 지나왔고, 그것을 짊어지는 법을 배웠다.</Purpose_Sig_Enduring.degreeDatas.0.description>
+  <Purpose_Sig_Greenhand.degreeDatas.0.label>생명의 손길</Purpose_Sig_Greenhand.degreeDatas.0.label>
+  <Purpose_Sig_Greenhand.degreeDatas.0.description>다른 누구의 손에서도 자라지 않는 것들이 이 손길 아래에서 자란다.</Purpose_Sig_Greenhand.degreeDatas.0.description>
+
+</LanguageData>
