@@ -2,118 +2,118 @@
 <LanguageData>
 
   <Purpose_Lifebinder.degreeDatas.0.label>Lebensbinder</Purpose_Lifebinder.degreeDatas.0.label>
-  <Purpose_Lifebinder.degreeDatas.0.description>Er kämpfte darum, alle am Leben zu halten, und gewann. Heilen ist ihm nun zur zweiten Natur geworden.</Purpose_Lifebinder.degreeDatas.0.description>
+  <Purpose_Lifebinder.degreeDatas.0.description>Kämpfte darum, alle am Leben zu halten, und gewann. Heilen ist nun zur zweiten Natur geworden.</Purpose_Lifebinder.degreeDatas.0.description>
 
   <Purpose_Bloodsworn.degreeDatas.0.label>Blutgeschworener</Purpose_Bloodsworn.degreeDatas.0.label>
-  <Purpose_Bloodsworn.degreeDatas.0.description>Er wurde der Krieger, der zu sein er bestimmt war. Schmerz bremst ihn kaum.</Purpose_Bloodsworn.degreeDatas.0.description>
+  <Purpose_Bloodsworn.degreeDatas.0.description>Wurde zur Kriegslegende, wie es das Schicksal wollte. Schmerz bremst kaum noch.</Purpose_Bloodsworn.degreeDatas.0.description>
 
   <Purpose_BelovedSoul.degreeDatas.0.label>geliebte Seele</Purpose_BelovedSoul.degreeDatas.0.label>
-  <Purpose_BelovedSoul.degreeDatas.0.description>Er gewann das tiefe Vertrauen seines Umfelds und trägt es mit stillem Stolz.</Purpose_BelovedSoul.degreeDatas.0.description>
+  <Purpose_BelovedSoul.degreeDatas.0.description>Gewann das tiefe Vertrauen des Umfelds und trägt es mit stillem Stolz.</Purpose_BelovedSoul.degreeDatas.0.description>
 
-  <Purpose_SelfMade.degreeDatas.0.label>selbstgemacht</Purpose_SelfMade.degreeDatas.0.label>
-  <Purpose_SelfMade.degreeDatas.0.description>Er erarbeitete sein Können allein, auf seine Weise. Das sieht man in allem, was er tut.</Purpose_SelfMade.degreeDatas.0.description>
+  <Purpose_SelfMade.degreeDatas.0.label>aus eigener Kraft</Purpose_SelfMade.degreeDatas.0.label>
+  <Purpose_SelfMade.degreeDatas.0.description>Erarbeitete das eigene Können allein, auf ganz eigene Weise. Das zeigt sich in jeder Tat.</Purpose_SelfMade.degreeDatas.0.description>
 
   <Purpose_Renowned.degreeDatas.0.label>angesehen</Purpose_Renowned.degreeDatas.0.label>
-  <Purpose_Renowned.degreeDatas.0.description>Er ist überall bekannt und geachtet. Man hört ihm zu, wenn er spricht.</Purpose_Renowned.degreeDatas.0.description>
+  <Purpose_Renowned.degreeDatas.0.description>Überall bekannt und geachtet. Wenn das Wort ergriffen wird, hören alle zu.</Purpose_Renowned.degreeDatas.0.description>
 
   <Purpose_Virtuoso.degreeDatas.0.label>Virtuose</Purpose_Virtuoso.degreeDatas.0.label>
-  <Purpose_Virtuoso.degreeDatas.0.description>Er erreichte wahre Meisterschaft und arbeitet mit der Leichtigkeit dessen, der nichts mehr zu beweisen hat.</Purpose_Virtuoso.degreeDatas.0.description>
+  <Purpose_Virtuoso.degreeDatas.0.description>Erreichte wahre Meisterschaft und arbeitet mit der Leichtigkeit vollkommener Souveränität.</Purpose_Virtuoso.degreeDatas.0.description>
 
   <Purpose_Butcher.degreeDatas.0.label>Menschenschlächter</Purpose_Butcher.degreeDatas.0.label>
-  <Purpose_Butcher.degreeDatas.0.description>Er hat so viele getötet, dass die Furcht ihn nicht mehr erreicht. Schmerz berührt ihn kaum.</Purpose_Butcher.degreeDatas.0.description>
+  <Purpose_Butcher.degreeDatas.0.description>Hat so viele getötet, dass Furcht bedeutungslos geworden ist. Schmerz hinterlässt kaum noch Eindruck.</Purpose_Butcher.degreeDatas.0.description>
 
-  <Purpose_Chosen.degreeDatas.0.label>der Auserwählte</Purpose_Chosen.degreeDatas.0.label>
-  <Purpose_Chosen.degreeDatas.0.description>Er trägt das Gewicht eines heiligen Auftrags. Die anderen verstummen und hören zu, wenn er spricht.</Purpose_Chosen.degreeDatas.0.description>
+  <Purpose_Chosen.degreeDatas.0.label>Auserwählt</Purpose_Chosen.degreeDatas.0.label>
+  <Purpose_Chosen.degreeDatas.0.description>Trägt das Gewicht eines heiligen Auftrags. Die anderen verstummen und hören zu, wenn das Wort erhoben wird.</Purpose_Chosen.degreeDatas.0.description>
 
   <Purpose_Magnate.degreeDatas.0.label>Magnat</Purpose_Magnate.degreeDatas.0.label>
-  <Purpose_Magnate.degreeDatas.0.description>Er baute aus dem Nichts ein Vermögen auf und verlor nie den Blick fürs Geschäft.</Purpose_Magnate.degreeDatas.0.description>
+  <Purpose_Magnate.degreeDatas.0.description>Baute aus dem Nichts ein Vermögen auf und verlor nie den Blick fürs Geschäft.</Purpose_Magnate.degreeDatas.0.description>
 
   <Purpose_Unbreakable.degreeDatas.0.label>unzerbrechlich</Purpose_Unbreakable.degreeDatas.0.label>
-  <Purpose_Unbreakable.degreeDatas.0.description>Er hat alles überlebt, was ihn töten wollte, und weigert sich schlicht zu fallen.</Purpose_Unbreakable.degreeDatas.0.description>
+  <Purpose_Unbreakable.degreeDatas.0.description>Hat alles überlebt, was den Tod bringen sollte, und weigert sich schlicht zu fallen.</Purpose_Unbreakable.degreeDatas.0.description>
 
-  <Purpose_Progenitor.degreeDatas.0.label>Stammvater</Purpose_Progenitor.degreeDatas.0.label>
-  <Purpose_Progenitor.degreeDatas.0.description>Er zog eine Linie groß, die ihn überdauern wird. Eine beruhigende Gegenwart für jene, die er führt.</Purpose_Progenitor.degreeDatas.0.description>
+  <Purpose_Progenitor.degreeDatas.0.label>Liniengründer</Purpose_Progenitor.degreeDatas.0.label>
+  <Purpose_Progenitor.degreeDatas.0.description>Zog eine Blutlinie groß, die Bestand haben wird. Eine beruhigende Gegenwart für die eigene Gefolgschaft.</Purpose_Progenitor.degreeDatas.0.description>
 
   <Purpose_Beastlord.degreeDatas.0.label>Bestienherr</Purpose_Beastlord.degreeDatas.0.label>
-  <Purpose_Beastlord.degreeDatas.0.description>Er bewegt sich unter Bestien wie eine von ihnen, gelassen und ohne Furcht.</Purpose_Beastlord.degreeDatas.0.description>
+  <Purpose_Beastlord.degreeDatas.0.description>Bewegt sich unter Bestien wie eine von ihnen, gelassen und ohne Furcht.</Purpose_Beastlord.degreeDatas.0.description>
 
   <Purpose_Mechlord.degreeDatas.0.label>Mechfürst</Purpose_Mechlord.degreeDatas.0.label>
-  <Purpose_Mechlord.degreeDatas.0.description>Der Stahl gehorcht ihm ohne ein Wort. Er befehligt die Maschinen wie Fortsätze seines Willens.</Purpose_Mechlord.degreeDatas.0.description>
+  <Purpose_Mechlord.degreeDatas.0.description>Der Stahl gehorcht ohne ein Wort. Befehligt die Maschinen wie Fortsätze des eigenen Willens.</Purpose_Mechlord.degreeDatas.0.description>
 
   <Purpose_Ascended.degreeDatas.0.label>Aufgestiegener</Purpose_Ascended.degreeDatas.0.label>
-  <Purpose_Ascended.degreeDatas.0.description>Er streifte seine Zerbrechlichkeit Stück für Stück ab. Er ist nun mehr als Fleisch.</Purpose_Ascended.degreeDatas.0.description>
+  <Purpose_Ascended.degreeDatas.0.description>Streifte die eigene Zerbrechlichkeit Stück für Stück ab. Längst mehr als bloßes Fleisch.</Purpose_Ascended.degreeDatas.0.description>
 
   <Purpose_Touched.degreeDatas.0.label>berührt</Purpose_Touched.degreeDatas.0.label>
-  <Purpose_Touched.degreeDatas.0.description>Er war dort, wohin die Geistgesunden nicht folgen können, und kehrte fremd und seltsam fesselnd zurück.</Purpose_Touched.degreeDatas.0.description>
+  <Purpose_Touched.degreeDatas.0.description>War dort, wohin die geistig Gesunden nicht folgen können, und kehrte fremd und seltsam fesselnd zurück.</Purpose_Touched.degreeDatas.0.description>
 
   <Purpose_Voidslayer.degreeDatas.0.label>Leerenschlächter</Purpose_Voidslayer.degreeDatas.0.label>
-  <Purpose_Voidslayer.degreeDatas.0.description>Er stellte sich den Dingen aus dem Dunkeln und weidete sie aus. Wenig erschreckt ihn noch.</Purpose_Voidslayer.degreeDatas.0.description>
+  <Purpose_Voidslayer.degreeDatas.0.description>Stellte sich den Dingen aus dem Dunkeln und weidete sie aus. Wenig vermag noch Schrecken einzuflößen.</Purpose_Voidslayer.degreeDatas.0.description>
 
   <Purpose_Sig_Devourer.degreeDatas.0.label>Verschlinger</Purpose_Sig_Devourer.degreeDatas.0.label>
-  <Purpose_Sig_Devourer.degreeDatas.0.description>Er hat von seinesgleichen gegessen, ohne Scham dabei zu empfinden. Nichts dreht ihm mehr den Magen um.</Purpose_Sig_Devourer.degreeDatas.0.description>
+  <Purpose_Sig_Devourer.degreeDatas.0.description>Hat von seinesgleichen gegessen, ohne Scham dabei zu empfinden. Nichts dreht mehr den Magen um.</Purpose_Sig_Devourer.degreeDatas.0.description>
 
   <Purpose_Sig_Tracker.degreeDatas.0.label>Meisterjäger</Purpose_Sig_Tracker.degreeDatas.0.label>
-  <Purpose_Sig_Tracker.degreeDatas.0.description>Er liest die Wildnis wie eine Seite und kehrt nie mit leeren Händen heim.</Purpose_Sig_Tracker.degreeDatas.0.description>
+  <Purpose_Sig_Tracker.degreeDatas.0.description>Liest die Wildnis wie eine Seite und kehrt nie mit leeren Händen heim.</Purpose_Sig_Tracker.degreeDatas.0.description>
 
   <Purpose_Sig_Architect.degreeDatas.0.label>Baumeister</Purpose_Sig_Architect.degreeDatas.0.label>
-  <Purpose_Sig_Architect.degreeDatas.0.description>Er errichtete etwas, das Generationen überdauern soll, und baut mit ruhiger Gewissheit.</Purpose_Sig_Architect.degreeDatas.0.description>
+  <Purpose_Sig_Architect.degreeDatas.0.description>Errichtete etwas, das Generationen überdauern soll, und baut mit ruhiger Gewissheit.</Purpose_Sig_Architect.degreeDatas.0.description>
 
-  <Purpose_Sig_Auteur.degreeDatas.0.label>Autor</Purpose_Sig_Auteur.degreeDatas.0.label>
-  <Purpose_Sig_Auteur.degreeDatas.0.description>Er schuf etwas, das schön genug ist, um in Erinnerung zu bleiben, und verlor nie das Gespür.</Purpose_Sig_Auteur.degreeDatas.0.description>
+  <Purpose_Sig_Auteur.degreeDatas.0.label>Meisterkünstler</Purpose_Sig_Auteur.degreeDatas.0.label>
+  <Purpose_Sig_Auteur.degreeDatas.0.description>Schuf etwas, das schön genug ist, um in Erinnerung zu bleiben, und verlor nie das Gespür.</Purpose_Sig_Auteur.degreeDatas.0.description>
 
   <Purpose_Sig_Nourisher.degreeDatas.0.label>Ernährer</Purpose_Sig_Nourisher.degreeDatas.0.label>
-  <Purpose_Sig_Nourisher.degreeDatas.0.description>Er nährte eine ganze Kolonie durch harte Zeiten und führt eine Küche von stiller Effizienz.</Purpose_Sig_Nourisher.degreeDatas.0.description>
+  <Purpose_Sig_Nourisher.degreeDatas.0.description>Nährte eine ganze Kolonie durch harte Zeiten und führt eine Küche von stiller Effizienz.</Purpose_Sig_Nourisher.degreeDatas.0.description>
 
   <Purpose_Sig_Enduring.degreeDatas.0.label>ausdauernd</Purpose_Sig_Enduring.degreeDatas.0.label>
-  <Purpose_Sig_Enduring.degreeDatas.0.description>Er durchschritt Schmerz, der andere brechen würde, und lernte, ihn zu tragen.</Purpose_Sig_Enduring.degreeDatas.0.description>
+  <Purpose_Sig_Enduring.degreeDatas.0.description>Durchschritt Schmerz, der andere brechen würde, und lernte, ihn zu tragen.</Purpose_Sig_Enduring.degreeDatas.0.description>
 
   <Purpose_Sig_Greenhand.degreeDatas.0.label>grüner Daumen</Purpose_Sig_Greenhand.degreeDatas.0.label>
-  <Purpose_Sig_Greenhand.degreeDatas.0.description>Unter seiner Pflege gedeihen Dinge, die für niemanden sonst gedeihen.</Purpose_Sig_Greenhand.degreeDatas.0.description>
+  <Purpose_Sig_Greenhand.degreeDatas.0.description>Unter dieser Pflege gedeihen Dinge, die für niemanden sonst gedeihen.</Purpose_Sig_Greenhand.degreeDatas.0.description>
 
   <!-- Wave 4 -->
   <Purpose_Sig_Ascendant.degreeDatas.0.label>Aszendent</Purpose_Sig_Ascendant.degreeDatas.0.label>
-  <Purpose_Sig_Ascendant.degreeDatas.0.description>Er beschritt die übersinnlichen Pfade bis zu ihrem Ende. Der Schleier hat sich hinter ihm nie ganz geschlossen.</Purpose_Sig_Ascendant.degreeDatas.0.description>
+  <Purpose_Sig_Ascendant.degreeDatas.0.description>Beschritt die Psy-Pfade bis zu ihrem Ende. Der Schleier hat sich danach nie ganz geschlossen.</Purpose_Sig_Ascendant.degreeDatas.0.description>
 
   <Purpose_Sig_Highborn.degreeDatas.0.label>Hochgeborener</Purpose_Sig_Highborn.degreeDatas.0.label>
-  <Purpose_Sig_Highborn.degreeDatas.0.description>Er kämpfte sich bis an die höchsten Höfe empor, und die Haltung verlässt ihn nie.</Purpose_Sig_Highborn.degreeDatas.0.description>
+  <Purpose_Sig_Highborn.degreeDatas.0.description>Kämpfte sich bis an die höchsten Höfe empor, und diese Haltung verblasst nie.</Purpose_Sig_Highborn.degreeDatas.0.description>
 
   <Purpose_Sig_Prophet.degreeDatas.0.label>Prophet</Purpose_Sig_Prophet.degreeDatas.0.label>
-  <Purpose_Sig_Prophet.degreeDatas.0.description>Er wurde die Stimme, auf die sein Glaube hört. Wenn er spricht, verstummen die anderen.</Purpose_Sig_Prophet.degreeDatas.0.description>
+  <Purpose_Sig_Prophet.degreeDatas.0.description>Wurde zur Stimme, auf die der Glaube hört. Wenn das Wort erklingt, verstummen die anderen.</Purpose_Sig_Prophet.degreeDatas.0.description>
 
   <Purpose_Sig_Genewoven.degreeDatas.0.label>Gengewobener</Purpose_Sig_Genewoven.degreeDatas.0.label>
-  <Purpose_Sig_Genewoven.degreeDatas.0.description>Sein Körper ist nun sein eigenes Werk, Strang für Strang zu etwas Gewähltem vernäht.</Purpose_Sig_Genewoven.degreeDatas.0.description>
+  <Purpose_Sig_Genewoven.degreeDatas.0.description>Der eigene Körper ist nun das eigene Werk, Strang für Strang zu etwas Gewähltem vernäht.</Purpose_Sig_Genewoven.degreeDatas.0.description>
 
   <Purpose_Sig_Suppressor.degreeDatas.0.label>Schreckensbändiger</Purpose_Sig_Suppressor.degreeDatas.0.label>
-  <Purpose_Sig_Suppressor.degreeDatas.0.description>Er hat Schreckgestalten in Ketten gezwungen und überlebt. Wenig auf dieser Welt erschreckt ihn noch.</Purpose_Sig_Suppressor.degreeDatas.0.description>
+  <Purpose_Sig_Suppressor.degreeDatas.0.description>Hat Schreckgestalten in Ketten gezwungen und überlebt. Wenig auf dieser Welt vermag noch Angst zu machen.</Purpose_Sig_Suppressor.degreeDatas.0.description>
 
   <Purpose_Sig_Erudite.degreeDatas.0.label>Universalgelehrter</Purpose_Sig_Erudite.degreeDatas.0.label>
-  <Purpose_Sig_Erudite.degreeDatas.0.description>Er rang dem Dunkel Antworten ab, bis die Welt einen Sinn ergab. Lernen ist ihm nun ein Reflex.</Purpose_Sig_Erudite.degreeDatas.0.description>
+  <Purpose_Sig_Erudite.degreeDatas.0.description>Rang dem Dunkel Antworten ab, bis die Welt einen Sinn ergab. Lernen ist nun ein Reflex.</Purpose_Sig_Erudite.degreeDatas.0.description>
 
   <Purpose_Sig_Shepherd.degreeDatas.0.label>Hirte</Purpose_Sig_Shepherd.degreeDatas.0.label>
-  <Purpose_Sig_Shepherd.degreeDatas.0.description>Er machte aus Feinden eine Familie, ein geduldiges Wort nach dem anderen. Die Menschen öffnen sich ihm.</Purpose_Sig_Shepherd.degreeDatas.0.description>
+  <Purpose_Sig_Shepherd.degreeDatas.0.description>Machte aus Feinden eine Familie, ein geduldiges Wort nach dem anderen. Die Menschen öffnen bereitwillig ihr Herz.</Purpose_Sig_Shepherd.degreeDatas.0.description>
 
   <Purpose_Sig_Deepborn.degreeDatas.0.label>Tiefgeborener</Purpose_Sig_Deepborn.degreeDatas.0.label>
-  <Purpose_Sig_Deepborn.degreeDatas.0.description>Er hieb seinen Traum aus dem gewachsenen Fels. Der Stein weicht ihm wie ein alter Freund.</Purpose_Sig_Deepborn.degreeDatas.0.description>
+  <Purpose_Sig_Deepborn.degreeDatas.0.description>Hieb den eigenen Traum aus dem gewachsenen Fels. Der Stein gibt wie ein alter Freund nach.</Purpose_Sig_Deepborn.degreeDatas.0.description>
 
   <Purpose_Sig_Deadeye.degreeDatas.0.label>Meisterschütze</Purpose_Sig_Deadeye.degreeDatas.0.label>
-  <Purpose_Sig_Deadeye.degreeDatas.0.description>Hundert perfekte Schüsse lehrten seine Hände eine Ruhe, die die meisten Menschen nie kennenlernen.</Purpose_Sig_Deadeye.degreeDatas.0.description>
+  <Purpose_Sig_Deadeye.degreeDatas.0.description>Hundert perfekte Schüsse lehrten den Händen eine Ruhe, die die meisten Menschen nie kennenlernen.</Purpose_Sig_Deadeye.degreeDatas.0.description>
 
   <Purpose_Sig_Roadlord.degreeDatas.0.label>Herr der Straße</Purpose_Sig_Roadlord.degreeDatas.0.label>
-  <Purpose_Sig_Roadlord.degreeDatas.0.description>Er lebte seinen Traum mit Vollgas. Stillstand ist das Einzige, das ihn ermüdet.</Purpose_Sig_Roadlord.degreeDatas.0.description>
+  <Purpose_Sig_Roadlord.degreeDatas.0.description>Lebte den eigenen Traum mit Vollgas. Stillstand ist das Einzige, das ermüdet.</Purpose_Sig_Roadlord.degreeDatas.0.description>
 
   <Purpose_Sig_Tidebound.degreeDatas.0.label>Gezeitengebundener</Purpose_Sig_Tidebound.degreeDatas.0.label>
-  <Purpose_Sig_Tidebound.degreeDatas.0.description>Ein Leben am Wasser lehrte ihn eine Geduld, die nie versiegt.</Purpose_Sig_Tidebound.degreeDatas.0.description>
+  <Purpose_Sig_Tidebound.degreeDatas.0.description>Ein Leben am Wasser lehrte eine Geduld, die nie versiegt.</Purpose_Sig_Tidebound.degreeDatas.0.description>
 
   <Purpose_Sig_Helmbound.degreeDatas.0.label>Steuermann</Purpose_Sig_Helmbound.degreeDatas.0.label>
-  <Purpose_Sig_Helmbound.degreeDatas.0.description>Das Schiff antwortet ihm nun wie ein zweiter Körper. Er sieht den Boden nie wieder mit denselben Augen.</Purpose_Sig_Helmbound.degreeDatas.0.description>
+  <Purpose_Sig_Helmbound.degreeDatas.0.description>Das Schiff reagiert nun wie ein zweiter Körper. Der Boden wird nie wieder mit denselben Augen gesehen.</Purpose_Sig_Helmbound.degreeDatas.0.description>
 
   <Purpose_Sig_Specialist.degreeDatas.0.label>wahrer Spezialist</Purpose_Sig_Specialist.degreeDatas.0.label>
-  <Purpose_Sig_Specialist.degreeDatas.0.description>Er beschränkte sein ganzes Leben auf ein einziges Handwerk, und das machte ihn respekteinflößend.</Purpose_Sig_Specialist.degreeDatas.0.description>
+  <Purpose_Sig_Specialist.degreeDatas.0.description>Beschränkte das ganze Leben auf ein einziges Handwerk und erlangte furchteinflößende Meisterschaft.</Purpose_Sig_Specialist.degreeDatas.0.description>
 
   <Purpose_Sig_Ironclad.degreeDatas.0.label>Gepanzerter</Purpose_Sig_Ironclad.degreeDatas.0.label>
-  <Purpose_Sig_Ironclad.degreeDatas.0.description>Er schloss sich in wandelnden Stahl ein und blickte nie zurück. Das Gewicht fühlt sich wie Zuhause an.</Purpose_Sig_Ironclad.degreeDatas.0.description>
+  <Purpose_Sig_Ironclad.degreeDatas.0.description>Schloss sich in wandelnden Stahl ein und blickte nie zurück. Das Gewicht fühlt sich wie Zuhause an.</Purpose_Sig_Ironclad.degreeDatas.0.description>
 
   <Purpose_Sig_Archon.degreeDatas.0.label>Archon</Purpose_Sig_Archon.degreeDatas.0.label>
-  <Purpose_Sig_Archon.degreeDatas.0.description>Er erklomm die übersinnlichen Pfade höher, als die meisten Geister es ertragen, und kehrte verändert zurück.</Purpose_Sig_Archon.degreeDatas.0.description>
+  <Purpose_Sig_Archon.degreeDatas.0.description>Erklomm die Psy-Pfade höher, als die meisten Geister es ertragen, und kehrte verändert zurück.</Purpose_Sig_Archon.degreeDatas.0.description>
 
 </LanguageData>

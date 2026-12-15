@@ -2,7 +2,7 @@
 <LanguageData>
 
   <Drive_Healer.label>душа целителя</Drive_Healer.label>
-  <Drive_Healer.description>Живёт ради того, чтобы сохранять другим жизнь. Смерть на его попечении ранит до глубины души.</Drive_Healer.description>
+  <Drive_Healer.description>Живёт ради того, чтобы сохранять другим жизнь. Смерть подопечного ранит до глубины души.</Drive_Healer.description>
 
   <Drive_Predator.label>хищник</Drive_Predator.label>
   <Drive_Predator.description>По-настоящему живёт лишь в бою. Жаждет убивать, страшится беспомощности.</Drive_Predator.description>
@@ -11,16 +11,16 @@
   <Drive_Bond.description>Расцветает лишь в глубоких связях. Чахнет в одиночестве.</Drive_Bond.description>
 
   <Drive_Loner.label>одиночка</Drive_Loner.label>
-  <Drive_Loner.description>Хочет лишь одного: чтобы дали спокойно работать. Толпа его изматывает.</Drive_Loner.description>
+  <Drive_Loner.description>Хочет лишь одного: чтобы дали спокойно работать. Толпа быстро изматывает.</Drive_Loner.description>
 
   <Drive_Glory.label>жаждущий славы</Drive_Glory.label>
-  <Drive_Glory.description>Жаждет положения и признания. Не выносит, когда его обходят.</Drive_Glory.description>
+  <Drive_Glory.description>Жаждет положения и признания. Не выносит, когда кто-то оказывается выше.</Drive_Glory.description>
 
   <Drive_Master.label>перфекционист</Drive_Master.label>
-  <Drive_Master.description>Одержим стремлением в совершенстве овладеть своим ремеслом.</Drive_Master.description>
+  <Drive_Master.description>Неистово стремится в совершенстве овладеть своим ремеслом.</Drive_Master.description>
 
   <Drive_Killer.label>убийца</Drive_Killer.label>
-  <Drive_Killer.description>Лишь убийство даёт ему ощутить себя по-настоящему живым.</Drive_Killer.description>
+  <Drive_Killer.description>Лишь убийство позволяет ощутить всю остроту жизни.</Drive_Killer.description>
 
   <Drive_Zealot.label>фанатик</Drive_Zealot.label>
   <Drive_Zealot.description>Горит желанием служить высшей истине и заставить других склониться перед ней.</Drive_Zealot.description>
@@ -32,34 +32,34 @@
   <Drive_Survivor.description>Переживёт всё и всех. Наотрез отказывается умирать.</Drive_Survivor.description>
 
   <Drive_Parent.label>родитель</Drive_Parent.label>
-  <Drive_Parent.description>Живёт ради того, чтобы вырастить род, который переживёт его самого.</Drive_Parent.description>
+  <Drive_Parent.description>Живёт ради того, чтобы вырастить род, который переживёт поколения.</Drive_Parent.description>
 
   <Drive_Beastmaster.label>укротитель зверей</Drive_Beastmaster.label>
-  <Drive_Beastmaster.description>Доверяет зверям больше, чем людям, и звери отвечают ему тем же.</Drive_Beastmaster.description>
+  <Drive_Beastmaster.description>Доверяет зверям больше, чем людям, и звери отвечают тем же.</Drive_Beastmaster.description>
 
   <Drive_Mechlord.label>повелитель мехов</Drive_Mechlord.label>
-  <Drive_Mechlord.description>Мечтает о стальной армии, что подчинится любому его приказу.</Drive_Mechlord.description>
+  <Drive_Mechlord.description>Мечтает о стальной армии, что подчинится любому приказу.</Drive_Mechlord.description>
 
   <Drive_Transcendent.label>возвысившийся</Drive_Transcendent.label>
   <Drive_Transcendent.description>Презирает слабость плоти. Станет чем-то большим, чем человек.</Drive_Transcendent.description>
 
   <Drive_Madman.label>безумец</Drive_Madman.label>
-  <Drive_Madman.description>Рассудок — это клетка. Он тихо мечтает вырваться из неё навсегда.</Drive_Madman.description>
+  <Drive_Madman.description>Рассудок — это клетка. Втайне мечтает вырваться из неё навсегда.</Drive_Madman.description>
 
   <Drive_Voidhunter.label>охотник на пустоту</Drive_Voidhunter.label>
-  <Drive_Voidhunter.description>Смотрит во тьму и жаждет выпотрошить то, что смотрит на него в ответ.</Drive_Voidhunter.description>
+  <Drive_Voidhunter.description>Смотрит во тьму и жаждет выпотрошить то, что смотрит в ответ.</Drive_Voidhunter.description>
 
   <Drive_Cannibal.label>пожиратель</Drive_Cannibal.label>
   <Drive_Cannibal.description>Находит смысл в том, чтобы поглощать других. Грань между голодом и охотой давно стёрлась.</Drive_Cannibal.description>
 
   <Drive_Hunter.label>охотник</Drive_Hunter.label>
-  <Drive_Hunter.description>Живёт ради погони и чистого убийства. Дикие земли — его кладовая.</Drive_Hunter.description>
+  <Drive_Hunter.description>Живёт ради погони и чистого убийства. Дикие земли — неиссякаемая кладовая.</Drive_Hunter.description>
 
   <Drive_Builder.label>строитель</Drive_Builder.label>
-  <Drive_Builder.description>Одержим желанием возвести из камня и стали то, что его переживёт.</Drive_Builder.description>
+  <Drive_Builder.description>Стремится возвести из камня и стали то, что переживёт века.</Drive_Builder.description>
 
   <Drive_Artist.label>творец</Drive_Artist.label>
-  <Drive_Artist.description>Горит желанием создать нечто столь прекрасное, что его запомнят.</Drive_Artist.description>
+  <Drive_Artist.description>Горит желанием создать нечто столь прекрасное, чтобы о нём помнили веками.</Drive_Artist.description>
 
   <Drive_Provider.label>кормилец</Drive_Provider.label>
   <Drive_Provider.description>Обретает смысл в том, чтобы кормить других и хранить их целыми.</Drive_Provider.description>
@@ -75,16 +75,16 @@
   <Drive_Psion.description>Слышит гул за завесой мира и хочет на него ответить.</Drive_Psion.description>
 
   <Drive_Geneshaper.label>ваятель генов</Drive_Geneshaper.label>
-  <Drive_Geneshaper.description>Видит в собственном теле лишь черновик. Спираль генов принадлежит ему, и переписывать её ему.</Drive_Geneshaper.description>
+  <Drive_Geneshaper.description>Видит в собственном теле лишь черновик. Спираль генов подвластна собственной воле — и её можно переписать заново.</Drive_Geneshaper.description>
 
   <Drive_Scholar.label>учёный</Drive_Scholar.label>
-  <Drive_Scholar.description>Ему нужно понять, как всё устроено. Боится он лишь одного: невежества.</Drive_Scholar.description>
+  <Drive_Scholar.description>Стремится понять, как всё устроено. Боится лишь одного: невежества.</Drive_Scholar.description>
 
   <Drive_Redeemer.label>искупитель</Drive_Redeemer.label>
-  <Drive_Redeemer.description>Верит, что спасти можно любого, и намерен это доказать, душа за душой.</Drive_Redeemer.description>
+  <Drive_Redeemer.description>Верит, что спасти можно любого, и твёрдо решает это доказать, душа за душой.</Drive_Redeemer.description>
 
   <Drive_Delver.label>искатель глубин</Drive_Delver.label>
-  <Drive_Delver.description>Спокойнее всего чувствует себя под горой камня. Глубины зовут его.</Drive_Delver.description>
+  <Drive_Delver.description>Спокойнее всего чувствует себя под горой камня. Глубины манят к себе.</Drive_Delver.description>
 
   <Drive_Sharpshooter.label>снайпер</Drive_Sharpshooter.label>
   <Drive_Sharpshooter.description>Один вдох, один выстрел. Всё остальное в жизни лишь ожидание между целями.</Drive_Sharpshooter.description>
@@ -93,12 +93,12 @@
   <Drive_Fisher.description>Счастливее всего с леской в воде, когда никто не болтает. Улов почти не важен.</Drive_Fisher.description>
 
   <Drive_Skyfarer.label>странник небес</Drive_Skyfarer.label>
-  <Drive_Skyfarer.description>Чаще смотрит вверх, чем по сторонам. Однажды небо станет его, а земля останется лишь воспоминанием.</Drive_Skyfarer.description>
+  <Drive_Skyfarer.description>Чаще смотрит вверх, чем по сторонам. Однажды небо станет домом, а земля останется лишь воспоминанием.</Drive_Skyfarer.description>
 
   <Drive_Juggernaut.label>джаггернаут</Drive_Juggernaut.label>
-  <Drive_Juggernaut.description>Плоть лишь помеха. Он мечтает навсегда заключить себя в шагающую сталь.</Drive_Juggernaut.description>
+  <Drive_Juggernaut.description>Плоть лишь помеха. Мечтает навсегда заключить себя в шагающую сталь.</Drive_Juggernaut.description>
 
   <Drive_Roadborn.label>дитя дороги</Drive_Roadborn.label>
-  <Drive_Roadborn.description>Не знает покоя, стоя на месте. Горизонт для него единственный дом, которому он доверяет.</Drive_Roadborn.description>
+  <Drive_Roadborn.description>Не знает покоя, стоя на месте. Горизонт — единственный дом, которому можно доверять.</Drive_Roadborn.description>
 
 </LanguageData>

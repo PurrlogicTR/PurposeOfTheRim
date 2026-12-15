@@ -13,7 +13,7 @@
   <Purpose_Letter_RevealLabel>隐藏的梦想</Purpose_Letter_RevealLabel>
   <Purpose_Letter_RevealText>{PAWN}袒露了一个隐藏的梦想：{GOAL}。</Purpose_Letter_RevealText>
   <Purpose_Letter_ArcLabel>梦想得偿</Purpose_Letter_ArcLabel>
-  <Purpose_Letter_ArcText>{PAWN}实现了毕生的梦想：{GOAL}。他将永远铭记这一刻。</Purpose_Letter_ArcText>
+  <Purpose_Letter_ArcText>{PAWN}实现了毕生的梦想：{GOAL}。其将永远铭记这一刻。</Purpose_Letter_ArcText>
   <Purpose_Letter_GoalLabel>目标达成</Purpose_Letter_GoalLabel>
   <Purpose_Letter_GoalText>{PAWN}达成了一个人生目标：{GOAL}。</Purpose_Letter_GoalText>
   <Purpose_Letter_NightmareLabel>噩梦</Purpose_Letter_NightmareLabel>
@@ -24,7 +24,7 @@
   <!-- 标签页 -->
   <Purpose_NoInnerLife>目前尚未记录任何内心世界。</Purpose_NoInnerLife>
   <Purpose_UnknownTitle>你还不了解这个人的内心世界。</Purpose_UnknownTitle>
-  <Purpose_UnknownBody>把他抓为囚犯，或把他招入你的殖民地，才能揭开他的驱动、梦想与恐惧。</Purpose_UnknownBody>
+  <Purpose_UnknownBody>将其抓为囚犯，或招入你的殖民地，才能揭开其内驱力、梦想与恐惧。</Purpose_UnknownBody>
   <Purpose_GoalsHeader>人生目标：</Purpose_GoalsHeader>
   <Purpose_HiddenDream>一个隐藏的梦想，尚未为人所知。</Purpose_HiddenDream>
   <Purpose_Fulfilled>已达成</Purpose_Fulfilled>
@@ -39,7 +39,7 @@
   <Purpose_Settings_GloryRivalry>逐荣者会怨恨那些盖过自己的人</Purpose_Settings_GloryRivalry>
   <Purpose_Settings_SocialWithdrawal>社交错位时的退缩（独行者身处人群 / 心扉敞开者遭到孤立）</Purpose_Settings_SocialWithdrawal>
   <Purpose_Settings_TraumaBridge>若已安装《Trauma of the Rim》，则与之联动</Purpose_Settings_TraumaBridge>
-  <Purpose_Settings_TraumaBridgeTip>噩梦会累积《Trauma》的压力，达成人生目标会赋予创伤抗性，而各项驱动会借助《Trauma》的性格系统。若未安装《Trauma》，则无任何效果。</Purpose_Settings_TraumaBridgeTip>
+  <Purpose_Settings_TraumaBridgeTip>噩梦会累积《Trauma》的压力，达成人生目标会赋予创伤抗性，而各项内驱力会借助《Trauma》的性格系统。若未安装《Trauma》，则无任何效果。</Purpose_Settings_TraumaBridgeTip>
 
   <!-- 通知 -->
   <Purpose_Settings_NotifHeader>通知：</Purpose_Settings_NotifHeader>
@@ -56,32 +56,32 @@
   <Purpose_Tier_Medium>重要里程碑</Purpose_Tier_Medium>
   <Purpose_Tier_Small>个人目标</Purpose_Tier_Small>
   <Purpose_Requirement_Age>达到生理年龄{TARGET}岁。</Purpose_Requirement_Age>
-  <Purpose_Requirement_AnimalBonds>与动物建立{TARGET}份纽带。</Purpose_Requirement_AnimalBonds>
+  <Purpose_Requirement_AnimalBonds>与动物建立{TARGET}份羁绊。</Purpose_Requirement_AnimalBonds>
   <Purpose_Requirement_Apparel>穿戴所需服装。</Purpose_Requirement_Apparel>
   <Purpose_Requirement_Bedroom>拥有一间已分配的卧室。</Purpose_Requirement_Bedroom>
-  <Purpose_Requirement_Bionics>拥有{TARGET}个人工身体部件。</Purpose_Requirement_Bionics>
-  <Purpose_Requirement_Certainty>信仰确定度达到{TARGET}%。</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Bionics>拥有{TARGET}个人造身体部件。</Purpose_Requirement_Bionics>
+  <Purpose_Requirement_Certainty>信仰坚定度达到{TARGET}%。</Purpose_Requirement_Certainty>
   <Purpose_Requirement_Children>拥有{TARGET}个孩子。</Purpose_Requirement_Children>
   <Purpose_Requirement_Driving>驾驶{TARGET}小时。</Purpose_Requirement_Driving>
   <Purpose_Requirement_Expertise>获得{TARGET}项专精。</Purpose_Requirement_Expertise>
   <Purpose_Requirement_Friends>拥有{TARGET}名好感度不低于{OPINION}的人。</Purpose_Requirement_Friends>
   <Purpose_Requirement_Hediff>获得{HEDIFF}。</Purpose_Requirement_Hediff>
-  <Purpose_Requirement_IdeoLeader>成为殖民地意识形态的领袖。</Purpose_Requirement_IdeoLeader>
+  <Purpose_Requirement_IdeoLeader>成为殖民地文化的领袖。</Purpose_Requirement_IdeoLeader>
   <Purpose_Requirement_JobHours>从事{JOB}累计{TARGET}小时。</Purpose_Requirement_JobHours>
   <Purpose_Requirement_Kills>总击杀数达到{TARGET}。</Purpose_Requirement_Kills>
   <Purpose_Requirement_NewKills>再击杀{TARGET}个目标。</Purpose_Requirement_NewKills>
   <Purpose_Requirement_LovePartner>拥有恋人、未婚伴侣或配偶。</Purpose_Requirement_LovePartner>
-  <Purpose_Requirement_Mechlink>植入机械链接。</Purpose_Requirement_Mechlink>
+  <Purpose_Requirement_Mechlink>植入机控连接。</Purpose_Requirement_Mechlink>
   <Purpose_Requirement_Mechs>控制{TARGET}个机械体。</Purpose_Requirement_Mechs>
   <Purpose_Requirement_Psycast>灵能等级达到{TARGET}。</Purpose_Requirement_Psycast>
-  <Purpose_Requirement_Psylink>灵能链接等级达到{TARGET}。</Purpose_Requirement_Psylink>
+  <Purpose_Requirement_Psylink>灵能连接等级达到{TARGET}。</Purpose_Requirement_Psylink>
   <Purpose_Requirement_RaiseChild>将自己的一个孩子抚养成人。</Purpose_Requirement_RaiseChild>
   <Purpose_Requirement_Record>让{RECORD}再增加{TARGET}。</Purpose_Requirement_Record>
   <Purpose_Requirement_RecordTotal>让{RECORD}达到{TARGET}。</Purpose_Requirement_RecordTotal>
-  <Purpose_Requirement_Role>担任殖民地意识形态的专家角色。</Purpose_Requirement_Role>
+  <Purpose_Requirement_Role>担任殖民地文化的专家职位。</Purpose_Requirement_Role>
   <Purpose_Requirement_Skill>将{SKILL}提升到{TARGET}级。</Purpose_Requirement_Skill>
   <Purpose_Requirement_Thought>经历{THOUGHT}。</Purpose_Requirement_Thought>
-  <Purpose_Requirement_Title>皇家恩宠等级达到{TARGET}。</Purpose_Requirement_Title>
+  <Purpose_Requirement_Title>贵族爵位达到{TARGET}级。</Purpose_Requirement_Title>
   <Purpose_Requirement_Wealth>将殖民地财富提升到{TARGET}。</Purpose_Requirement_Wealth>
   <Purpose_Requirement_Xenogenes>拥有{TARGET}个异种基因。</Purpose_Requirement_Xenogenes>
 

@@ -35,17 +35,17 @@
 
   <!-- Réglages -->
   <Purpose_Settings_BehaviorsHeader>Comportements (chacun agit selon sa nature) :</Purpose_Settings_BehaviorsHeader>
-  <Purpose_Settings_PredatorMurder>Le prédateur peut tenter le meurtre (haine profonde + moral bas)</Purpose_Settings_PredatorMurder>
+  <Purpose_Settings_PredatorMurder>Le prédateur peut tenter un meurtre (haine profonde + humeur basse)</Purpose_Settings_PredatorMurder>
   <Purpose_Settings_HealerGrief>Le soigneur fait le deuil d'un colon qui meurt</Purpose_Settings_HealerGrief>
   <Purpose_Settings_GloryRivalry>L'assoiffé de gloire jalouse celui qui le surclasse</Purpose_Settings_GloryRivalry>
-  <Purpose_Settings_SocialWithdrawal>Repli en cas d'inadéquation sociale (solitaire entassé / lié isolé)</Purpose_Settings_SocialWithdrawal>
+  <Purpose_Settings_SocialWithdrawal>Repli en cas d'inadéquation sociale (solitaire à l'étroit / cœur ouvert isolé)</Purpose_Settings_SocialWithdrawal>
   <Purpose_Settings_TraumaBridge>Pont avec Trauma of the Rim s'il est installé</Purpose_Settings_TraumaBridge>
   <Purpose_Settings_TraumaBridgeTip>Les cauchemars nourrissent le stress de Trauma, accomplir un objectif de vie donne une résistance au trauma, et les moteurs s'appuient sur la personnalité de Trauma. Sans effet si Trauma n'est pas installé.</Purpose_Settings_TraumaBridgeTip>
 
   <!-- Notifications -->
   <Purpose_Settings_NotifHeader>Notifications :</Purpose_Settings_NotifHeader>
   <Purpose_Settings_CustomBanners>Bandeaux animés pour les grands moments</Purpose_Settings_CustomBanners>
-  <Purpose_Settings_CustomBannersTip>Révélations, rêves accomplis et cauchemars s'affichent en bandeau glissant en haut de l'écran, au lieu d'une lettre vanilla.</Purpose_Settings_CustomBannersTip>
+  <Purpose_Settings_CustomBannersTip>Révélations, rêves accomplis et cauchemars s'affichent en bandeau glissant en haut de l'écran, au lieu d'une lettre standard.</Purpose_Settings_CustomBannersTip>
   <Purpose_Settings_KeepArchived>Archiver quand même une lettre (garder l'historique)</Purpose_Settings_KeepArchived>
   <Purpose_Settings_KeepArchivedTip>L'événement est classé en sourdine dans l'historique des messages, cliquable plus tard, sans faire apparaître une seconde lettre.</Purpose_Settings_KeepArchivedTip>
 
@@ -81,7 +81,7 @@
   <Purpose_Requirement_RecordTotal>Atteindre {TARGET} pour « {RECORD} ».</Purpose_Requirement_RecordTotal>
   <Purpose_Requirement_Role>Occuper un rôle de spécialiste dans l'idéoligion de la colonie.</Purpose_Requirement_Role>
   <Purpose_Requirement_Skill>Atteindre le niveau {TARGET} en {SKILL}.</Purpose_Requirement_Skill>
-  <Purpose_Requirement_Thought>Vivre l'expérience « {THOUGHT} ».</Purpose_Requirement_Thought>
+  <Purpose_Requirement_Thought>Éprouver « {THOUGHT} ».</Purpose_Requirement_Thought>
   <Purpose_Requirement_Title>Atteindre le rang de faveur royale {TARGET}.</Purpose_Requirement_Title>
   <Purpose_Requirement_Wealth>Porter la richesse de la colonie à {TARGET}.</Purpose_Requirement_Wealth>
   <Purpose_Requirement_Xenogenes>Posséder {TARGET} xénogènes.</Purpose_Requirement_Xenogenes>

@@ -27,7 +27,7 @@
   <Purpose_Arc_Voidhunter.label>сразить то, что таится во тьме</Purpose_Arc_Voidhunter.label>
 
   <Purpose_Arc_Cannibal.label>пожирать себе подобных</Purpose_Arc_Cannibal.label>
-  <Purpose_Arc_Cannibal.completionHint>Убить 20 гуманоидов, затем съесть человеческое мясо.</Purpose_Arc_Cannibal.completionHint>
+  <Purpose_Arc_Cannibal.completionHint>Убить 20 гуманоидов, затем съесть человечину.</Purpose_Arc_Cannibal.completionHint>
   <Purpose_Arc_Hunter.label>стать мастером-охотником</Purpose_Arc_Hunter.label>
   <Purpose_Arc_Builder.label>возвести нетленный памятник</Purpose_Arc_Builder.label>
   <Purpose_Arc_Artist.label>создать шедевр</Purpose_Arc_Artist.label>
@@ -38,7 +38,7 @@
   <!-- Wave 4: deep DLC -->
   <Purpose_Minor_Title.label>заслужить место при дворе</Purpose_Minor_Title.label>
   <Purpose_Minor_Psylink.label>пробудить пси-связь</Purpose_Minor_Psylink.label>
-  <Purpose_Arc_Psion.label>вступить в общение с разумами архотеков</Purpose_Arc_Psion.label>
+  <Purpose_Arc_Psion.label>вступить в общение с разумами архотехов</Purpose_Arc_Psion.label>
   <Purpose_Arc_Consul.label>возвыситься среди высшей знати</Purpose_Arc_Consul.label>
   <Purpose_Minor_Faithful.label>обрести непоколебимую убеждённость</Purpose_Minor_Faithful.label>
   <Purpose_Arc_Prophet.label>стать голосом веры</Purpose_Arc_Prophet.label>
@@ -76,7 +76,7 @@
 
   <!-- Wave 5: lived moments -->
   <Purpose_Minor_Aurora.label>увидеть, как горит небо</Purpose_Minor_Aurora.label>
-  <Purpose_Minor_Catharsis.label>познать истинное раскаяние</Purpose_Minor_Catharsis.label>
+  <Purpose_Minor_Catharsis.label>познать истинный катарсис</Purpose_Minor_Catharsis.label>
   <Purpose_Minor_Luciferium.label>принять механитового демона</Purpose_Minor_Luciferium.label>
   <Purpose_Minor_CheatDeath.label>вернуться из мёртвых</Purpose_Minor_CheatDeath.label>
 

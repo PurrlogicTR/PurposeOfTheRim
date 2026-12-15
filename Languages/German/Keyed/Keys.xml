@@ -13,7 +13,7 @@
   <Purpose_Letter_RevealLabel>Verborgener Traum</Purpose_Letter_RevealLabel>
   <Purpose_Letter_RevealText>{PAWN} offenbart einen verborgenen Traum: {GOAL}.</Purpose_Letter_RevealText>
   <Purpose_Letter_ArcLabel>Traum erfüllt</Purpose_Letter_ArcLabel>
-  <Purpose_Letter_ArcText>{PAWN} hat den Lebenstraum erfüllt: {GOAL}. Das trägt er nun für immer in sich.</Purpose_Letter_ArcText>
+  <Purpose_Letter_ArcText>{PAWN} hat den Lebenstraum erfüllt: {GOAL}. Dieses Gefühl bleibt für immer.</Purpose_Letter_ArcText>
   <Purpose_Letter_GoalLabel>Ziel erreicht</Purpose_Letter_GoalLabel>
   <Purpose_Letter_GoalText>{PAWN} hat ein persönliches Ziel erreicht: {GOAL}.</Purpose_Letter_GoalText>
   <Purpose_Letter_NightmareLabel>Albtraum</Purpose_Letter_NightmareLabel>
@@ -34,9 +34,9 @@
   <Purpose_HiddenFear>Eine verborgene Angst, noch unbekannt.</Purpose_HiddenFear>
 
   <!-- Einstellungen -->
-  <Purpose_Settings_BehaviorsHeader>Verhalten der Pawns (der Pawn handelt seiner Natur gemäß):</Purpose_Settings_BehaviorsHeader>
+  <Purpose_Settings_BehaviorsHeader>Verhalten der Kolonisten (jeder handelt seiner Natur gemäß):</Purpose_Settings_BehaviorsHeader>
   <Purpose_Settings_PredatorMurder>Das Raubtier kann einen Mord versuchen (tiefer Hass + niedrige Stimmung)</Purpose_Settings_PredatorMurder>
-  <Purpose_Settings_HealerGrief>Der Heiler trauert um einen sterbenden Kolonisten</Purpose_Settings_HealerGrief>
+  <Purpose_Settings_HealerGrief>Der Heiler trauert um einen verstorbenen Kolonisten</Purpose_Settings_HealerGrief>
   <Purpose_Settings_GloryRivalry>Der Ruhmsüchtige grollt, wenn er übertroffen wird</Purpose_Settings_GloryRivalry>
   <Purpose_Settings_SocialWithdrawal>Rückzug bei sozialer Fehlanpassung (Einzelgänger im Gedränge / offenes Herz in der Isolation)</Purpose_Settings_SocialWithdrawal>
   <Purpose_Settings_TraumaBridge>Brücke zu Trauma of the Rim, falls installiert</Purpose_Settings_TraumaBridge>
@@ -61,20 +61,20 @@
   <Purpose_Requirement_Apparel>Trage die erforderliche Kleidung.</Purpose_Requirement_Apparel>
   <Purpose_Requirement_Bedroom>Besitze ein zugewiesenes Schlafzimmer.</Purpose_Requirement_Bedroom>
   <Purpose_Requirement_Bionics>Besitze {TARGET} künstliche Körperteile.</Purpose_Requirement_Bionics>
-  <Purpose_Requirement_Certainty>Erreiche {TARGET}% Gewissheit.</Purpose_Requirement_Certainty>
-  <Purpose_Requirement_Children>Habe {TARGET} Kinder.</Purpose_Requirement_Children>
+  <Purpose_Requirement_Certainty>Erreiche {TARGET}% Überzeugung.</Purpose_Requirement_Certainty>
+  <Purpose_Requirement_Children>Sei Elternteil von {TARGET} Kindern.</Purpose_Requirement_Children>
   <Purpose_Requirement_Driving>Verbringe {TARGET} Stunden am Steuer.</Purpose_Requirement_Driving>
   <Purpose_Requirement_Expertise>Erlange {TARGET} Expertisen.</Purpose_Requirement_Expertise>
-  <Purpose_Requirement_Friends>Habe {TARGET} Personen mit Meinung {OPINION} oder höher.</Purpose_Requirement_Friends>
+  <Purpose_Requirement_Friends>Gewinne {TARGET} Personen mit Meinung {OPINION} oder höher.</Purpose_Requirement_Friends>
   <Purpose_Requirement_Hediff>Erhalte {HEDIFF}.</Purpose_Requirement_Hediff>
   <Purpose_Requirement_IdeoLeader>Werde Anführer der Ideoligion der Kolonie.</Purpose_Requirement_IdeoLeader>
   <Purpose_Requirement_JobHours>Verbringe {TARGET} Stunden mit {JOB}.</Purpose_Requirement_JobHours>
   <Purpose_Requirement_Kills>Erreiche insgesamt {TARGET} Tötungen.</Purpose_Requirement_Kills>
   <Purpose_Requirement_NewKills>Erziele {TARGET} neue Tötungen.</Purpose_Requirement_NewKills>
-  <Purpose_Requirement_LovePartner>Habe einen Geliebten, Verlobten oder Ehepartner.</Purpose_Requirement_LovePartner>
+  <Purpose_Requirement_LovePartner>Finde eine Liebe, Verlobung oder Ehe.</Purpose_Requirement_LovePartner>
   <Purpose_Requirement_Mechlink>Implantiere einen Mechlink.</Purpose_Requirement_Mechlink>
   <Purpose_Requirement_Mechs>Kontrolliere {TARGET} Mechs.</Purpose_Requirement_Mechs>
-  <Purpose_Requirement_Psycast>Erreiche Psizauber-Stufe {TARGET}.</Purpose_Requirement_Psycast>
+  <Purpose_Requirement_Psycast>Erreiche Psykraft-Stufe {TARGET}.</Purpose_Requirement_Psycast>
   <Purpose_Requirement_Psylink>Erreiche Psylink-Stufe {TARGET}.</Purpose_Requirement_Psylink>
   <Purpose_Requirement_RaiseChild>Ziehe eines deiner Kinder bis zum Erwachsenenalter auf.</Purpose_Requirement_RaiseChild>
   <Purpose_Requirement_Record>Steigere {RECORD} um {TARGET}.</Purpose_Requirement_Record>
