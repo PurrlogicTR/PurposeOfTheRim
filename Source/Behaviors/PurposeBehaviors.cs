@@ -4,7 +4,6 @@ using Verse.AI;
 
 namespace PurposeOfTheRim
 {
-    // Comportements horaires, sauf le deuil declenche par une mort.
     public static class PurposeBehaviors
     {
         private const int CrowdThreshold = 4;

@@ -5,14 +5,8 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Vehicle Framework (SmashPhil.VehicleFramework), par reflexion : zero dependance
-    // dure, no-op si le mod est absent. Echantillonne a chaque check horaire : si le
-    // pawn occupe un poste de pilotage (VehicleRoleHandler dont le role exige le
-    // mouvement), state.tally gagne 1 "heure au volant". Accompli a targetCount heures
-    // echantillonnees ; targetCount 1 = "a conduit au moins une fois".
-    //
-    // Detection : un pawn embarque a pour ParentHolder le VehicleRoleHandler lui-meme
-    // (proprietaire du ThingOwner). On lit sa propriete publique RequiredForMovement.
+    // Vehicle Framework par reflexion : no-op si absent. Un pawn embarque a pour ParentHolder
+    // le VehicleRoleHandler lui-meme ; on lit RequiredForMovement. targetCount 1 = "a conduit une fois".
     public class ObjectiveWorker_TimeDriving : ObjectiveWorker
     {
         private static bool resolved;

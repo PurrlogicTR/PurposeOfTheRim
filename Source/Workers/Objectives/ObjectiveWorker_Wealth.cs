@@ -3,7 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand la richesse de la colonie du pawn atteint def.targetCount.
     public class ObjectiveWorker_Wealth : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state) => Wealth(pawn) >= def.targetCount;

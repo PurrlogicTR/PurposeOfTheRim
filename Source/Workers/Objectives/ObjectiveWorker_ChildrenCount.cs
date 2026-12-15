@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn a au moins def.targetCount enfants vivants.
     public class ObjectiveWorker_ChildrenCount : ObjectiveWorker
     {
         // StatDefOf.Fertility est [MayRequireBiotech] : nulle sans Biotech.

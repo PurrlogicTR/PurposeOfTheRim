@@ -3,8 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Rareté d'un drive / objectif / cauchemar : donne la couleur d'accent et le label
-    // dans l'onglet (côté collection). Palette familière facon loot (gris / vert / bleu / or).
     public enum PurposeRarity { Common, Uncommon, Rare, Legendary }
 
     public static class PurposeRarityUtil

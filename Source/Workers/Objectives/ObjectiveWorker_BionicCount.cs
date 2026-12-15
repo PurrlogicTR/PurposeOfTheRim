@@ -3,8 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn porte au moins def.targetCount parties ajoutees (protheses,
-    // bioniques, archotech : tout hediff dont la def a addedPartProps).
     public class ObjectiveWorker_BionicCount : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state) => Count(pawn) >= def.targetCount;

@@ -6,11 +6,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Tire la vie interieure d'un pawn (appele uniquement sur un colon/prisonnier present
-    // sur une map) : 1 drive, 1 arc, 1 objectif moyen, 2 mineurs, 1 cauchemar.
-    // Verifie l'accomplissement AVANT d'attribuer : on ne donne jamais un objectif deja
-    // rempli (mineurs sautes ; arc deja vecu marque accompli en silence, sans lettre).
-    // Objectifs de skill : domaine concret choisi par pawn, sous la cible.
+    // Verifie l'accomplissement avant d'attribuer : jamais d'objectif deja rempli.
     public static class PurposeGenerator
     {
         public static PawnPurpose Generate(Pawn pawn)
@@ -59,13 +55,11 @@ namespace PurposeOfTheRim
                 && ObjectiveLifecyclePolicy.MissingActiveSlots(purpose, ObjectiveTier.Small) == 0)
                 purpose.objectiveSystemVersion = ObjectiveLifecyclePolicy.CurrentVersion;
 
-            // Cauchemar
             var nmPool = DefDatabase<NightmareDef>.AllDefsListForReading
                 .Where(n => ModActive(n.requiredMod))
                 .ToList();
             if (nmPool.Count > 0)
             {
-                // Les cauchemars du drive sont preferes sans exclure le pool global.
                 var nm = nmPool.RandomElementByWeight(n => drive.nightmares.Contains(n) ? 4f : 1f);
                 purpose.nightmare = new NightmareState { def = nm, revealed = nm.revealAfterTicks == 0 };
             }

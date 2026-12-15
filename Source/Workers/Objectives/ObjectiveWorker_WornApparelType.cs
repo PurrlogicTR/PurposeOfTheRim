@@ -3,10 +3,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn porte un apparel dont la classe est def.apparelClass
-    // (nom de type complet, resolu en silent-fail par reflexion). Couvre les apparels
-    // typés de mods : warcaskets VFE Pirates (VFEPirates.Apparel_Warcasket), etc.
-    // L'apparel porte est serialise nativement ; no-op si le mod est absent.
+    // Nom de type complet resolu par reflexion (ex: VFEPirates.Apparel_Warcasket) ; no-op si le mod est absent.
     public class ObjectiveWorker_WornApparelType : ObjectiveWorker
     {
         private Type typeInt;

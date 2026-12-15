@@ -4,10 +4,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand un RecordDef du pawn (def.record) atteint def.targetCount. Resolu en
-    // silent-fail : un record absent (DLC manquant, nom errone) => jamais accompli, pas de
-    // crash. Couvre massacre (KillsHumanlikes), folie (TimesInMentalState), chasse au vide
-    // (KillsEntities), encaisse (DamageTaken), etc.
+    // Un RecordDef absent (DLC manquant) => jamais accompli, pas de crash.
     public class ObjectiveWorker_Record : ObjectiveWorker
     {
         private RecordDef recordInt;

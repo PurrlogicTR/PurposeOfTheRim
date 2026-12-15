@@ -4,9 +4,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le niveau de psylink du pawn atteint def.targetCount (Royalty).
-    // Lit le Hediff_Psylink natif (serialise par le jeu) ; fonctionne aussi sous
-    // Vanilla Psycasts Expanded, dont le hediff conserve un psylink vanilla.
+    // Fonctionne aussi sous Vanilla Psycasts Expanded, dont le hediff conserve un psylink vanilla.
     public class ObjectiveWorker_PsylinkLevel : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state)

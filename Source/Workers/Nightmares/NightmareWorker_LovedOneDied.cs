@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Declenche quand un proche fortement lie du pawn meurt (event "death").
     public class NightmareWorker_LovedOneDied : NightmareWorker
     {
         private const int LoveThreshold = 40;

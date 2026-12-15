@@ -25,7 +25,6 @@ namespace PurposeOfTheRim
         public float spawnRealtime;
         public float duration = 6.5f;
 
-        // Hauteurs mesurees une seule fois (le texte et la largeur ne changent pas).
         public bool measured;
         public float height;
         public float titleH;
@@ -50,7 +49,6 @@ namespace PurposeOfTheRim
         public bool Expired(float now) => now - spawnRealtime >= duration;
     }
 
-    // File de notifications dessinee par le Postfix UIRoot_Play.
     public static class PurposeNotify
     {
         private const int MaxVisible = 3;
@@ -160,7 +158,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        // Mesure le texte une fois avant le dessin.
         private static float MeasureHeight(PurposeToast t, float textW, out float titleH, out float bodyH)
         {
             Text.Font = GameFont.Small;
@@ -175,19 +172,14 @@ namespace PurposeOfTheRim
         {
             if (alpha <= 0.01f) return;
 
-            // Ombre portee douce.
             Widgets.DrawBoxSolid(new Rect(rect.x + 3f, rect.y + 4f, rect.width, rect.height),
                 new Color(0f, 0f, 0f, 0.33f * alpha));
-            // Panneau verre sombre.
             Widgets.DrawBoxSolid(rect, new Color(0.09f, 0.10f, 0.12f, 0.95f * alpha));
-            // Barre d'accent a gauche.
             Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, 4f, rect.height), WithA(t.accent, alpha));
-            // Liseré discret de la couleur d'accent.
             GUI.color = new Color(t.accent.r, t.accent.g, t.accent.b, 0.55f * alpha);
             Widgets.DrawBox(rect, 1);
             GUI.color = Color.white;
 
-            // Vignette du pawn concerne, centree verticalement.
             Rect portraitR = new Rect(rect.x + PadX, rect.y + (rect.height - Portrait) / 2f, Portrait, Portrait);
             bool drewPortrait = false;
             if (t.target != null)
@@ -209,7 +201,6 @@ namespace PurposeOfTheRim
                 }
             }
 
-            // Icone de drive : pastille en coin de la vignette, ou centree s'il n'y a pas de vignette.
             if (t.icon != null)
             {
                 Rect ir = drewPortrait

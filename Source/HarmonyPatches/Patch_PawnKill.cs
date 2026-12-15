@@ -4,8 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Mort d'un pawn : nourrit les cauchemars de type "perte d'un proche" et declenche
-    // le deuil des soigneurs. Postfix additif sur Pawn.Kill.
     [HarmonyPatch(typeof(Pawn), nameof(Pawn.Kill))]
     public static class Patch_PawnKill
     {

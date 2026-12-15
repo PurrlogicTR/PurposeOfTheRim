@@ -3,7 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Etat d'un objectif porte par un pawn : revele au joueur ? accompli ? quand pose ?
     public class ObjectiveState : IExposable
     {
         public ObjectiveDef def;
@@ -44,7 +43,6 @@ namespace PurposeOfTheRim
         }
     }
 
-    // Toute la vie interieure d'un pawn : son drive, ses 1-3 objectifs, son cauchemar.
     public class PawnPurpose : IExposable
     {
         public DriveDef drive;

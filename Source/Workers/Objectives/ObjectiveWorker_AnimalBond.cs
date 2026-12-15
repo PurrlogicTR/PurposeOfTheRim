@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn est lie (Bond) a au moins def.targetCount animaux.
     public class ObjectiveWorker_AnimalBond : ObjectiveWorker
     {
         public override bool CanAssign(Pawn pawn) => PurposeUtil.CanUseSkill(pawn, "Animals");

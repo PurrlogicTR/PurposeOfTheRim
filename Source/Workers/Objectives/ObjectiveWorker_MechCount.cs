@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn controle au moins def.targetCount mechanoides (Biotech).
     public class ObjectiveWorker_MechCount : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state)

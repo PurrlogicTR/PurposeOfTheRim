@@ -3,7 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand l'age biologique du pawn atteint def.targetCount (annees).
     public class ObjectiveWorker_AgeReached : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state) => Age(pawn) >= def.targetCount;

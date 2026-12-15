@@ -2,8 +2,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Reglages : chaque categorie de comportement est desactivable (securite compat),
-    // plus le pont Trauma. Pas de jauge a regler : le mod est event-driven.
     public class PurposeSettings : ModSettings
     {
         public bool behaviorPredatorMurder = true;

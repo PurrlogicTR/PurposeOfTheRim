@@ -6,11 +6,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Onglet "Aspiration" facon collection : une carte par element, accent de couleur
-    // selon la rarete, barres de progression, support d'icones. Sur un colon/prisonnier :
-    // drive + objectifs (reveles) + cauchemar. Sur tout autre humanlike : "inconnu".
-    // Hauteurs de carte DYNAMIQUES : chaque carte grandit pour contenir son texte enroule
-    // (plus aucune coupure de label, description ou barre).
     public class ITab_Pawn_Purpose : ITab
     {
         private Vector2 scrollPos = Vector2.zero;
@@ -51,7 +46,6 @@ namespace PurposeOfTheRim
         private readonly List<int> activeObjectives = new List<int>();
         private readonly List<int> completedObjectives = new List<int>();
 
-        // Libelles fixes traduits une fois par langue, plus de concatenation par frame.
         private static LoadedLanguage labelsLanguage;
         private static readonly string[] tierLabels = new string[Enum.GetValues(typeof(ObjectiveTier)).Length];
         private static readonly float[] tierWidths = new float[tierLabels.Length];
@@ -150,7 +144,6 @@ namespace PurposeOfTheRim
             Widgets.EndScrollView();
         }
 
-        // ---- Mesures ----
 
         private void RefreshLayout(Pawn pawn, PawnPurpose pp, float width)
         {
@@ -159,7 +152,6 @@ namespace PurposeOfTheRim
                 && objHeights.Count == pp.objectives.Count && Time.frameCount < layoutNextFrame)
                 return;
 
-            // Progression evaluee une seule fois par objectif et par rafraichissement.
             driveH = DriveCardHeight(pp.drive, width);
             objHeights.Clear();
             objProg.Clear();
@@ -206,8 +198,6 @@ namespace PurposeOfTheRim
             layoutNextFrame = Time.frameCount + RefreshFrames;
         }
 
-        // Change des qu'un objectif est ajoute, retire, revele ou accompli, ou que le drive
-        // ou le cauchemar change : la carte concernee se redessine sans attendre.
         private static int LayoutSignature(PawnPurpose pp)
         {
             unchecked
@@ -304,7 +294,6 @@ namespace PurposeOfTheRim
             return Mathf.Max(content, RowIcon + 2f * PadY);
         }
 
-        // ---- Rendu ----
 
         private void DrawDriveCard(Rect rect, DriveDef drive)
         {
@@ -464,7 +453,6 @@ namespace PurposeOfTheRim
             }
         }
 
-        // Icone si presente, sinon pastille de couleur de rarete.
         private void DrawBadge(Rect r, string iconPath, Color accent)
         {
             var tex = PurposeIcons.Get(iconPath);

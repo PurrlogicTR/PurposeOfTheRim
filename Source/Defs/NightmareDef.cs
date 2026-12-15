@@ -4,9 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Une peur profonde. workerClass detecte le declenchement. hitThought = coup de
-    // moral leger (event-driven, jamais une jauge). traumaStress = pression envoyee
-    // a Trauma si le pont est actif. requiredMod : gate DLC.
     public class NightmareDef : Def
     {
         public Type workerClass;

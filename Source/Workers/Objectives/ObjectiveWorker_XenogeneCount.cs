@@ -4,8 +4,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn porte au moins def.targetCount xenogenes (Biotech) :
-    // des genes implantes par xenogerme, pas ceux de naissance. Serialise nativement.
+    // Genes implantes par xenogerme, pas ceux de naissance.
     public class ObjectiveWorker_XenogeneCount : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state)

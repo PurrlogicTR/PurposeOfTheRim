@@ -6,10 +6,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Vanilla Skills Expanded (vanillaexpanded.skills) : accompli quand le pawn detient
-    // au moins def.targetCount expertises. Reflexion sur la methode d'extension statique
-    // VSE.ExpertiseTrackers.Expertise(Pawn) -> ExpertiseTracker.AllExpertise (liste
-    // d'ExpertiseRecord, champ def). Zero dependance dure, no-op si VSE est absent.
+    // Via reflexion sur VSE.ExpertiseTrackers.Expertise : aucune dependance dure, no-op si VSE est absent.
     public class ObjectiveWorker_Expertise : ObjectiveWorker
     {
         private static bool resolved;

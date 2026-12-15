@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le total de kills enregistres du pawn atteint def.targetCount.
     public class ObjectiveWorker_KillCount : ObjectiveWorker
     {
         public override void InitializeState(Pawn pawn, ObjectiveState state)

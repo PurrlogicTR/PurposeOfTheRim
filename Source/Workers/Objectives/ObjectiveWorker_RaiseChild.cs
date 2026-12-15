@@ -2,9 +2,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand au moins un enfant du pawn a atteint l'age adulte, vivant. Lien
-    // parent-enfant + age, tous deux serialises par le jeu. Objectif long et positif,
-    // jamais penalisant s'il reste inaccompli.
     public class ObjectiveWorker_RaiseChild : ObjectiveWorker
     {
         public override bool CanAssign(Pawn pawn) => HasLivingChild(pawn);

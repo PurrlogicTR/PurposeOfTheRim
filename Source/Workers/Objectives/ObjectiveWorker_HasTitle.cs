@@ -3,7 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn detient un titre royal de seniorite >= def.targetCount.
     public class ObjectiveWorker_HasTitle : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state)

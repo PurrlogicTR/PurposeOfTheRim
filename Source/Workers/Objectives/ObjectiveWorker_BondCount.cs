@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn a au moins def.targetCount colons a opinion >= def.opinionThreshold.
     public class ObjectiveWorker_BondCount : ObjectiveWorker
     {
         public override bool IsComplete(Pawn pawn, ObjectiveState state) => Count(pawn) >= def.targetCount;

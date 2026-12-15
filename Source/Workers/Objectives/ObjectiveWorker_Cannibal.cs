@@ -4,7 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Requiert les victimes humanoides et un souvenir d'ingestion de chair humaine.
     public class ObjectiveWorker_Cannibal : ObjectiveWorker
     {
         private RecordDef killsInt;

@@ -4,10 +4,7 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Vanilla Psycasts Expanded (VanillaExpanded.VPsycastsE) : accompli quand le niveau
-    // de psycaster VPE atteint def.targetCount. Le hediff VPE Hediff_PsycastAbilities
-    // herite du vanilla Hediff_Level : on matche le type par reflexion (zero dependance
-    // dure) puis on lit .level par cast. No-op si VPE est absent.
+    // VPE par reflexion (Hediff_PsycastAbilities herite de Hediff_Level) : no-op si VPE est absent.
     public class ObjectiveWorker_PsycastLevel : ObjectiveWorker
     {
         private static bool resolved;

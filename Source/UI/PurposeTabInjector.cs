@@ -5,9 +5,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Ajoute l'onglet Purpose a tous les pawns humanlike (vanilla + races moddees) au
-    // demarrage, apres resolution des Defs. Additif : on ajoute a une liste existante,
-    // on ne patche aucune methode (zero conflit).
     [StaticConstructorOnStartup]
     public static class PurposeTabInjector
     {

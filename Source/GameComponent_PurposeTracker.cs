@@ -4,9 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Stocke la vie interieure de chaque pawn et fera tourner le moteur (revelation,
-    // accomplissement, cauchemars) ~ toutes les heures de jeu. Auto-instancie par
-    // RimWorld via le constructeur (Game) (aucune declaration XML necessaire).
     public class GameComponent_PurposeTracker : GameComponent
     {
         private const int TickInterval = 2500; // ~1 heure de jeu

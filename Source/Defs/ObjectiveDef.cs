@@ -6,9 +6,6 @@ namespace PurposeOfTheRim
 {
     public enum ObjectiveTier { Small, Medium, Arc }
 
-    // Un objectif de vie. workerClass evalue l'accomplissement. revealAfterTicks 0 =
-    // visible direct, > 0 = cache puis revele par lettre. signatureTrait pose a
-    // l'accomplissement complet (arcs). requiredMod : gate DLC (degradation gracieuse).
     public class ObjectiveDef : Def
     {
         public ObjectiveTier tier = ObjectiveTier.Small;
@@ -24,7 +21,6 @@ namespace PurposeOfTheRim
         public string apparelClass; // nom complet d'un type d'apparel pour ObjectiveWorker_WornApparelType (resolu silent-fail)
         public string completionHint; // instruction explicite, optionnelle ; le worker genere le fallback dynamique
 
-        // Eligibilite (verifiee a l'assignation ; voir PurposeUtil.Eligible).
         public int minAge = -1;
         public System.Collections.Generic.List<TraitDef> excludeTraits;
         public WorkTags requiredWorkTags = WorkTags.None;

@@ -14,9 +14,6 @@ namespace PurposeOfTheRim
         Honesty,      // Manipulateur (-) <-> Honnete (+)
     }
 
-    // Affinite d'un drive pour un pole de personnalite. weight signe : >0 favorise le
-    // pole haut, <0 le pole bas. Pondere le tirage du drive a la generation pour que la
-    // personnalite et la vocation soient coherentes (pas de tueur ultra-empathique).
     public class PersonalityAffinity
     {
         public PersonalityChannel channel;

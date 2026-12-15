@@ -4,8 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn atteint def.targetCount dans le domaine choisi (state.skill,
-    // pose a l'assignation) ou def.skill. Fallback meilleure passion si aucun domaine.
     public class ObjectiveWorker_SkillLevel : ObjectiveWorker
     {
         public override bool CanAssign(Pawn pawn)

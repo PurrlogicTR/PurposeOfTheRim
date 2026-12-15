@@ -4,8 +4,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand la certitude ideologique du pawn atteint def.targetCount pourcent
-    // (Ideology). Certainty est serialisee nativement par Pawn_IdeoTracker.
     public class ObjectiveWorker_Certainty : ObjectiveWorker
     {
         public override bool CanAssign(Pawn pawn)

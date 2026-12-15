@@ -6,9 +6,6 @@ namespace PurposeOfTheRim
 {
     public static class PurposeUtil
     {
-        // Filtres d'eligibilite communs aux drives et objectifs, verifies a l'assignation
-        // uniquement (l'identite ne change pas apres coup). Evite les incoherences :
-        // objectif violent sur un pacifiste, objectif d'amour sur un enfant, etc.
         public static bool Eligible(Pawn pawn, int minAge, List<TraitDef> excludeTraits,
             WorkTags requiredWorkTags)
         {
@@ -33,8 +30,6 @@ namespace PurposeOfTheRim
         public static bool CanUseSkill(Pawn pawn, string skillDefName)
             => CanUseSkill(pawn, DefDatabase<SkillDef>.GetNamedSilentFail(skillDefName));
 
-        // "A nous" : colon, esclave ou prisonnier de la colonie (peu importe la presence). Sert
-        // au nettoyage : tout ce qui n'est pas a nous est purge de la memoire.
         public static bool IsOurs(Pawn p)
             => p?.RaceProps != null && p.RaceProps.Humanlike && p.RaceProps.IsFlesh
                && (p.IsColonist || p.IsPrisonerOfColony || IsSlaveOfColony(p));

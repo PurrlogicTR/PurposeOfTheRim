@@ -3,7 +3,6 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Accompli quand le pawn detient un role d'ideologie (Ideology). Objectif binaire.
     public class ObjectiveWorker_HasRole : ObjectiveWorker
     {
         public override bool CanAssign(Pawn pawn)

@@ -3,12 +3,8 @@ using Verse;
 
 namespace PurposeOfTheRim
 {
-    // Echantillonne a chaque check horaire : si le job courant du pawn est def.job,
-    // state.tally gagne 1 heure. Accompli a targetCount heures echantillonnees.
-    // def.job est resolu en silent-fail et accepte une liste separee par virgules :
-    // le premier JobDef existant gagne (ex: "Fish,VCEF_FishJob" couvre la peche
-    // Odyssey ET Vanilla Fishing Expanded). Un job absent => jamais accompli, pas
-    // de crash. Couvre n'importe quel job long de mod en pur XML.
+    // def.job accepte une liste separee par virgules : le premier JobDef existant gagne
+    // (ex: "Fish,VCEF_FishJob" couvre la peche Odyssey et Vanilla Fishing Expanded).
     public class ObjectiveWorker_TimeInJob : ObjectiveWorker
     {
         private JobDef jobInt;
