@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  LoadFolders.xml : controle quels dossiers RimWorld charge selon la version.
-  "/" = la racine du mod. Les dossiers de contenu DLC-gates s'ajouteront ici
-  avec IfModActive (Royalty/Ideology/Biotech/Anomaly) au fil du build.
-  Le contenu (Defs, Languages, Textures) est commun a la racine ; seule la DLL
-  change : 1.6/Assemblies (net472, Harmony 2) et 1.7/Assemblies (net10.0, Harmony 3).
-  Pas de dossier Assemblies a la racine, sinon les deux versions le chargeraient.
--->
+<!-- The root holds the shared content and no DLL: each game version loads its own 1.6/ or 1.7/ assemblies. -->
 <loadFolders>
   <v1.6>
     <li>/</li>
