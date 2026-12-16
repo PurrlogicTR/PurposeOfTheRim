@@ -3,9 +3,13 @@
 Usage: python Workshop/mockup/build.py   (from the repository root)
 Writes Workshop/images/*.png. Text comes from Defs/ and Workshop/description.bbcode.
 """
+import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+
+sys.path.insert(0, "D:/Dev/Jarvis/teams/_archive/bob-renderer/thumbs")
+import rimtex  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = ROOT / "Workshop" / "mockup"
@@ -105,29 +109,38 @@ def vignette(w, h, art, compact=False):
 
 
 def banner_strip():
-    """Background strip shared by every section banner: a band of the in-game map."""
-    shot = Image.open(SHOT).convert("RGB")
-    band = shot.crop((640, 330, 1600, 378))
-    band = band.resize((800, 40), Image.LANCZOS).filter(ImageFilter.GaussianBlur(1.2))
-    dark = Image.new("RGB", band.size, (8, 12, 20))
-    band = Image.blend(band, dark, 0.35).convert("RGBA")
+    """Background strip shared by every section banner: the game's wood floor, dark and warm."""
+    wood = rimtex.load("Terrain/Surfaces/WoodFloor").convert("L").resize((512, 512), Image.LANCZOS)
+    band = Image.new("L", (800, 40))
+    band.paste(wood.crop((0, 200, 512, 240)), (0, 0))
+    band.paste(wood.crop((0, 300, 288, 340)), (512, 0))
+    band = ImageOps.colorize(ImageOps.autocontrast(band, cutoff=1), (40, 25, 13), (96, 64, 36)).convert("RGBA")
     fade = Image.new("L", band.size, 0)
     fd = ImageDraw.Draw(fade)
     for x in range(800):
-        fd.line([(x, 0), (x, 40)], fill=int(230 * max(0, 1 - x / 360)))
-    band.paste((8, 12, 20, 255), (0, 0), fade)
+        fd.line([(x, 0), (x, 40)], fill=int(225 * max(0, 1 - x / 380)))
+    band.paste((20, 12, 6, 255), (0, 0), fade)
     return band
 
 
-def banner(label, strip, icon):
+def banner(label, strip, icon, drives):
+    """Section banner: title, a short row of the mod's drive icons, the laurel medallion, a gilded rule."""
     img = strip.copy()
     d = ImageDraw.Draw(img)
+    d.rectangle([0, 37, 800, 40], fill=GOLD)
+    d.line([(0, 37), (800, 37)], fill=GOLD_LIGHT)
+    x = 742
+    for drive in drives:
+        ic = tint(Image.open(TEX / "Drives" / f"{drive}.png"), GOLD).resize((22, 22), Image.LANCZOS)
+        x -= 26
+        img.alpha_composite(ic, (x, 8))
+    for cx in (x - 10, 750):
+        d.polygon([(cx, 16), (cx + 3, 19), (cx, 22), (cx - 3, 19)], fill=GOLD_DARK)
     d.text((14, 20), label, font=font(TITLE_FONT, 22), fill=(245, 245, 245), anchor="lm",
-           stroke_width=2, stroke_fill=(8, 8, 10))
-    d.ellipse([761, 1, 799, 39], fill=(22, 30, 44), outline=GOLD, width=2)
+           stroke_width=2, stroke_fill=(8, 6, 4))
+    d.ellipse([761, 1, 799, 39], fill=(40, 26, 14), outline=GOLD, width=2)
     ic = icon.resize((32, 32), Image.LANCZOS)
     img.alpha_composite(ic, (764, 4))
-    d.rectangle([0, 38, 800, 40], fill=GOLD)
     return img.convert("RGB")
 
 
@@ -257,8 +270,11 @@ def main():
 
     strip = banner_strip()
     laurel = tint(Image.open(TEX / "Drives" / "Glory.png"), GOLD)
-    for label in ["DETAILS", "CONTENTS", "COMPATIBILITY", "KNOWN ISSUES", "FAQ", "CREDITS"]:
-        save(banner(label, strip, laurel), f"banner_{label.lower().replace(' ', '_')}.png")
+    for label, drives in [("DETAILS", ["Healer", "Builder", "Scholar"]), ("CONTENTS", ["Artist", "Hunter", "Parent"]),
+                          ("COMPATIBILITY", ["Gardener", "Provider", "Roadborn"]),
+                          ("KNOWN ISSUES", ["Survivor", "Juggernaut", "Redeemer"]),
+                          ("FAQ", ["Beastmaster", "Fisher", "Skyfarer"]), ("CREDITS", ["Bond", "Master", "Zealot"])]:
+        save(banner(label, strip, laurel, drives), f"banner_{label.lower().replace(' ', '_')}.png")
 
     save(showcase("33 DRIVES", [
         (TEX / "Drives" / "Healer.png", "Healer's soul", "(drive)",
