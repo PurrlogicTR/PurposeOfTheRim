@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purpose Workshop Mockup</title>
+<style>
+  :root { --bg: #1b2838; --panel: #16202d; --text: #acb2b8; --bright: #ffffff; --link: #66c0f4; --accent: #d9a13b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 Arial, Helvetica, sans-serif; }
+  .page { max-width: 948px; margin: 0 auto; padding: 24px 16px 64px; }
+  .head { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 18px; }
+  .head img { width: 315px; max-width: 45%; height: auto; border-radius: 2px; }
+  .head h1 { color: var(--bright); font-size: 26px; font-weight: normal; margin: 0 0 6px; }
+  .head .meta { font-size: 12px; color: #8f98a0; }
+  .head .btn { display: inline-block; margin-top: 14px; padding: 6px 16px; background: linear-gradient(#75b022, #588a1b); color: #d2efa9; border-radius: 2px; font-size: 15px; }
+  .desc { background: var(--panel); padding: 16px; width: 100%; max-width: 832px; }
+  .desc img { display: block; max-width: 100%; height: auto; margin: 0 0 12px; }
+  .desc img.banner { margin-top: 22px; }
+  .desc img.banner:first-child { margin-top: 0; }
+  .desc p { margin: 0 0 12px; }
+  .desc b { color: var(--bright); }
+  .desc ul { margin: 0 0 12px; padding-left: 0; list-style: none; }
+  .desc li { margin: 0 0 6px; }
+  .desc a { color: var(--link); text-decoration: none; }
+  .desc .faq b { display: block; }
+  .desc .faq p { margin-bottom: 10px; }
+  .variants { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 28px; }
+  .variants figure { margin: 0; }
+  .variants img { display: block; width: 100%; height: auto; border-radius: 2px; }
+  .variants figcaption { margin-top: 6px; font-size: 13px; color: var(--bright); }
+  .variants figcaption span { color: #8f98a0; }
+  @media (max-width: 600px) { .variants { grid-template-columns: 1fr; } .head { flex-direction: column; } .head img { max-width: 100%; width: 100%; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="variants">
+    <figure><img src="../images/thumbnail_A_630x330.png" alt="Thumbnail variant A"><figcaption>A <span>series capsule, cropped</span></figcaption></figure>
+    <figure><img src="../images/thumbnail_C_630x330.png" alt="Thumbnail variant C"><figcaption>C <span>the Purpose cast, real game sprites</span></figcaption></figure>
+  </div>
+  <div class="head">
+    <img src="../images/thumbnail_C_630x330.png" alt="Purpose of the Rim thumbnail">
+    <div>
+      <h1>Purpose of the Rim</h1>
+      <div class="meta">Mod, 1.6, 1.7 &middot; Created by Fandeline</div>
+      <span class="btn">+ Subscribe</span>
+    </div>
+  </div>
+
+  <div class="desc">
+    <img class="banner" src="../images/banner_details.png" alt="Details">
+    <p>Purpose of the Rim gives each colonist a drive, a few goals to chase and one private nightmare. It adds a tab, not a need bar: nothing here forces you to micromanage.</p>
+    <p><b>Safe to add mid-save? Yes, colonists get their goals within the first in-game hour. Safe to remove mid-save? No, the mod is not built for that.</b></p>
+    <p><b>Requires:</b> Harmony. DLCs are optional. RimWorld 1.6 and 1.7.</p>
+
+    <img class="banner" src="../images/banner_contents.png" alt="Contents">
+    <ul>
+      <li>- <b>33 drives</b>: picked according to the colonist's personality: healer's soul, predator, loner, zealot, builder, void-hunter and more.</li>
+      <li>- <b>4 active goals</b>: drawn from 76: one life dream, one milestone and two personal goals. Milestones and personal goals renew a day after they are done. Finished goals stay in the colonist's history.</li>
+      <li>- <b>Life dreams</b>: start hidden. A letter reveals them, and finishing one grants a unique trait (38 in total).</li>
+      <li>- <b>10 nightmares</b>: burning alive, outliving a child, freezing alone in the dark and others. They react to what happens in play and can leave one of 5 lasting scars.</li>
+      <li>- <b>The Purpose tab</b>: shows what each revealed goal asks for and how far along the colonist is.</li>
+      <li>- <b>Babies</b>: get no drive or goal. They receive them in childhood.</li>
+    </ul>
+    <p>Ignoring a goal costs nothing. Finishing one gives a mood boost.</p>
+    <img src="../images/showcase_drives.png" alt="Drives">
+    <img src="../images/showcase_life_dreams.png" alt="Life dreams">
+    <img src="../images/showcase_nightmares.png" alt="Nightmares">
+    <img src="../images/showcase_purpose_tab.png" alt="The Purpose tab">
+
+    <img class="banner" src="../images/banner_compatibility.png" alt="Compatibility">
+    <ul>
+      <li>- <b>Load order</b>: after Harmony, and after Trauma of the Rim if you use it.</li>
+      <li>- <b>DLC goals</b>: Royalty, Ideology, Biotech, Anomaly, Odyssey goals only appear when that DLC is active.</li>
+      <li>- <b>Trauma of the Rim</b>: with it, drives follow each colonist's hidden personality. Without it, they follow the colonist's traits.</li>
+      <li>- <b>Optional goals</b>: for Vehicle Framework, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Fishing Expanded and Vanilla Factions Expanded: Pirates. They only show up when that mod is loaded.</li>
+      <li>- <b>Harmony postfixes only</b>: no vanilla method is replaced.</li>
+      <li>- <b>Performance</b>: goals are checked once per in-game hour. There is no per-tick scan.</li>
+      <li>- <b>Settings</b>: four behaviors can be switched off in the mod settings: predator murder, caregiver grief, glory rivalry and social withdrawal.</li>
+    </ul>
+
+    <img class="banner" src="../images/banner_known_issues.png" alt="Known issues">
+    <ul>
+      <li>- <b>Combat Extended</b>: not tested. The mod does not change combat, but nobody has checked it yet.</li>
+      <li>- <b>Translations</b>: English, French, German, Spanish, Russian, Simplified Chinese, Japanese and Korean, all complete.</li>
+    </ul>
+    <p>Found something else? Please report it as an issue on GitHub, with your Player.log if you can: <a href="https://github.com/PurrlogicTR/PurposeOfTheRim/issues">github.com/PurrlogicTR/PurposeOfTheRim/issues</a>. Bug reports in the comments are easy to miss.</p>
+
+    <img class="banner" src="../images/banner_faq.png" alt="FAQ">
+    <div class="faq">
+      <b>Is it compatible with Combat Extended?</b><p>Probably, but untested. See Known issues.</p>
+      <b>Do I need Trauma of the Rim?</b><p>No. It is optional and only changes how drives are picked.</p>
+      <b>What happens if I ignore a goal?</b><p>Nothing.</p>
+      <b>Which languages?</b><p>English, French, German, Spanish, Russian, Simplified Chinese, Japanese and Korean are fully translated (machine translation, not proofread by native speakers). Corrections are welcome on GitHub.</p>
+      <b>Can I add my own goals?</b><p>Yes. Drives, goals and nightmares are plain XML. The guide is docs/MODDING.md on GitHub.</p>
+    </div>
+
+    <img class="banner" src="../images/banner_credits.png" alt="Credits">
+    <p>Made by Fandeline. Source code on GitHub, MIT license: <a href="https://github.com/PurrlogicTR/PurposeOfTheRim">github.com/PurrlogicTR/PurposeOfTheRim</a></p>
+    <p>RimWorld is owned by Ludeon Studios.</p>
+  </div>
+</div>
+</body>
+</html>
