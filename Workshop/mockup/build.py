@@ -13,6 +13,7 @@ OUT = ROOT / "Workshop" / "images"
 TEX = ROOT / "Textures" / "Purpose"
 BACKDROP = HERE / "src" / "vignette-bg.png"  # real game textures, see make_backdrop.py
 PAWNS = HERE / "src" / "vignette-pawns.png"  # the painted pawns of vignette-art.jpg, cut out
+SCENE_C = HERE / "src" / "vignette-c.png"  # real pawns at game scale and laurel, see make_scene_c.py
 BASE_CAPSULE = ROOT / "About" / "Preview.png"  # series capsule, 1280x720
 SHOT = ROOT / "Workshop" / "screenshots" / "purpose-tab.png"
 
@@ -251,6 +252,9 @@ def main():
     art = capsule_art()
     save(vignette(630, 330, art), "thumbnail_B_630x330.png")
     save(vignette(640, 360, art), "Preview_B_640x360.png")
+    art = Image.open(SCENE_C).convert("RGB")
+    save(vignette(630, 330, art), "thumbnail_C_630x330.png")
+    save(vignette(640, 360, art), "Preview_C_640x360.png")
 
     strip = banner_strip()
     laurel = tint(Image.open(TEX / "Drives" / "Glory.png"), GOLD)
