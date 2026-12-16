@@ -25,13 +25,22 @@
   .desc a { color: var(--link); text-decoration: none; }
   .desc .faq b { display: block; }
   .desc .faq p { margin-bottom: 10px; }
-  @media (max-width: 600px) { .head { flex-direction: column; } .head img { max-width: 100%; width: 100%; } }
+  .variants { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 28px; }
+  .variants figure { margin: 0; }
+  .variants img { display: block; width: 100%; height: auto; border-radius: 2px; }
+  .variants figcaption { margin-top: 6px; font-size: 13px; color: var(--bright); }
+  .variants figcaption span { color: #8f98a0; }
+  @media (max-width: 600px) { .variants { grid-template-columns: 1fr; } .head { flex-direction: column; } .head img { max-width: 100%; width: 100%; } }
 </style>
 </head>
 <body>
 <div class="page">
+  <div class="variants">
+    <figure><img src="../images/thumbnail_A_630x330.png" alt="Thumbnail variant A"><figcaption>A <span>series capsule, cropped</span></figcaption></figure>
+    <figure><img src="../images/thumbnail_B_630x330.png" alt="Thumbnail variant B"><figcaption>B <span>three pawns, backdrop from real game textures</span></figcaption></figure>
+  </div>
   <div class="head">
-    <img src="../images/thumbnail_630x330.png" alt="Purpose of the Rim thumbnail">
+    <img src="../images/thumbnail_B_630x330.png" alt="Purpose of the Rim thumbnail">
     <div>
       <h1>Purpose of the Rim</h1>
       <div class="meta">Mod, 1.6, 1.7 &middot; Created by Fandeline</div>

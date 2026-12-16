@@ -11,7 +11,9 @@ ROOT = Path(__file__).resolve().parents[2]
 HERE = ROOT / "Workshop" / "mockup"
 OUT = ROOT / "Workshop" / "images"
 TEX = ROOT / "Textures" / "Purpose"
-ART = HERE / "src" / "vignette-art.jpg"
+BACKDROP = HERE / "src" / "vignette-bg.png"  # real game textures, see make_backdrop.py
+PAWNS = HERE / "src" / "vignette-pawns.png"  # the painted pawns of vignette-art.jpg, cut out
+BASE_CAPSULE = ROOT / "About" / "Preview.png"  # series capsule, 1280x720
 SHOT = ROOT / "Workshop" / "screenshots" / "purpose-tab.png"
 
 TITLE_FONT = HERE / "fonts" / "RussoOne-Regular.ttf"
@@ -54,11 +56,25 @@ def gradient_text(size, text, fnt, top, bottom, stroke, shadow=True):
     return layer
 
 
-def vignette(w, h):
+def capsule_art():
+    """Painted pawns over a room built from real game textures, with the Glory laurel behind the centre pawn."""
+    art = Image.open(BACKDROP).convert("RGBA")
+    laurel = tint(Image.open(TEX / "Drives" / "Glory.png"), GOLD_LIGHT).resize((900, 900), Image.LANCZOS)
+    lx, ly = art.width // 2 - 450 + 6, 20
+    halo = Image.new("RGBA", art.size, GOLD + (0,))
+    halo_mask = Image.new("L", art.size, 0)
+    halo_mask.paste(laurel.getchannel("A"), (lx, ly))
+    halo.putalpha(halo_mask.filter(ImageFilter.GaussianBlur(40)).point(lambda v: min(255, v * 2)))
+    art.alpha_composite(halo)
+    art.alpha_composite(laurel, (lx, ly))
+    art.alpha_composite(Image.open(PAWNS).convert("RGBA"))
+    return art.convert("RGB")
+
+
+def vignette(w, h, art):
     """VE-style thumbnail: painted pawns, stacked outlined title over their bodies."""
     s = 2
     W, H = w * s, h * s
-    art = Image.open(ART).convert("RGB")
     ratio = W / H
     ch = int(art.width / ratio)
     top = min(int(art.height * 0.02), art.height - ch)
@@ -106,9 +122,9 @@ def banner(label, strip, icon):
     d = ImageDraw.Draw(img)
     d.text((14, 20), label, font=font(TITLE_FONT, 22), fill=(245, 245, 245), anchor="lm",
            stroke_width=2, stroke_fill=(8, 8, 10))
-    d.ellipse([764, 4, 796, 36], fill=(12, 12, 14), outline=GOLD, width=2)
-    ic = icon.resize((22, 22), Image.LANCZOS)
-    img.alpha_composite(ic, (769, 9))
+    d.ellipse([761, 1, 799, 39], fill=(22, 30, 44), outline=GOLD, width=2)
+    ic = icon.resize((32, 32), Image.LANCZOS)
+    img.alpha_composite(ic, (764, 4))
     d.rectangle([0, 38, 800, 40], fill=GOLD)
     return img.convert("RGB")
 
@@ -229,8 +245,12 @@ def save(img, name):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    save(vignette(630, 330), "thumbnail_630x330.png")
-    save(vignette(640, 360), "Preview_640x360.png")
+    base = Image.open(BASE_CAPSULE).convert("RGB")
+    save(base.crop((0, 35, 1280, 705)).resize((630, 330), Image.LANCZOS), "thumbnail_A_630x330.png")
+    save(base.resize((640, 360), Image.LANCZOS), "Preview_A_640x360.png")
+    art = capsule_art()
+    save(vignette(630, 330, art), "thumbnail_B_630x330.png")
+    save(vignette(640, 360, art), "Preview_B_640x360.png")
 
     strip = banner_strip()
     laurel = tint(Image.open(TEX / "Drives" / "Glory.png"), GOLD)
