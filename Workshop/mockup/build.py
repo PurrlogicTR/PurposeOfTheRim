@@ -72,8 +72,9 @@ def capsule_art():
     return art.convert("RGB")
 
 
-def vignette(w, h, art):
-    """VE-style thumbnail: painted pawns, stacked outlined title over their bodies."""
+def vignette(w, h, art, compact=False):
+    """VE-style thumbnail: stacked outlined title over the art. compact keeps the title in the bottom
+    third so the pawns of variant C have room."""
     s = 2
     W, H = w * s, h * s
     ratio = W / H
@@ -84,22 +85,23 @@ def vignette(w, h, art):
     shade = Image.new("L", (W, H), 0)
     sd = ImageDraw.Draw(shade)
     for y in range(H):
-        t = max(0, (y - H * 0.50) / (H * 0.50))
+        t = max(0, (y - H * (0.58 if compact else 0.50)) / (H * 0.50))
         sd.line([(0, y), (W, y)], fill=int(170 * t ** 1.3))
     img.paste((8, 12, 20, 255), (0, 0), shade)
 
-    main = gradient_text((W, int(H * 0.32)), "PURPOSE", font(TITLE_FONT, int(H * 0.25)),
-                         GOLD_LIGHT, GOLD_DARK, stroke=int(H * 0.016))
-    img.alpha_composite(main, (0, int(H * 0.50)))
+    k = 0.72 if compact else 1.0
+    main = gradient_text((W, int(H * 0.32 * k)), "PURPOSE", font(TITLE_FONT, int(H * 0.25 * k)),
+                         GOLD_LIGHT, GOLD_DARK, stroke=int(H * 0.016 * k))
+    img.alpha_composite(main, (0, int(H * (0.615 if compact else 0.50))))
 
-    line_y = int(H * 0.815)
+    line_y = int(H * (0.85 if compact else 0.815))
     d = ImageDraw.Draw(img)
     d.rectangle([int(W * 0.06), line_y - 3 * s, int(W * 0.94), line_y + 3 * s], fill=(12, 12, 14, 255))
     d.rectangle([int(W * 0.06) + s, line_y - 1 * s, int(W * 0.94) - s, line_y + 1 * s], fill=(222, 226, 232, 255))
 
-    sub = gradient_text((W, int(H * 0.17)), "OF THE RIM", font(TITLE_FONT, int(H * 0.105)),
-                        (250, 252, 255), (160, 168, 180), stroke=int(H * 0.012))
-    img.alpha_composite(sub, (0, int(H * 0.825)))
+    sub = gradient_text((W, int(H * 0.17 * k)), "OF THE RIM", font(TITLE_FONT, int(H * 0.105 * k)),
+                        (250, 252, 255), (160, 168, 180), stroke=int(H * 0.012 * k))
+    img.alpha_composite(sub, (0, int(H * (0.86 if compact else 0.825))))
     return img.resize((w, h), Image.LANCZOS).convert("RGB")
 
 
@@ -253,8 +255,8 @@ def main():
     save(vignette(630, 330, art), "thumbnail_B_630x330.png")
     save(vignette(640, 360, art), "Preview_B_640x360.png")
     art = Image.open(SCENE_C).convert("RGB")
-    save(vignette(630, 330, art), "thumbnail_C_630x330.png")
-    save(vignette(640, 360, art), "Preview_C_640x360.png")
+    save(vignette(630, 330, art, compact=True), "thumbnail_C_630x330.png")
+    save(vignette(640, 360, art, compact=True), "Preview_C_640x360.png")
 
     strip = banner_strip()
     laurel = tint(Image.open(TEX / "Drives" / "Glory.png"), GOLD)
