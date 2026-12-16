@@ -3,7 +3,7 @@
 Usage: python Workshop/mockup/make_pawns_10.py   (needs RimWorld 1.7 Assets.zip and rimtex.py)
 Writes Workshop/mockup/pawns-10.png (5x2 grid, south view, x3) and prints the parts of each pawn.
 Layering follows the game: body, apparel by layer, head, beard, then hair or headgear
-(headgear hides the hair, as in vanilla). Only Core is installed: no DLC hair, beard or apparel.
+(headgear hides the hair except face masks, as in vanilla). Only Core is installed: no DLC hair, beard or apparel.
 """
 import sys
 from pathlib import Path
@@ -29,6 +29,7 @@ CLOTH = (236, 234, 228)
 LEATHER = (150, 110, 72)
 STEEL = (176, 178, 186)
 PLASTEEL = (160, 178, 190)
+FACE_GEAR = {"ClothMask", "WarMask"}  # cover the face only: the game still draws the hair
 
 # drive, body, head, skin, hair, hair colour, beard, apparel [(folder, colour)], headgear (folder, file, colour)
 PAWNS = [
@@ -91,13 +92,13 @@ def build(p):
     if beard:
         img.alpha_composite(tint(rimtex.load(f"{HUMAN}Beards/{beard}_south"), hair_rgb), (0, 0))
         parts.append(f"Beards/{beard} ({hair_col})")
+    if hair and (not headgear or headgear[0] in FACE_GEAR):
+        img.alpha_composite(tint(rimtex.load(f"{HUMAN}Hairs/{hair}_south"), hair_rgb), (0, 0))
+        parts.append(f"Hairs/{hair} ({hair_col})")
     if headgear:
         folder, name, rgb = headgear
         img.alpha_composite(tint(rimtex.load(f"{HUMAN}Apparel/{folder}/{name}_south"), rgb), (0, 0))
         parts.append(f"Apparel/{folder}/{name} {rgb}")
-    elif hair:
-        img.alpha_composite(tint(rimtex.load(f"{HUMAN}Hairs/{hair}_south"), hair_rgb), (0, 0))
-        parts.append(f"Hairs/{hair} ({hair_col})")
     return img.resize((img.width * SCALE, img.height * SCALE), Image.LANCZOS), parts
 
 
