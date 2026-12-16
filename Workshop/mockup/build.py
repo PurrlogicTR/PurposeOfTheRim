@@ -14,7 +14,6 @@ TEX = ROOT / "Textures" / "Purpose"
 BACKDROP = HERE / "src" / "vignette-bg.png"  # real game textures, see make_backdrop.py
 PAWNS = HERE / "src" / "vignette-pawns.png"  # the painted pawns of vignette-art.jpg, cut out
 SCENE_C = HERE / "src" / "vignette-c.png"  # real pawns at game scale and laurel, see make_scene_c.py
-BASE_CAPSULE = ROOT / "About" / "Preview.png"  # series capsule, 1280x720
 SHOT = ROOT / "Workshop" / "screenshots" / "purpose-tab.png"
 
 TITLE_FONT = HERE / "fonts" / "RussoOne-Regular.ttf"
@@ -248,9 +247,7 @@ def save(img, name):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    base = Image.open(BASE_CAPSULE).convert("RGB")
-    save(base.crop((0, 35, 1280, 705)).resize((630, 330), Image.LANCZOS), "thumbnail_A_630x330.png")
-    save(base.resize((640, 360), Image.LANCZOS), "Preview_A_640x360.png")
+    # Thumbnail A (series capsule) is cropped and rendered by T:/Dev/_tools/vignette-cadrage.
     art = capsule_art()
     save(vignette(630, 330, art), "thumbnail_B_630x330.png")
     save(vignette(640, 360, art), "Preview_B_640x360.png")
